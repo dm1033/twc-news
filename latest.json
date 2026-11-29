@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-27T07:45:00+00:00",
-  "count": 85,
+  "updated": "2026-11-29T07:45:00+00:00",
+  "count": 86,
   "latest": [
+    {
+      "id": "2026-11-29-banbury-council-emergency-powers-residual-risk",
+      "date": "2026-11-29",
+      "kicker": "HSE / Council update",
+      "title": "Banbury: council uses emergency powers as residual structural risk persists",
+      "source": "https://www.banburyguardian.co.uk/news/council-secures-collapsed-banbury-building-9380040"
+    },
     {
       "id": "2026-11-27-hackney-scaffolding-flue-interface",
       "date": "2026-11-27",
@@ -64,13 +71,6 @@
       "kicker": "Site safety",
       "title": "Banbury: residual risk after further deterioration of collapsed scaffolding",
       "source": "https://news.oxfordshire.gov.uk/short-closure-of-cherwell-street-to-end-and-bring-return-for-north-and-southbound-traffic/"
-    },
-    {
-      "id": "2026-11-18-ciria-108-low-carbon-formwork-pressure",
-      "date": "2026-11-18",
-      "kicker": "Guidance",
-      "title": "CIRIA Report 108 and modern concretes: formwork pressure assumptions require project-specific review",
-      "source": "https://www.pv-consulting.co.uk/blog/low-carbon-concrete-formwork-pressure-ciria-108"
     }
   ]
 }

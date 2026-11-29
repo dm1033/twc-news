@@ -1,8 +1,72 @@
 {
-  "updated": "2026-11-27T07:45:00+00:00",
+  "updated": "2026-11-29T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-11-29-banbury-council-emergency-powers-residual-risk",
+      "date": "2026-11-29",
+      "kicker": "HSE / Council update",
+      "title": "Banbury: council uses emergency powers as residual structural risk persists",
+      "excerpt": "Cherwell District Council has used Section 78 of the Building Act 1984 to secure the partially collapsed building and scaffolding at 2 Cherwell Street, Banbury, after the developer failed to provide an acceptable solution. HSE continues to investigate the 21 October 2026 partial collapse (nine workers on site; two injured). Residual stability, scaffold remediation and public interface remain controlled temporary works under BS 5975-1:2024 and CDM 2015.",
+      "tags": [
+        "HSE",
+        "Temporary works",
+        "Structural stability",
+        "Scaffolding",
+        "Banbury",
+        "BS 5975",
+        "CDM",
+        "Public interface"
+      ],
+      "linkedinReady": "Residual risk after a partial collapse does not wait for the investigation to finish.\n\nOn 21 October 2026 an apartment block under construction on Cherwell Street in Banbury partially collapsed alongside scaffolding. Nine workers were on site; two were taken to hospital. HSE is investigating. By late November, Cherwell District Council inspections had identified a significant risk of further structural failure and further deterioration of the scaffolding. After repeated efforts by HSE to secure an acceptable solution from the developer, the council has now used emergency powers under Section 78 of the Building Act 1984 to carry out urgent safety work, served formal notice on the landowner, and engaged a competent contractor.\n\nThe permanent structure is incomplete and compromised. Any propping, scaffold remediation, controlled dismantling, exclusion zones or public interface measures needed to remove the danger are temporary works. They belong on the Temporary Works Register under BS 5975-1:2024. CDM 2015 Regulation 19 requires practicable steps so that any new or existing structure does not collapse where construction work may leave it in a temporary state of weakness or instability.\n\nFor every contractor the control points remain the same: design brief for the temporary condition, verified load path, competent inspection, permit-to-use, and a live register that covers residual risk after an event as well as planned work. Do not allow unauthorised alterations while residual risk remains.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Banbury #StructuralStability #Scaffolding #BS5975 #CDM",
+      "body": [
+        {
+          "h": "What has been reported",
+          "p": "On 21 October 2026 an apartment block under construction at 2 Cherwell Street, Banbury, partially collapsed alongside scaffolding. Thames Valley Police reported nine workers on site; two were taken to hospital. HSE launched an investigation and has been providing advice to the contractor responsible for making the site safe. Subsequent Cherwell District Council inspections identified a significant risk of further structural failure and further deterioration of the collapsed scaffolding. The road has been closed or partially closed for public safety. On or around 27–28 November 2026 the council exercised powers under Section 78 of the Building Act 1984 to carry out urgent safety work, served formal notice on the landowner, and identified a suitably qualified and competent contractor to undertake the works after the developer had not provided an acceptable solution. HSE investigation into the cause remains ongoing; no cause has been published."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "A partial collapse of a building under construction with associated scaffolding leaves a residual structural risk that must be controlled whether or not the principal contractor has yet delivered an acceptable make-safe solution. The permanent structure is incomplete and compromised. Any temporary supports, propping, scaffold remediation, controlled dismantling, exclusion zones or public interface measures required to remove the danger and prevent further injury are temporary works. They fall under the project temporary works procedure and BS 5975-1:2024. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. Residual risk after an incident is not exempt from those controls, and public interface measures form part of the temporary works system until the site is made safe."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat residual stability measures after any partial collapse, scaffold remediation, propping of compromised structure, and associated exclusion or public protection as temporary works items on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure.",
+            "Require a design brief for any temporary condition created by the incident or by the works to make the site safe. Confirm the load path is verified before loading or further alteration.",
+            "Ensure competent inspection of remaining scaffold, temporary supports and the interface with the permanent structure before any permit-to-use or further work. Re-inspect after adverse weather or any further movement.",
+            "Control the sequence for making safe, dismantling or remediation so that temporary conditions are assessed and communicated between permanent works and temporary works designers.",
+            "Maintain exclusion zones and public interface controls until residual risk is reduced. Falling debris and further structural failure remain foreseeable until the site is made safe.",
+            "Do not allow unauthorised alterations or striking of temporary works. While HSE investigation continues, the project temporary works procedure still governs day-to-day control on site."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "Banbury Guardian: ‘Enough is enough’: Council uses emergency powers to secure collapsed Banbury building (28 November 2026)",
+              "url": "https://www.banburyguardian.co.uk/news/council-secures-collapsed-banbury-building-9380040"
+            },
+            {
+              "label": "Cherwell District Council: Cherwell Street road works – latest update (Section 78 Building Act 1984)",
+              "url": "https://www.cherwell.gov.uk/info/40/building-control/1426/cherwell-street-road-works"
+            },
+            {
+              "label": "BBC News: HSE ‘working urgently’ on Banbury building site collapse clean-up (20 November 2026)",
+              "url": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named published reports. No cause of the partial collapse has been determined. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard."
+        }
+      ]
+    },
     {
       "id": "2026-11-27-hackney-scaffolding-flue-interface",
       "date": "2026-11-27",
