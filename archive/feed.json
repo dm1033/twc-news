@@ -1,8 +1,74 @@
 {
-  "updated": "2026-11-29T07:45:00+00:00",
+  "updated": "2026-11-30T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-11-30-nasc-sg21-sheeting-flues-confined-spaces",
+      "date": "2026-11-30",
+      "kicker": "Guidance / NASC",
+      "title": "NASC SG21:26: sheeting and encapsulation can create confined-space and flue risks",
+      "excerpt": "NASC published SG21:26 on 26 November 2026, updating guidance on planning and work in or around confined spaces for scaffolding contractors. Key points include that sheeting, encapsulation or temporary roofs can restrict ventilation or allow flue gases to discharge into an enclosed scaffold, creating carbon monoxide risks even without entry. Contractors must identify gas, oil, biomass or solid-fuel flues before installing sheeting and agree controls with the client. This is temporary works interface control under BS 5975-1:2024.",
+      "tags": [
+        "NASC",
+        "SG21",
+        "Scaffolding",
+        "Confined spaces",
+        "Sheeting",
+        "Flues",
+        "Temporary works",
+        "BS 5975"
+      ],
+      "linkedinReady": "Sheeting a scaffold can turn a routine access structure into a confined-space or flue-obstruction risk.\n\nOn 26 November 2026 NASC published SG21:26, its updated guidance on Safe Planning and Work in Confined Spaces. The note is clear: scaffolding contractors do not always enter confined spaces. They can work next to them, erect scaffolds over them, affect ventilation without entering, or create one themselves through encapsulation with sheeting.\n\nBefore installing scaffold sheeting, encapsulation or temporary roofs, the guidance requires contractors to identify any gas, oil, biomass or solid-fuel appliance flues serving the building. Restricting natural ventilation or discharging flue gases into an enclosed scaffold can cause a dangerous build-up of carbon monoxide or other combustion products. Suitable controls must be agreed with the client before encapsulation is completed.\n\nThis is temporary works. The design brief for any sheeted or encapsulated scaffold against an occupied or occupied-adjacent building must capture existing flues, vents and ventilation paths. Record the item and the interface on the Temporary Works Register. Provisional category only — to be confirmed under the project temporary works procedure. Inspect after erection and after any sheeting is added. Where a building remains occupied, coordinate with the building manager and stop if occupant reports of boiler problems or ventilation issues arise.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #NASC #SG21 #Scaffolding #ConfinedSpaces #BS5975 #CDM",
+      "body": [
+        {
+          "h": "What has been published",
+          "p": "NASC published SG21:26 Safe Planning and Work in Confined Spaces on 26 November 2026. The guidance provides practical information for scaffolding contractors on the planning, erection, alteration and dismantling of scaffolds in or around confined spaces. It applies to commercial, industrial and offshore scaffolding operations. Five key messages emphasise that confined spaces are inherently dangerous, that the hierarchy of controls should be applied at planning and design (avoid entry if possible), that rescue planning and equipment must be in place before work starts, and that specialist advice should be sought where competence is lacking. Importantly, the guidance states that scaffolding contractors do not always enter confined spaces: they can work next to them, erect scaffolds over them, affect ventilation without entering, or create one themselves through encapsulation with sheeting."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Sheeting, encapsulation and temporary roofs are common temporary works. When they restrict natural ventilation or allow flue gases from gas, oil, biomass or solid-fuel appliances to discharge into an enclosed scaffold, they create a foreseeable risk of carbon monoxide or other combustion-product build-up. This risk exists even if scaffolders never enter the affected space. Recent site reports (including the Hoxton/Hackney boiler-flue sheeting case) illustrate the same interface. Any scaffold or temporary enclosure that can affect existing building services, ventilation or occupant safety is temporary works under BS 5975-1:2024. It must be identified in the design brief, entered on the Temporary Works Register, and controlled through the project temporary works procedure. CDM 2015 duties to plan, manage and monitor construction work so as not to create risk to persons extend to these interfaces. Confined Spaces Regulations 1997 and associated HSE guidance apply where a confined space is created or entered."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Include existing building services (boiler flues, vents, extract ducts, windows used for ventilation) in the temporary works design brief before any sheeting or encapsulation design is finalised.",
+            "Survey and mark the location of all flues and ventilation terminals; do not cover them with sheeting, boards or debris netting without an agreed temporary arrangement confirmed with the client.",
+            "Record the scaffold, sheeting/encapsulation and any service or confined-space interface on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+            "Apply the hierarchy: avoid creating a confined space if reasonably practicable. If sheeting is required, confirm controls (clearance, temporary venting, monitoring or isolation) are in place before encapsulation is completed.",
+            "Inspect after erection and after any subsequent addition of sheeting or netting. Confirm clearances and ventilation paths are maintained.",
+            "Brief the site team that reports of boiler malfunction, unusual vibration, or occupant complaints about ventilation or heating must be escalated immediately to the TWC and principal contractor.",
+            "Where entry into a confined space cannot be avoided, ensure only trained personnel enter under a strict, authorised and tested safe system of work, with rescue arrangements ready before work starts. Seek specialist advice if the contractor lacks relevant competence.",
+            "Cost and programme implications of permits, monitoring, standby and rescue should be identified before quotation, as SG21:26 notes."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "NASC: Guidance update – Safe Planning and Work in Confined Spaces (SG21:26), 26 November 2026",
+              "url": "https://nasc.org.uk/resource/guidance-update-safe-planning-and-work-in-confined-spaces.html"
+            },
+            {
+              "label": "NASC: SG21:26 Safe Planning and Work in Confined Spaces (product page)",
+              "url": "https://nasc.org.uk/product/sg21-26-entry-into-confined-spaces-digital-download-pdf-format.html"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            },
+            {
+              "label": "HSE: Confined spaces",
+              "url": "https://www.hse.gov.uk/confinedspace/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named NASC publication and related HSE guidance. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site."
+        }
+      ]
+    },
     {
       "id": "2026-11-29-banbury-council-emergency-powers-residual-risk",
       "date": "2026-11-29",
