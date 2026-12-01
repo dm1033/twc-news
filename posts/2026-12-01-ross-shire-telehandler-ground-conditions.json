@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-01-ross-shire-telehandler-ground-conditions",
+  "date": "2026-12-01",
+  "kicker": "HSE prosecutions",
+  "title": "Telehandler tips on loch bed: £300k fine for inadequate lifting plan and ground conditions",
+  "excerpt": "HSE fined Ross-shire Engineering Limited £300,000 after a telehandler tipped forward when a stabiliser slipped from a ~250 mm ledge in the bed of Loch Glass during removal of a temporary water pump pontoon. The lifting plan was basic, prepared by an untrained site manager, treated the operation as a non-crane lift, and failed to address the uneven loch bed or control the position of the slinger. Ground conditions for plant stabilisers are a temporary works interface.",
+  "tags": [
+    "HSE",
+    "Telehandler",
+    "Lifting",
+    "Ground conditions",
+    "Temporary works",
+    "LOLER",
+    "Working platforms"
+  ],
+  "linkedinReady": "A telehandler stabiliser slipped from a ledge in a loch bed and the machine tipped forward, pinning a worker to a pontoon.\n\nOn 25 October 2023 Ross Gluyas, site supervisor for Pontoonworks Ltd, was attaching a sling to an anchor weight on a temporary pump pontoon at Loch Glass. Ross-shire Engineering Limited, the principal contractor, had elected to use a telehandler because a crane could not get close enough. The stabiliser slipped off a ledge later measured at about 250 mm. The machine tipped; its carriage and forks fell onto Mr Gluyas, who suffered fractures to his lower back and sacrum. He continues to report pain and difficulty walking and sleeping.\n\nHSE found the lifting plan was basic and generic. It identified ground conditions as a possible risk but did not specify the action required. It was prepared by a site manager who had not been trained to prepare lifting plans and was not shared with the pontoon contractor. After the incident a crane was used for the second pontoon.\n\nFor temporary works this is the classic plant-support interface. Soft, sloping or uneven ground under stabilisers or outriggers is not a minor operational detail; it is a temporary works item. The design brief (or lifting plan) must state the required bearing capacity, any mats or platforms needed, and the inspection before the lift. Record it on the Temporary Works Register. Provisional category only — to be confirmed under the project temporary works procedure. Do not proceed until the support surface has been verified for the loads and geometry of the planned operation.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Telehandler #GroundConditions #LOLER #BS5975 #WorkingPlatforms",
+  "body": [
+    {
+      "h": "What happened",
+      "p": "On 25 October 2023 a telehandler operated by Ross-shire Engineering Limited tipped forward while removing anchor weights from a temporary water-pump pontoon on Loch Glass near Evanton, Ross-shire. The front stabilisers had been positioned on the loch bed. A stabiliser slipped from a ledge later measured at approximately 250 mm. The machine tipped; its carriage and forks fell onto Ross Gluyas (then 37), a site supervisor employed by Pontoonworks Ltd who was kneeling on the pontoon attaching a sling. He suffered fractures to his lower back and sacrum and continues to report pain and difficulty walking and sleeping. Scottish Water had installed the temporary pump during drought conditions. Ross-shire Engineering was the principal contractor for removal and had contracted Pontoonworks to dismantle the pontoon. A crane could not be positioned close enough, so a telehandler was used. After the incident, at HSE request, a crane was used for a second pontoon."
+    },
+    {
+      "h": "Why it matters for contractors",
+      "p": "Ground conditions under plant stabilisers, outriggers or tracks are a temporary works interface. Soft, sloping, uneven or submerged ground can cause a machine to tip even when the lifting plan appears adequate on paper. HSE found that the lifting operation had not been properly planned. It was treated as a non-crane lift; the plan was basic and generic; it identified ground conditions as a possible risk but did not specify the action required; it failed to consider the uneven loch bed; it was prepared by a site manager who had not been trained to prepare lifting plans; and it was not shared with the pontoon contractor. The system of work also placed the slinger close to the forks. LOLER Regulation 8(1) requires that lifting operations are properly planned by a competent person, appropriately supervised and carried out in a safe manner. Where the support surface for the plant itself must be prepared, assessed or strengthened, that surface is temporary works under BS 5975-1:2024 and must be controlled through the project temporary works procedure. CDM 2015 duties to plan, manage and monitor so as not to create risk apply to the interface."
+    },
+    {
+      "h": "Practical TWC / TWS control points",
+      "ul": [
+        "Treat the support surface for any telehandler, crane, MEWP or other plant that relies on stabilisers, outriggers or tracks as a temporary works item when ground conditions are soft, sloping, uneven, variable or otherwise uncertain. Record it on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+        "Require a design brief (or equivalent within the lifting plan) that states plant mass, reaction loads, required bearing capacity, any mats, plates or platforms needed, and the inspection criteria before the operation starts.",
+        "Confirm that the person preparing the lifting plan is competent to do so and that the plan is communicated to every person involved, including subcontractors working on or near the plant.",
+        "Inspect the support surface immediately before the lift and after any change in position, water level, weather or loading. Do not rely on a generic risk identification that does not specify the control.",
+        "Where a standard granular working platform or proprietary mat system is required, follow the manufacturer’s data and the project temporary works procedure (see TWf2024:03 for granular platforms).",
+        "Stop the operation if the actual ground geometry or strength differs from the plan. Reassess before proceeding. A change in position that places stabilisers on an unassessed ledge or soft spot is a change that must be controlled.",
+        "Keep the slinger / banksman clear of the danger zone under the carriage or forks. Slinging over the forks is not acceptable practice."
+      ]
+    },
+    {
+      "h": "Sources",
+      "sources": [
+        {
+          "label": "HSE Media Centre: Engineering firm fined £300,000 after worker seriously injured by toppling telehandler at Highland loch (30 November 2026)",
+          "url": "https://press.hse.gov.uk/2026/11/30/engineering-firm-fined-300000-after-worker-seriously-injured-by-toppling-telehandler-at-highland-loch/"
+        },
+        {
+          "label": "CPA / industry: Safe Use of Telehandlers in Construction (referenced by HSE)",
+          "url": "https://cpa.uk.net/document/safe-use-of-telehandlers-second-revision/"
+        },
+        {
+          "label": "HSE: Temporary works",
+          "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+        },
+        {
+          "label": "TWf2024:03 Working Platforms – Design and construction of granular working platforms for construction plant",
+          "url": "https://www.twforum.org.uk/"
+        }
+      ]
+    },
+    {
+      "h": "Limitations",
+      "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named HSE press release. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site."
+    }
+  ]
+}

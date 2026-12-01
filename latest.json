@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-30T07:45:00+00:00",
-  "count": 87,
+  "updated": "2026-12-01T07:45:00+00:00",
+  "count": 88,
   "latest": [
+    {
+      "id": "2026-12-01-ross-shire-telehandler-ground-conditions",
+      "date": "2026-12-01",
+      "kicker": "HSE prosecutions",
+      "title": "Telehandler tips on loch bed: £300k fine for inadequate lifting plan and ground conditions",
+      "source": "https://press.hse.gov.uk/2026/11/30/engineering-firm-fined-300000-after-worker-seriously-injured-by-toppling-telehandler-at-highland-loch/"
+    },
     {
       "id": "2026-11-30-nasc-sg21-sheeting-flues-confined-spaces",
       "date": "2026-11-30",
@@ -64,13 +71,6 @@
       "kicker": "HSE update",
       "title": "Banbury: HSE working urgently with contractors to make the site safe",
       "source": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
-    },
-    {
-      "id": "2026-11-20-manchester-alan-turing-way-mine-shaft-temporary-works",
-      "date": "2026-11-20",
-      "kicker": "Daily briefing",
-      "title": "Alan Turing Way mine shaft: shored excavation and drilling platform as temporary works",
-      "source": "https://www.geplus.co.uk/news/project-news/manchester-road-repairs-underway-after-discovery-of-unrecorded-mine-shaft-20-11-2026/"
     }
   ]
 }
