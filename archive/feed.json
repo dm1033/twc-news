@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-01T07:45:00+00:00",
+  "updated": "2026-12-02T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-02-didcot-boiler-house-charges",
+      "date": "2026-12-02",
+      "kicker": "HSE / CPS charges",
+      "title": "Didcot A boiler-house collapse: corporate manslaughter charges after a decade",
+      "excerpt": "On 1 December 2026 the CPS, HSE and Thames Valley Police announced charges against two demolition companies and five individuals arising from the partial collapse of the boiler house at Didcot A Power Station on 23 February 2016. Four workers died and five were injured. The charges include corporate manslaughter and gross negligence manslaughter. Demolition of residual structures is temporary works: stability, sequence and load path must be controlled under BS 5975-1:2024.",
+      "tags": [
+        "HSE",
+        "Didcot",
+        "Demolition",
+        "Temporary stability",
+        "Corporate manslaughter",
+        "BS 5975",
+        "Sequence control"
+      ],
+      "linkedinReady": "Charges have been brought a decade after the Didcot A boiler-house collapse.\n\nOn 1 December 2026 the Crown Prosecution Service, HSE and Thames Valley Police announced that Coleman and Company Limited (trading as Colemans) and Bluebell (Leeds) Ltd (formerly Robinson & Birdsell) each face four counts of corporate manslaughter and two Health and Safety at Work Act offences. Five individuals also face charges, including gross negligence manslaughter. The first hearing is listed for 25 February 2027.\n\nThe boiler house partially collapsed on 23 February 2016 during demolition works. Ken Cresswell, John Shaw, Michael Collings and Christopher Huxtable died; five others were injured.\n\nFor contractors this is a stark reminder that demolition is temporary works. Progressive dismantling changes load paths and residual stability. The residual structure must be treated as a temporary works item: design brief, Temporary Works Register entry, competent design and check, controlled sequence, and permits. Provisional category only — to be confirmed by the TWC and the project temporary works procedure. Do not proceed until the stability assumptions for each stage have been reviewed and accepted.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Didcot #Demolition #BS5975 #Stability #CDM",
+      "body": [
+        {
+          "h": "What happened",
+          "p": "The boiler house at Didcot A Power Station partially collapsed on 23 February 2016 during demolition works. Four demolition workers died: Ken Cresswell (aged 57, Rotherham), John Shaw (aged 61, Rotherham), Michael Collings (aged 53, Teesside) and Christopher Huxtable (aged 34, Swansea). Five others were injured. On 1 December 2026 the Crown Prosecution Service, the Health and Safety Executive and Thames Valley Police announced that criminal charges had been brought. Postal requisitions were delivered that morning. Coleman and Company Limited (trading as Colemans) and Bluebell (Leeds) Ltd (formerly Robinson & Birdsell) each face four counts of corporate manslaughter under the Corporate Manslaughter and Corporate Homicide Act 2007 and two offences under the Health and Safety at Work etc. Act 1974 (sections 2(1) and 3(1)). Five individuals face charges including gross negligence manslaughter and duties under section 7 or section 37 of the 1974 Act. The first court hearing is listed at Westminster Magistrates’ Court on 25 February 2027. The investigation is described as one of the largest and most complex undertaken by Thames Valley Police and the HSE, relying on specialist expertise to determine the circumstances of the collapse."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Demolition work inherently involves temporary stability. As elements are removed, load paths change and residual sections can become unstable. The residual structure during progressive dismantling is temporary works under BS 5975-1:2024. It requires a design brief that captures the existing structure, the intended sequence, the stability assumptions at each stage, and the temporary measures needed to maintain integrity until the next stage is complete. CDM 2015 Regulation 19 requires that structures are stable and that any temporary works are properly designed and installed. Sequence changes, incomplete surveys of the existing fabric, or assumptions about residual capacity that are not verified can produce the conditions for collapse. The Didcot charges, brought more than a decade after the event, underline that the legal consequences of failures in planning, management and execution of demolition temporary works can be severe and long-lasting. Provisional category only — to be confirmed by the TWC and the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat the residual structure during demolition as temporary works. Enter it on the Temporary Works Register with a clear description of the stage, the stability measures and the hold points. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+            "Require a design brief that records the existing structure (surveys, as-built information, material condition), the proposed sequence, temporary support or restraint measures, and the criteria for release of each stage.",
+            "Confirm that the demolition sequence has been reviewed by a competent person and that any change to the sequence is controlled as a design change under the project temporary works procedure before work proceeds.",
+            "Inspect and verify residual stability at each hold point before further removal. Do not rely on visual assessment alone where the structure is complex or the consequences of failure are high.",
+            "Coordinate with the principal contractor and, where relevant, the permanent works designer or demolition engineer on load-path assumptions. Record the coordination.",
+            "Ensure permits to proceed, load or strike are issued only after the stage has been checked and accepted. Stop work if conditions differ from the design assumptions.",
+            "Brief the site team that any unexpected movement, cracking or change in residual capacity must be reported immediately and work stopped pending reassessment."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE Media Centre: Two companies and five people charged in connection with Didcot Power Station collapse (1 December 2026)",
+              "url": "https://press.hse.gov.uk/2026/12/01/two-companies-and-five-people-charged-in-connection-with-didcot-power-station-collapse/"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named HSE / CPS / Thames Valley Police press release. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site. Criminal proceedings are active; nothing in this briefing should be read as commentary on the merits of the charges."
+        }
+      ]
+    },
     {
       "id": "2026-12-01-ross-shire-telehandler-ground-conditions",
       "date": "2026-12-01",

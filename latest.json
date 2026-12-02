@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-01T07:45:00+00:00",
-  "count": 88,
+  "updated": "2026-12-02T07:45:00+00:00",
+  "count": 89,
   "latest": [
+    {
+      "id": "2026-12-02-didcot-boiler-house-charges",
+      "date": "2026-12-02",
+      "kicker": "HSE / CPS charges",
+      "title": "Didcot A boiler-house collapse: corporate manslaughter charges after a decade",
+      "source": "https://press.hse.gov.uk/2026/12/01/two-companies-and-five-people-charged-in-connection-with-didcot-power-station-collapse/"
+    },
     {
       "id": "2026-12-01-ross-shire-telehandler-ground-conditions",
       "date": "2026-12-01",
@@ -64,13 +71,6 @@
       "kicker": "CROSS learning",
       "title": "Sequence changes and permanent connections: CROSS 1588 learning for contractors",
       "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/bridge-girder-lifting-sequence-change-affects-splice-connection-1588"
-    },
-    {
-      "id": "2026-11-21-banbury-hse-making-safe-temporary-stability",
-      "date": "2026-11-21",
-      "kicker": "HSE update",
-      "title": "Banbury: HSE working urgently with contractors to make the site safe",
-      "source": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
     }
   ]
 }
