@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-02T07:45:00+00:00",
+  "updated": "2026-12-03T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-03-nasc-tg20-tg30-compliance-sheets",
+      "date": "2026-12-03",
+      "kicker": "NASC guidance",
+      "title": "NASC clarifies TG20 and TG30 compliance sheets: standard configurations are engineered",
+      "excerpt": "On 1 December 2026 NASC issued a clarification following social-media comments that risked confusion about TG20 and TG30 compliance sheets. The sheets are underpinned by extensive engineering calculations, testing and technical validation. Work at Height Regulations 2005 recognise generally recognised standard configurations as an alternative to individual strength and stability calculations. Absence of a site-specific calculation does not mean the configuration is unengineered. Bespoke design is required where the scaffold falls outside the parameters. Contractors must still plan, erect, inspect and manage within the limits of the sheet and under the project temporary works procedure.",
+      "tags": [
+        "NASC",
+        "TG20",
+        "TG30",
+        "Scaffold",
+        "Compliance sheets",
+        "BS 5975",
+        "Temporary works"
+      ],
+      "linkedinReady": "NASC has clarified that TG20 and TG30 compliance sheets are engineered standard configurations, not a substitute for thinking.\n\nOn 1 December 2026 the National Access and Scaffolding Confederation responded to social-media comments that risked confusing scaffold contractors, designers and clients. The Work at Height Regulations 2005 specifically recognise the use of generally recognised standard configurations as an alternative to undertaking individual strength and stability calculations for every scaffold. TG20 and TG30 sheets are underpinned by extensive engineering calculations, testing and technical validation through NASC and its technical partner CADS, and are supported by professional indemnity arrangements.\n\nThe absence of individual engineering calculations accompanying a compliance sheet does not mean those calculations have not been undertaken. The ePortal draws on a library of established, engineered standard configurations. A bespoke design is not automatically required for every compliance sheet; the ePortal identifies when a design is required, including where the proposed scaffold falls outside the configurations or parameters covered by the guidance.\n\nFor contractors the control remains the same under BS 5975-1:2024. Record the scaffold on the Temporary Works Register. Confirm that the configuration matches the compliance sheet parameters (loading, height, ties, base, etc.). Commission a bespoke design where the ePortal or the sheet says one is required. Inspect after erection, after alteration and at the intervals required by the Work at Height Regulations. Do not treat a compliance sheet as permission to ignore statutory duties or project temporary works procedures.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #NASC #TG20 #TG30 #Scaffold #BS5975 #CDM",
+      "body": [
+        {
+          "h": "What happened",
+          "p": "On 1 December 2026 the National Access and Scaffolding Confederation (NASC) published a clarification on the use of TG20 and TG30 compliance sheets. NASC stated that it was aware of several recent social-media comments about compliance sheets that contained factual inaccuracies and risked creating unnecessary confusion among scaffold contractors, designers and their clients. The clarification confirms that the Work at Height Regulations 2005 specifically recognise the use of generally recognised standard configurations as an alternative to undertaking individual strength and stability calculations. On publication of TG20, HSE acknowledged its role in providing a standard for traditional tube-and-fitting scaffolds. TG20 and TG30 compliance sheets are underpinned by extensive engineering calculations, testing and technical validation through the work of NASC and its technical partner CADS, and are supported by professional indemnity insurance arrangements. The absence of individual engineering calculations accompanying a compliance sheet does not mean that those calculations have not been undertaken. The ePortal draws upon a library of established, engineered standard configurations. CDM 2015 duties on those undertaking design activities do not impose a blanket requirement for engineering calculations to accompany every scaffold configuration. A bespoke scaffold design is not automatically required for every compliance sheet; the ePortal identifies when a design is required, including where the proposed scaffold falls outside the configurations or parameters covered by the relevant guidance."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Scaffold is temporary works. Standard does not automatically mean low risk. A TG20 or TG30 compliance sheet provides an engineered standard configuration that can be used without repeating the calculations for every scaffold that stays inside the defined parameters. It does not remove the need to plan the work, match the erected scaffold to the sheet, inspect it, or manage changes. Where the proposed arrangement falls outside the parameters (height, loading, ties, returns, base conditions, exposure, etc.), a bespoke design is required. Misunderstanding the status of the compliance sheet can lead either to unnecessary bespoke designs or, more dangerously, to scaffolds that are treated as “standard” when they are not. Under BS 5975-1:2024 the Temporary Works Coordinator must ensure the item is identified, registered and controlled. Provisional category only — to be confirmed by the TWC and the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Record every scaffold (tube-and-fitting or system) on the Temporary Works Register, even where a TG20 or TG30 compliance sheet is used. Note the sheet reference, the configuration parameters and any limitations. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+            "Confirm that the proposed scaffold falls inside the parameters of the selected compliance sheet (loading class, height, number of working platforms, tying pattern, base conditions, exposure, etc.). If the ePortal or the sheet indicates that a design is required, commission a competent bespoke design before erection.",
+            "Require the compliance sheet (or the bespoke design) to be available on site and briefed to the scaffold team. The erected scaffold must match the sheet or design.",
+            "Inspect after erection or alteration, after any event likely to have affected strength or stability, and at the intervals required by the Work at Height Regulations 2005 (including the 7-day inspection for construction working platforms from which a person could fall 2 m or more). Keep the Schedule 7 report.",
+            "Treat any change (additional loading, removal of ties, extension, change of use, weather event) as a change that must be controlled under the project temporary works procedure before work proceeds.",
+            "Do not present a compliance sheet as a substitute for a bespoke design where one is required. Do not assume that access to the ePortal alone satisfies the project temporary works procedure.",
+            "Coordinate with the principal contractor and, where relevant, the permanent works designer on interfaces (loading on existing structure, ties, exclusion zones). Record the coordination."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "NASC: NASC clarifies the use of TG20 and TG30 compliance sheets (1 December 2026)",
+              "url": "https://nasc.org.uk/resource/nasc-clarifies-the-use-of-tg20-and-tg30-compliance-sheets.html"
+            },
+            {
+              "label": "HSE: Scaffolds",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/scaffold.htm"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named NASC clarification. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site. TG20 and TG30 remain NASC guidance; project-specific requirements, client rules or higher-risk configurations may still require a bespoke design and independent check."
+        }
+      ]
+    },
     {
       "id": "2026-12-02-didcot-boiler-house-charges",
       "date": "2026-12-02",

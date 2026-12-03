@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-02T07:45:00+00:00",
-  "count": 89,
+  "updated": "2026-12-03T07:45:00+00:00",
+  "count": 90,
   "latest": [
+    {
+      "id": "2026-12-03-nasc-tg20-tg30-compliance-sheets",
+      "date": "2026-12-03",
+      "kicker": "NASC guidance",
+      "title": "NASC clarifies TG20 and TG30 compliance sheets: standard configurations are engineered",
+      "source": "https://nasc.org.uk/resource/nasc-clarifies-the-use-of-tg20-and-tg30-compliance-sheets.html"
+    },
     {
       "id": "2026-12-02-didcot-boiler-house-charges",
       "date": "2026-12-02",
@@ -64,13 +71,6 @@
       "kicker": "CROSS learning",
       "title": "Cavity wall close to collapse: emergency remedial works are temporary works",
       "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/cavity-wall-instability-caused-restraint-and-movement-issues-1589"
-    },
-    {
-      "id": "2026-11-22-cross-1588-sequence-change-splice-connection",
-      "date": "2026-11-22",
-      "kicker": "CROSS learning",
-      "title": "Sequence changes and permanent connections: CROSS 1588 learning for contractors",
-      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/bridge-girder-lifting-sequence-change-affects-splice-connection-1588"
     }
   ]
 }
