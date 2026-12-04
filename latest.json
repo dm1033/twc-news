@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-03T07:45:00+00:00",
-  "count": 90,
+  "updated": "2026-12-04T07:45:00+00:00",
+  "count": 91,
   "latest": [
+    {
+      "id": "2026-12-04-bragg-temporary-works-controls-breakdown",
+      "date": "2026-12-04",
+      "kicker": "Industry learning",
+      "title": "More than 50 years after Bragg: where temporary works controls still break down",
+      "source": "https://www.constructionmagazine.uk/2026/11/bragg-temporary-works-control-procedures-engineering-risk.html"
+    },
     {
       "id": "2026-12-03-nasc-tg20-tg30-compliance-sheets",
       "date": "2026-12-03",
@@ -64,13 +71,6 @@
       "kicker": "Guidance",
       "title": "CISRS remains in CSCS Alliance: scaffolder competence clarity for temporary works",
       "source": "https://nasc.org.uk/resource/cisrs-agrees-new-deal-with-clc-and-cscs.html"
-    },
-    {
-      "id": "2026-11-23-cross-1589-cavity-wall-instability",
-      "date": "2026-11-23",
-      "kicker": "CROSS learning",
-      "title": "Cavity wall close to collapse: emergency remedial works are temporary works",
-      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/cavity-wall-instability-caused-restraint-and-movement-issues-1589"
     }
   ]
 }

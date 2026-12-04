@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-04-bragg-temporary-works-controls-breakdown",
+  "date": "2026-12-04",
+  "kicker": "Industry learning",
+  "title": "More than 50 years after Bragg: where temporary works controls still break down",
+  "excerpt": "A 30 November 2026 review of recent CROSS-UK reports and an HSE prosecution shows that temporary works failures still occur at the interfaces Bragg sought to close: incomplete load paths, uncontrolled sequence changes and inspections that do not verify an engineering basis. CROSS Report 1539 (propping without checking the existing structure), Report 1479 (sequence change introducing lateral-torsional buckling), Report 1388 (premature strut removal) and the Paxton House platform collapse all illustrate the same pattern. BS 5975-1:2024 and CDM 2015 still require the Temporary Works Coordinator to ensure the full load path, change control and competent verification before work proceeds.",
+  "tags": [
+    "Bragg Report",
+    "Temporary works",
+    "CROSS",
+    "HSE",
+    "Load path",
+    "Change control",
+    "BS 5975",
+    "CDM"
+  ],
+  "linkedinReady": "More than 50 years after Bragg, temporary works controls still break down at the same interfaces.\n\nA review published on 30 November 2026 examined four recent CROSS-UK reports and an HSE prosecution. The pattern is familiar: design briefs that stop at the prop rather than the full load path, sequence changes that are not returned to the Temporary Works Coordinator, and inspection forms completed without an engineering basis.\n\nCROSS-UK Report 1539 (May 2026) described heavy-duty props proposed for column replacement. The props were sized for the forces assigned to them, but there was no evidence the existing beams and slabs had been checked. Opening-up showed they would fail in bending and shear. Report 1479 recorded a change from paired to individual beam lifts that introduced a lateral-torsional buckling risk under wet concrete. Report 1388 described a raking strut removed because it obstructed other work. At Paxton House the HSE found temporary platforms with no design and no safe-load calculation; an inspection form had been completed by someone who was not a competent Temporary Works Coordinator.\n\nBragg called for design briefs, competent checking, coordination, inspections and formal authorisation to load or strike. Those principles remain in BS 5975-1:2024. The cases show that the procedure only works when the Temporary Works Coordinator has the information, the competence and the authority to stop the work until the engineering decision is complete.\n\nFor contractors: require the design brief to demand verification of the full load path through the existing structure. Treat every sequence or method change as a design change that returns to the TWC before work proceeds. Do not accept an inspection that cannot be checked against a defined technical requirement. Provisional category only — to be confirmed by the TWC and the project temporary works procedure.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Bragg #CROSS #HSE #BS5975 #LoadPath #ChangeControl #CDM #TWC",
+  "body": [
+    {
+      "h": "What was reported",
+      "p": "On 30 November 2026 London Construction Magazine published a review of temporary works control failures more than 50 years after the Bragg Report. The article examined three CROSS-UK reports and one HSE prosecution from 2025–2026. CROSS-UK Report 1539 (published 14 May 2026) concerned temporary propping for the replacement of a defective reinforced-concrete column carrying an estimated characteristic load exceeding 1,165 kN. The proposed props were capable of taking the forces assigned to them, but no evidence was found that the designer had checked whether the existing beams and slabs could transfer those loads. Opening-up works showed the existing structure would fail in bending and shear. CROSS-UK Report 1479 (published 13 January 2026) recorded a late change on an approximately 20 m filler-beam bridge deck from lifting connected pairs of steel beams to lifting individual beams. The change introduced a temporary stability risk of lateral-torsional buckling under the weight of wet concrete, with a reported utilisation exceeding 200 % if the beams remained unbraced. CROSS-UK Report 1388 (published 26 August 2025) described a 600 mm pipe-pile retaining wall with raking props; one strut was removed because it obstructed work on a transfer slab, leaving a section of the temporary works in an unsafe condition. The HSE prosecution report of 15 June 2026 concerned the collapse of temporary wooden platforms at Paxton House, City of London, on 23 February 2024. The platforms, installed to catch concrete cores and debris, had no design and no calculation of safe loading. An inspection form had been completed but failed to identify the absence of design; the person completing it was not a competent Temporary Works Coordinator. Roots Contractors Limited and Diacutt Limited were fined £19,333 and £13,000 respectively."
+    },
+    {
+      "h": "Why it matters for contractors",
+      "p": "The Bragg Report (1975) responded to falsework collapses by requiring properly prepared design briefs, competent design and checking, clear coordination of temporary works, communication with permanent works designers, inspections, and formal authorisation before loading or dismantling. Those principles were incorporated into BS 5975 and remain in BS 5975-1:2024. The recent cases show that failures still occur at the interfaces Bragg identified: the boundary between temporary works components and the existing or permanent structure, the control of changes to sequence or method, and the distinction between completing a form and verifying an engineering basis. CDM 2015 Regulation 19 requires that any temporary support or structure be designed, installed and maintained to withstand foreseeable loads and used only for its intended purpose. A prop sized for its own capacity does not establish a viable load path through the existing beams, slabs or foundations. A sequence change that is not returned to the Temporary Works Coordinator can invalidate the checked design. An inspection record that does not reference a defined technical requirement cannot confirm safety. Provisional category only — to be confirmed by the TWC and the project temporary works procedure."
+    },
+    {
+      "h": "Practical TWC / TWS control points",
+      "ul": [
+        "Require every design brief for temporary works that transfer load into an existing structure to include explicit verification of the full load path (existing beams, slabs, walls, foundations and any redistributed loading). Do not accept a design that addresses only the temporary component. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+        "Treat any proposed change to construction sequence, method of erection, or temporary support arrangement as a design change. Return it to the Temporary Works Coordinator and the relevant designers for reassessment and, where required, re-checking before the changed work proceeds.",
+        "Confirm that the person carrying out inspections of temporary works is competent to recognise when the underlying design information is missing or incomplete. An inspection form alone does not establish that the item has been designed for the loads that will be applied.",
+        "Ensure the Temporary Works Register records the design brief status, the checking category, any outstanding load-path verifications, and the hold points for sequence or method changes.",
+        "Do not issue a permit to load, proceed or strike until the relevant engineering decision (load path, sequence, residual stability) has been reviewed and accepted under the project temporary works procedure.",
+        "Coordinate with the permanent works designer or independent checker where temporary works impose additional loads or alter the intended construction sequence. Record the coordination.",
+        "Stop work and reassess if site conditions, residual capacity or the method differ from the assumptions in the accepted design. Brief the site team that unexpected movement or obstruction of temporary supports must be reported immediately."
+      ]
+    },
+    {
+      "h": "Sources",
+      "sources": [
+        {
+          "label": "London Construction Magazine: More Than 50 Years After Bragg: Where Temporary Works Controls Still Break Down (30 November 2026)",
+          "url": "https://www.constructionmagazine.uk/2026/11/bragg-temporary-works-control-procedures-engineering-risk.html"
+        },
+        {
+          "label": "CROSS-UK Report 1539: Temporary works failed to consider possibility of existing reinforced concrete (RC) slab and beam failing (14 May 2026)",
+          "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/temporary-works-fail-consider-possibility-concrete-failing-1539"
+        },
+        {
+          "label": "CROSS-UK Report 1479: Temporary stability risk due to construction changes on bridge deck (13 January 2026)",
+          "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/temporary-stability-risk-due-construction-changes-1479"
+        },
+        {
+          "label": "CROSS-UK Report 1388: Temporary works strut removed prematurely (26 August 2025)",
+          "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/temporary-works-struct-removed-prematurely-1388"
+        },
+        {
+          "label": "HSE: Two firms fined after worker fractures neck during platform collapse (15 June 2026)",
+          "url": "https://press.hse.gov.uk/2026/06/15/two-firms-fined-after-worker-fractures-neck-during-platform-collapse/"
+        },
+        {
+          "label": "HSE: Temporary works guidance",
+          "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+        },
+        {
+          "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+          "url": "https://www.bsigroup.com/"
+        }
+      ]
+    },
+    {
+      "h": "Limitations",
+      "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named CROSS-UK reports, HSE prosecution report and the London Construction Magazine review. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site. Provisional categories and control points are indicative only and must be confirmed by the Temporary Works Coordinator under the project temporary works procedure."
+    }
+  ]
+}
