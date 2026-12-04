@@ -1,1 +1,1285 @@
-CONTENT_FROM_FILE
+{
+  "updated": "2026-12-03T07:45:00+00:00",
+  "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
+  "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
+  "posts": [
+    {
+      "id": "2026-12-03-nasc-tg20-tg30-compliance-sheets",
+      "date": "2026-12-03",
+      "kicker": "NASC guidance",
+      "title": "NASC clarifies TG20 and TG30 compliance sheets: standard configurations are engineered",
+      "excerpt": "On 1 December 2026 NASC issued a clarification following social-media comments that risked confusion about TG20 and TG30 compliance sheets. The sheets are underpinned by extensive engineering calculations, testing and technical validation. Work at Height Regulations 2005 recognise generally recognised standard configurations as an alternative to individual strength and stability calculations. Absence of a site-specific calculation does not mean the configuration is unengineered. Bespoke design is required where the scaffold falls outside the parameters. Contractors must still plan, erect, inspect and manage within the limits of the sheet and under the project temporary works procedure.",
+      "tags": [
+        "NASC",
+        "TG20",
+        "TG30",
+        "Scaffold",
+        "Compliance sheets",
+        "BS 5975",
+        "Temporary works"
+      ],
+      "linkedinReady": "NASC has clarified that TG20 and TG30 compliance sheets are engineered standard configurations, not a substitute for thinking.\n\nOn 1 December 2026 the National Access and Scaffolding Confederation responded to social-media comments that risked confusing scaffold contractors, designers and clients. The Work at Height Regulations 2005 specifically recognise the use of generally recognised standard configurations as an alternative to undertaking individual strength and stability calculations for every scaffold. TG20 and TG30 sheets are underpinned by extensive engineering calculations, testing and technical validation through NASC and its technical partner CADS, and are supported by professional indemnity arrangements.\n\nThe absence of individual engineering calculations accompanying a compliance sheet does not mean those calculations have not been undertaken. The ePortal draws on a library of established, engineered standard configurations. A bespoke design is not automatically required for every compliance sheet; the ePortal identifies when a design is required, including where the proposed scaffold falls outside the configurations or parameters covered by the guidance.\n\nFor contractors the control remains the same under BS 5975-1:2024. Record the scaffold on the Temporary Works Register. Confirm that the configuration matches the compliance sheet parameters (loading, height, ties, base, etc.). Commission a bespoke design where the ePortal or the sheet says one is required. Inspect after erection, after alteration and at the intervals required by the Work at Height Regulations. Do not treat a compliance sheet as permission to ignore statutory duties or project temporary works procedures.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #NASC #TG20 #TG30 #Scaffold #BS5975 #CDM",
+      "body": [
+        {
+          "h": "What happened",
+          "p": "On 1 December 2026 the National Access and Scaffolding Confederation (NASC) published a clarification on the use of TG20 and TG30 compliance sheets. NASC stated that it was aware of several recent social-media comments about compliance sheets that contained factual inaccuracies and risked creating unnecessary confusion among scaffold contractors, designers and their clients. The clarification confirms that the Work at Height Regulations 2005 specifically recognise the use of generally recognised standard configurations as an alternative to undertaking individual strength and stability calculations. On publication of TG20, HSE acknowledged its role in providing a standard for traditional tube-and-fitting scaffolds. TG20 and TG30 compliance sheets are underpinned by extensive engineering calculations, testing and technical validation through the work of NASC and its technical partner CADS, and are supported by professional indemnity insurance arrangements. The absence of individual engineering calculations accompanying a compliance sheet does not mean that those calculations have not been undertaken. The ePortal draws upon a library of established, engineered standard configurations. CDM 2015 duties on those undertaking design activities do not impose a blanket requirement for engineering calculations to accompany every scaffold configuration. A bespoke scaffold design is not automatically required for every compliance sheet; the ePortal identifies when a design is required, including where the proposed scaffold falls outside the configurations or parameters covered by the relevant guidance."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Scaffold is temporary works. Standard does not automatically mean low risk. A TG20 or TG30 compliance sheet provides an engineered standard configuration that can be used without repeating the calculations for every scaffold that stays inside the defined parameters. It does not remove the need to plan the work, match the erected scaffold to the sheet, inspect it, or manage changes. Where the proposed arrangement falls outside the parameters (height, loading, ties, returns, base conditions, exposure, etc.), a bespoke design is required. Misunderstanding the status of the compliance sheet can lead either to unnecessary bespoke designs or, more dangerously, to scaffolds that are treated as “standard” when they are not. Under BS 5975-1:2024 the Temporary Works Coordinator must ensure the item is identified, registered and controlled. Provisional category only — to be confirmed by the TWC and the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Record every scaffold (tube-and-fitting or system) on the Temporary Works Register, even where a TG20 or TG30 compliance sheet is used. Note the sheet reference, the configuration parameters and any limitations. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+            "Confirm that the proposed scaffold falls inside the parameters of the selected compliance sheet (loading class, height, number of working platforms, tying pattern, base conditions, exposure, etc.). If the ePortal or the sheet indicates that a design is required, commission a competent bespoke design before erection.",
+            "Require the compliance sheet (or the bespoke design) to be available on site and briefed to the scaffold team. The erected scaffold must match the sheet or design.",
+            "Inspect after erection or alteration, after any event likely to have affected strength or stability, and at the intervals required by the Work at Height Regulations 2005 (including the 7-day inspection for construction working platforms from which a person could fall 2 m or more). Keep the Schedule 7 report.",
+            "Treat any change (additional loading, removal of ties, extension, change of use, weather event) as a change that must be controlled under the project temporary works procedure before work proceeds.",
+            "Do not present a compliance sheet as a substitute for a bespoke design where one is required. Do not assume that access to the ePortal alone satisfies the project temporary works procedure.",
+            "Coordinate with the principal contractor and, where relevant, the permanent works designer on interfaces (loading on existing structure, ties, exclusion zones). Record the coordination."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "NASC: NASC clarifies the use of TG20 and TG30 compliance sheets (1 December 2026)",
+              "url": "https://nasc.org.uk/resource/nasc-clarifies-the-use-of-tg20-and-tg30-compliance-sheets.html"
+            },
+            {
+              "label": "HSE: Scaffolds",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/scaffold.htm"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named NASC clarification. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site. TG20 and TG30 remain NASC guidance; project-specific requirements, client rules or higher-risk configurations may still require a bespoke design and independent check."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-didcot-boiler-house-charges",
+      "date": "2026-12-02",
+      "kicker": "HSE / CPS charges",
+      "title": "Didcot A boiler-house collapse: corporate manslaughter charges after a decade",
+      "excerpt": "On 1 December 2026 the CPS, HSE and Thames Valley Police announced charges against two demolition companies and five individuals arising from the partial collapse of the boiler house at Didcot A Power Station on 23 February 2016. Four workers died and five were injured. The charges include corporate manslaughter and gross negligence manslaughter. Demolition of residual structures is temporary works: stability, sequence and load path must be controlled under BS 5975-1:2024.",
+      "tags": [
+        "HSE",
+        "Didcot",
+        "Demolition",
+        "Temporary stability",
+        "Corporate manslaughter",
+        "BS 5975",
+        "Sequence control"
+      ],
+      "linkedinReady": "Charges have been brought a decade after the Didcot A boiler-house collapse.\n\nOn 1 December 2026 the Crown Prosecution Service, HSE and Thames Valley Police announced that Coleman and Company Limited (trading as Colemans) and Bluebell (Leeds) Ltd (formerly Robinson & Birdsell) each face four counts of corporate manslaughter and two Health and Safety at Work Act offences. Five individuals also face charges, including gross negligence manslaughter. The first hearing is listed for 25 February 2027.\n\nThe boiler house partially collapsed on 23 February 2016 during demolition works. Ken Cresswell, John Shaw, Michael Collings and Christopher Huxtable died; five others were injured.\n\nFor contractors this is a stark reminder that demolition is temporary works. Progressive dismantling changes load paths and residual stability. The residual structure must be treated as a temporary works item: design brief, Temporary Works Register entry, competent design and check, controlled sequence, and permits. Provisional category only — to be confirmed by the TWC and the project temporary works procedure. Do not proceed until the stability assumptions for each stage have been reviewed and accepted.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Didcot #Demolition #BS5975 #Stability #CDM",
+      "body": [
+        {
+          "h": "What happened",
+          "p": "The boiler house at Didcot A Power Station partially collapsed on 23 February 2016 during demolition works. Four demolition workers died: Ken Cresswell (aged 57, Rotherham), John Shaw (aged 61, Rotherham), Michael Collings (aged 53, Teesside) and Christopher Huxtable (aged 34, Swansea). Five others were injured. On 1 December 2026 the Crown Prosecution Service, the Health and Safety Executive and Thames Valley Police announced that criminal charges had been brought. Postal requisitions were delivered that morning. Coleman and Company Limited (trading as Colemans) and Bluebell (Leeds) Ltd (formerly Robinson & Birdsell) each face four counts of corporate manslaughter under the Corporate Manslaughter and Corporate Homicide Act 2007 and two offences under the Health and Safety at Work etc. Act 1974 (sections 2(1) and 3(1)). Five individuals face charges including gross negligence manslaughter and duties under section 7 or section 37 of the 1974 Act. The first court hearing is listed at Westminster Magistrates’ Court on 25 February 2027. The investigation is described as one of the largest and most complex undertaken by Thames Valley Police and the HSE, relying on specialist expertise to determine the circumstances of the collapse."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Demolition work inherently involves temporary stability. As elements are removed, load paths change and residual sections can become unstable. The residual structure during progressive dismantling is temporary works under BS 5975-1:2024. It requires a design brief that captures the existing structure, the intended sequence, the stability assumptions at each stage, and the temporary measures needed to maintain integrity until the next stage is complete. CDM 2015 Regulation 19 requires that structures are stable and that any temporary works are properly designed and installed. Sequence changes, incomplete surveys of the existing fabric, or assumptions about residual capacity that are not verified can produce the conditions for collapse. The Didcot charges, brought more than a decade after the event, underline that the legal consequences of failures in planning, management and execution of demolition temporary works can be severe and long-lasting. Provisional category only — to be confirmed by the TWC and the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat the residual structure during demolition as temporary works. Enter it on the Temporary Works Register with a clear description of the stage, the stability measures and the hold points. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+            "Require a design brief that records the existing structure (surveys, as-built information, material condition), the proposed sequence, temporary support or restraint measures, and the criteria for release of each stage.",
+            "Confirm that the demolition sequence has been reviewed by a competent person and that any change to the sequence is controlled as a design change under the project temporary works procedure before work proceeds.",
+            "Inspect and verify residual stability at each hold point before further removal. Do not rely on visual assessment alone where the structure is complex or the consequences of failure are high.",
+            "Coordinate with the principal contractor and, where relevant, the permanent works designer or demolition engineer on load-path assumptions. Record the coordination.",
+            "Ensure permits to proceed, load or strike are issued only after the stage has been checked and accepted. Stop work if conditions differ from the design assumptions.",
+            "Brief the site team that any unexpected movement, cracking or change in residual capacity must be reported immediately and work stopped pending reassessment."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE Media Centre: Two companies and five people charged in connection with Didcot Power Station collapse (1 December 2026)",
+              "url": "https://press.hse.gov.uk/2026/12/01/two-companies-and-five-people-charged-in-connection-with-didcot-power-station-collapse/"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named HSE / CPS / Thames Valley Police press release. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site. Criminal proceedings are active; nothing in this briefing should be read as commentary on the merits of the charges."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-ross-shire-telehandler-ground-conditions",
+      "date": "2026-12-01",
+      "kicker": "HSE prosecutions",
+      "title": "Telehandler tips on loch bed: £300k fine for inadequate lifting plan and ground conditions",
+      "excerpt": "HSE fined Ross-shire Engineering Limited £300,000 after a telehandler tipped forward when a stabiliser slipped from a ~250 mm ledge in the bed of Loch Glass during removal of a temporary water pump pontoon. The lifting plan was basic, prepared by an untrained site manager, treated the operation as a non-crane lift, and failed to address the uneven loch bed or control the position of the slinger. Ground conditions for plant stabilisers are a temporary works interface.",
+      "tags": [
+        "HSE",
+        "Telehandler",
+        "Lifting",
+        "Ground conditions",
+        "Temporary works",
+        "LOLER",
+        "Working platforms"
+      ],
+      "linkedinReady": "A telehandler stabiliser slipped from a ledge in a loch bed and the machine tipped forward, pinning a worker to a pontoon.\n\nOn 25 October 2023 Ross Gluyas, site supervisor for Pontoonworks Ltd, was attaching a sling to an anchor weight on a temporary pump pontoon at Loch Glass. Ross-shire Engineering Limited, the principal contractor, had elected to use a telehandler because a crane could not get close enough. The stabiliser slipped off a ledge later measured at about 250 mm. The machine tipped; its carriage and forks fell onto Mr Gluyas, who suffered fractures to his lower back and sacrum. He continues to report pain and difficulty walking and sleeping.\n\nHSE found the lifting plan was basic and generic. It identified ground conditions as a possible risk but did not specify the action required. It was prepared by a site manager who had not been trained to prepare lifting plans and was not shared with the pontoon contractor. After the incident a crane was used for the second pontoon.\n\nFor temporary works this is the classic plant-support interface. Soft, sloping or uneven ground under stabilisers or outriggers is not a minor operational detail; it is a temporary works item. The design brief (or lifting plan) must state the required bearing capacity, any mats or platforms needed, and the inspection before the lift. Record it on the Temporary Works Register. Provisional category only — to be confirmed under the project temporary works procedure. Do not proceed until the support surface has been verified for the loads and geometry of the planned operation.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Telehandler #GroundConditions #LOLER #BS5975 #WorkingPlatforms",
+      "body": [
+        {
+          "h": "What happened",
+          "p": "On 25 October 2023 a telehandler operated by Ross-shire Engineering Limited tipped forward while removing anchor weights from a temporary water-pump pontoon on Loch Glass near Evanton, Ross-shire. The front stabilisers had been positioned on the loch bed. A stabiliser slipped from a ledge later measured at approximately 250 mm. The machine tipped; its carriage and forks fell onto Ross Gluyas (then 37), a site supervisor employed by Pontoonworks Ltd who was kneeling on the pontoon attaching a sling. He suffered fractures to his lower back and sacrum and continues to report pain and difficulty walking and sleeping. Scottish Water had installed the temporary pump during drought conditions. Ross-shire Engineering was the principal contractor for removal and had contracted Pontoonworks to dismantle the pontoon. A crane could not be positioned close enough, so a telehandler was used. After the incident, at HSE request, a crane was used for a second pontoon."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Ground conditions under plant stabilisers, outriggers or tracks are a temporary works interface. Soft, sloping, uneven or submerged ground can cause a machine to tip even when the lifting plan appears adequate on paper. HSE found that the lifting operation had not been properly planned. It was treated as a non-crane lift; the plan was basic and generic; it identified ground conditions as a possible risk but did not specify the action required; it failed to consider the uneven loch bed; it was prepared by a site manager who had not been trained to prepare lifting plans; and it was not shared with the pontoon contractor. The system of work also placed the slinger close to the forks. LOLER Regulation 8(1) requires that lifting operations are properly planned by a competent person, appropriately supervised and carried out in a safe manner. Where the support surface for the plant itself must be prepared, assessed or strengthened, that surface is temporary works under BS 5975-1:2024 and must be controlled through the project temporary works procedure. CDM 2015 duties to plan, manage and monitor so as not to create risk apply to the interface."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat the support surface for any telehandler, crane, MEWP or other plant that relies on stabilisers, outriggers or tracks as a temporary works item when ground conditions are soft, sloping, uneven, variable or otherwise uncertain. Record it on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+            "Require a design brief (or equivalent within the lifting plan) that states plant mass, reaction loads, required bearing capacity, any mats, plates or platforms needed, and the inspection criteria before the operation starts.",
+            "Confirm that the person preparing the lifting plan is competent to do so and that the plan is communicated to every person involved, including subcontractors working on or near the plant.",
+            "Inspect the support surface immediately before the lift and after any change in position, water level, weather or loading. Do not rely on a generic risk identification that does not specify the control.",
+            "Where a standard granular working platform or proprietary mat system is required, follow the manufacturer’s data and the project temporary works procedure (see TWf2024:03 for granular platforms).",
+            "Stop the operation if the actual ground geometry or strength differs from the plan. Reassess before proceeding. A change in position that places stabilisers on an unassessed ledge or soft spot is a change that must be controlled.",
+            "Keep the slinger / banksman clear of the danger zone under the carriage or forks. Slinging over the forks is not acceptable practice."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE Media Centre: Engineering firm fined £300,000 after worker seriously injured by toppling telehandler at Highland loch (30 November 2026)",
+              "url": "https://press.hse.gov.uk/2026/11/30/engineering-firm-fined-300000-after-worker-seriously-injured-by-toppling-telehandler-at-highland-loch/"
+            },
+            {
+              "label": "CPA / industry: Safe Use of Telehandlers in Construction (referenced by HSE)",
+              "url": "https://cpa.uk.net/document/safe-use-of-telehandlers-second-revision/"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            },
+            {
+              "label": "TWf2024:03 Working Platforms – Design and construction of granular working platforms for construction plant",
+              "url": "https://www.twforum.org.uk/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named HSE press release. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-nasc-sg21-sheeting-flues-confined-spaces",
+      "date": "2026-11-30",
+      "kicker": "Guidance / NASC",
+      "title": "NASC SG21:26: sheeting and encapsulation can create confined-space and flue risks",
+      "excerpt": "NASC published SG21:26 on 26 November 2026, updating guidance on planning and work in or around confined spaces for scaffolding contractors. Key points include that sheeting, encapsulation or temporary roofs can restrict ventilation or allow flue gases to discharge into an enclosed scaffold, creating carbon monoxide risks even without entry. Contractors must identify gas, oil, biomass or solid-fuel flues before installing sheeting and agree controls with the client. This is temporary works interface control under BS 5975-1:2024.",
+      "tags": [
+        "NASC",
+        "SG21",
+        "Scaffolding",
+        "Confined spaces",
+        "Sheeting",
+        "Flues",
+        "Temporary works",
+        "BS 5975"
+      ],
+      "linkedinReady": "Sheeting a scaffold can turn a routine access structure into a confined-space or flue-obstruction risk.\n\nOn 26 November 2026 NASC published SG21:26, its updated guidance on Safe Planning and Work in Confined Spaces. The note is clear: scaffolding contractors do not always enter confined spaces. They can work next to them, erect scaffolds over them, affect ventilation without entering, or create one themselves through encapsulation with sheeting.\n\nBefore installing scaffold sheeting, encapsulation or temporary roofs, the guidance requires contractors to identify any gas, oil, biomass or solid-fuel appliance flues serving the building. Restricting natural ventilation or discharging flue gases into an enclosed scaffold can cause a dangerous build-up of carbon monoxide or other combustion products. Suitable controls must be agreed with the client before encapsulation is completed.\n\nThis is temporary works. The design brief for any sheeted or encapsulated scaffold against an occupied or occupied-adjacent building must capture existing flues, vents and ventilation paths. Record the item and the interface on the Temporary Works Register. Provisional category only — to be confirmed under the project temporary works procedure. Inspect after erection and after any sheeting is added. Where a building remains occupied, coordinate with the building manager and stop if occupant reports of boiler problems or ventilation issues arise.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #NASC #SG21 #Scaffolding #ConfinedSpaces #BS5975 #CDM",
+      "body": [
+        {
+          "h": "What has been published",
+          "p": "NASC published SG21:26 Safe Planning and Work in Confined Spaces on 26 November 2026. The guidance provides practical information for scaffolding contractors on the planning, erection, alteration and dismantling of scaffolds in or around confined spaces. It applies to commercial, industrial and offshore scaffolding operations. Five key messages emphasise that confined spaces are inherently dangerous, that the hierarchy of controls should be applied at planning and design (avoid entry if possible), that rescue planning and equipment must be in place before work starts, and that specialist advice should be sought where competence is lacking. Importantly, the guidance states that scaffolding contractors do not always enter confined spaces: they can work next to them, erect scaffolds over them, affect ventilation without entering, or create one themselves through encapsulation with sheeting."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Sheeting, encapsulation and temporary roofs are common temporary works. When they restrict natural ventilation or allow flue gases from gas, oil, biomass or solid-fuel appliances to discharge into an enclosed scaffold, they create a foreseeable risk of carbon monoxide or other combustion-product build-up. This risk exists even if scaffolders never enter the affected space. Recent site reports (including the Hoxton/Hackney boiler-flue sheeting case) illustrate the same interface. Any scaffold or temporary enclosure that can affect existing building services, ventilation or occupant safety is temporary works under BS 5975-1:2024. It must be identified in the design brief, entered on the Temporary Works Register, and controlled through the project temporary works procedure. CDM 2015 duties to plan, manage and monitor construction work so as not to create risk to persons extend to these interfaces. Confined Spaces Regulations 1997 and associated HSE guidance apply where a confined space is created or entered."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Include existing building services (boiler flues, vents, extract ducts, windows used for ventilation) in the temporary works design brief before any sheeting or encapsulation design is finalised.",
+            "Survey and mark the location of all flues and ventilation terminals; do not cover them with sheeting, boards or debris netting without an agreed temporary arrangement confirmed with the client.",
+            "Record the scaffold, sheeting/encapsulation and any service or confined-space interface on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+            "Apply the hierarchy: avoid creating a confined space if reasonably practicable. If sheeting is required, confirm controls (clearance, temporary venting, monitoring or isolation) are in place before encapsulation is completed.",
+            "Inspect after erection and after any subsequent addition of sheeting or netting. Confirm clearances and ventilation paths are maintained.",
+            "Brief the site team that reports of boiler malfunction, unusual vibration, or occupant complaints about ventilation or heating must be escalated immediately to the TWC and principal contractor.",
+            "Where entry into a confined space cannot be avoided, ensure only trained personnel enter under a strict, authorised and tested safe system of work, with rescue arrangements ready before work starts. Seek specialist advice if the contractor lacks relevant competence.",
+            "Cost and programme implications of permits, monitoring, standby and rescue should be identified before quotation, as SG21:26 notes."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "NASC: Guidance update – Safe Planning and Work in Confined Spaces (SG21:26), 26 November 2026",
+              "url": "https://nasc.org.uk/resource/guidance-update-safe-planning-and-work-in-confined-spaces.html"
+            },
+            {
+              "label": "NASC: SG21:26 Safe Planning and Work in Confined Spaces (product page)",
+              "url": "https://nasc.org.uk/product/sg21-26-entry-into-confined-spaces-digital-download-pdf-format.html"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            },
+            {
+              "label": "HSE: Confined spaces",
+              "url": "https://www.hse.gov.uk/confinedspace/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named NASC publication and related HSE guidance. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-banbury-council-emergency-powers-residual-risk",
+      "date": "2026-11-29",
+      "kicker": "HSE / Council update",
+      "title": "Banbury: council uses emergency powers as residual structural risk persists",
+      "excerpt": "Cherwell District Council has used Section 78 of the Building Act 1984 to secure the partially collapsed building and scaffolding at 2 Cherwell Street, Banbury, after the developer failed to provide an acceptable solution. HSE continues to investigate the 21 October 2026 partial collapse (nine workers on site; two injured). Residual stability, scaffold remediation and public interface remain controlled temporary works under BS 5975-1:2024 and CDM 2015.",
+      "tags": [
+        "HSE",
+        "Temporary works",
+        "Structural stability",
+        "Scaffolding",
+        "Banbury",
+        "BS 5975",
+        "CDM",
+        "Public interface"
+      ],
+      "linkedinReady": "Residual risk after a partial collapse does not wait for the investigation to finish.\n\nOn 21 October 2026 an apartment block under construction on Cherwell Street in Banbury partially collapsed alongside scaffolding. Nine workers were on site; two were taken to hospital. HSE is investigating. By late November, Cherwell District Council inspections had identified a significant risk of further structural failure and further deterioration of the scaffolding. After repeated efforts by HSE to secure an acceptable solution from the developer, the council has now used emergency powers under Section 78 of the Building Act 1984 to carry out urgent safety work, served formal notice on the landowner, and engaged a competent contractor.\n\nThe permanent structure is incomplete and compromised. Any propping, scaffold remediation, controlled dismantling, exclusion zones or public interface measures needed to remove the danger are temporary works. They belong on the Temporary Works Register under BS 5975-1:2024. CDM 2015 Regulation 19 requires practicable steps so that any new or existing structure does not collapse where construction work may leave it in a temporary state of weakness or instability.\n\nFor every contractor the control points remain the same: design brief for the temporary condition, verified load path, competent inspection, permit-to-use, and a live register that covers residual risk after an event as well as planned work. Do not allow unauthorised alterations while residual risk remains.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Banbury #StructuralStability #Scaffolding #BS5975 #CDM",
+      "body": [
+        {
+          "h": "What has been reported",
+          "p": "On 21 October 2026 an apartment block under construction at 2 Cherwell Street, Banbury, partially collapsed alongside scaffolding. Thames Valley Police reported nine workers on site; two were taken to hospital. HSE launched an investigation and has been providing advice to the contractor responsible for making the site safe. Subsequent Cherwell District Council inspections identified a significant risk of further structural failure and further deterioration of the collapsed scaffolding. The road has been closed or partially closed for public safety. On or around 27–28 November 2026 the council exercised powers under Section 78 of the Building Act 1984 to carry out urgent safety work, served formal notice on the landowner, and identified a suitably qualified and competent contractor to undertake the works after the developer had not provided an acceptable solution. HSE investigation into the cause remains ongoing; no cause has been published."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "A partial collapse of a building under construction with associated scaffolding leaves a residual structural risk that must be controlled whether or not the principal contractor has yet delivered an acceptable make-safe solution. The permanent structure is incomplete and compromised. Any temporary supports, propping, scaffold remediation, controlled dismantling, exclusion zones or public interface measures required to remove the danger and prevent further injury are temporary works. They fall under the project temporary works procedure and BS 5975-1:2024. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. Residual risk after an incident is not exempt from those controls, and public interface measures form part of the temporary works system until the site is made safe."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat residual stability measures after any partial collapse, scaffold remediation, propping of compromised structure, and associated exclusion or public protection as temporary works items on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure.",
+            "Require a design brief for any temporary condition created by the incident or by the works to make the site safe. Confirm the load path is verified before loading or further alteration.",
+            "Ensure competent inspection of remaining scaffold, temporary supports and the interface with the permanent structure before any permit-to-use or further work. Re-inspect after adverse weather or any further movement.",
+            "Control the sequence for making safe, dismantling or remediation so that temporary conditions are assessed and communicated between permanent works and temporary works designers.",
+            "Maintain exclusion zones and public interface controls until residual risk is reduced. Falling debris and further structural failure remain foreseeable until the site is made safe.",
+            "Do not allow unauthorised alterations or striking of temporary works. While HSE investigation continues, the project temporary works procedure still governs day-to-day control on site."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "Banbury Guardian: ‘Enough is enough’: Council uses emergency powers to secure collapsed Banbury building (28 November 2026)",
+              "url": "https://www.banburyguardian.co.uk/news/council-secures-collapsed-banbury-building-9380040"
+            },
+            {
+              "label": "Cherwell District Council: Cherwell Street road works – latest update (Section 78 Building Act 1984)",
+              "url": "https://www.cherwell.gov.uk/info/40/building-control/1426/cherwell-street-road-works"
+            },
+            {
+              "label": "BBC News: HSE ‘working urgently’ on Banbury building site collapse clean-up (20 November 2026)",
+              "url": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named published reports. No cause of the partial collapse has been determined. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27-hackney-scaffolding-flue-interface",
+      "date": "2026-11-27",
+      "kicker": "Daily briefing",
+      "title": "Scaffolding and sealed sheeting over boiler flues: temporary works interface in an occupied building",
+      "excerpt": "Reports on 26 November 2026 describe scaffolding and sealed plastic sheeting erected across boiler flues at Finn House, a five-storey occupied block in Hoxton, Hackney. Cadent engineers isolated gas meters after identifying a risk of carbon monoxide build-up. The building was described as unsafe for residents until the scaffolding is modified or removed and flues confirmed safe. Contractors working on or adjacent to occupied buildings must treat scaffold design, sheeting and service interfaces as controlled temporary works under BS 5975-1:2024 and CDM 2015.",
+      "tags": [
+        "Temporary works",
+        "Scaffolding",
+        "Occupied buildings",
+        "Interfaces",
+        "Carbon monoxide",
+        "BS 5975",
+        "CDM"
+      ],
+      "linkedinReady": "Scaffolding over boiler flues in an occupied building is a temporary works interface, not just an access issue.\n\nReports published on 26 November 2026 describe scaffolding and sealed plastic sheeting placed across boiler flues at Finn House, a five-storey occupied residential block on Bevenden Street in Hoxton, Hackney. On 3 November a private engineer examining a vibrating boiler called Cadent. Engineers found the scaffold and sheeting were restricting air intake and ventilation, raising the risk of carbon monoxide build-up. Cadent isolated the gas meters. A spokesperson confirmed the scaffolding blocking the flues had made the building “unsafe for residents” and that meters would remain isolated until the scaffolding is modified or removed and the flue systems confirmed as safe and compliant.\n\nAny scaffold, sheeting, or temporary enclosure that can affect existing building services, ventilation or means of escape in an occupied structure is temporary works. It belongs on the Temporary Works Register. The design brief must identify existing flues, vents, windows and escape routes. CDM 2015 Regulation 19 requires practicable steps so that construction work does not leave a structure unstable or in a temporary state of weakness. The same principle applies to the safe operation of permanent services that keep occupants safe.\n\nPractical controls: survey and mark all flues and vents before design; keep them clear or provide an agreed temporary alternative; inspect after erection and after any sheeting is added; record the interface on the register; and stop work if occupants report boiler or ventilation problems.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Scaffolding #OccupiedBuildings #CDM #BS5975 #CarbonMonoxide",
+      "body": [
+        {
+          "h": "What has been reported",
+          "p": "Local Democracy Reporter coverage published on 26 November 2026 describes an emergency callout on or around 3 November 2026 at Finn House, a five-storey occupied residential block on Bevenden Street in Hoxton, Hackney. Scaffolding and sealed plastic sheeting had been erected across boiler flues. Cadent gas emergency engineers attended after a private engineer reported a boiler vibrating severely. They found that the scaffold and sheeting were restricting oxygen intake and ventilation into the flats, raising the risk of carbon monoxide building up. Cadent isolated the gas meters. A Cadent spokesperson confirmed the callout and stated that the scaffolding blocking the flues had made the building “unsafe for residents”. The spokesperson added that the gas meters would remain isolated until the scaffolding is modified or removed and the flue systems can be confirmed as safe and compliant. The works are associated with a rooftop extension. No HSE prosecution has been reported in connection with this incident at the time of writing."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Scaffolding is temporary works. When it is erected against an occupied building, its design, ties, sheeting, debris netting and any temporary enclosures can affect existing permanent services, ventilation paths, flues, windows, means of escape and occupant safety. Blocking boiler flues creates a foreseeable risk of carbon monoxide accumulation. This is an interface between temporary works and the existing building that must be identified, designed and controlled. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. The same duty to plan, manage and monitor construction work so as not to create risk to persons extends to the safe continued operation of building services that protect occupants. BS 5975-1:2024 expects temporary works to be managed through a formal procedure, with a design brief that captures interfaces, a register, and competent supervision."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Include existing building services (boiler flues, vents, extract ducts, windows used for ventilation or escape) in the temporary works design brief before scaffold design is issued.",
+            "Survey and mark the location of all flues and ventilation terminals on the elevation; do not cover them with boards, sheeting or debris netting without an agreed temporary arrangement.",
+            "Record the scaffold, sheeting and any service interface on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
+            "Inspect after erection and after any subsequent addition of sheeting or netting. Confirm clearances are maintained.",
+            "Brief the site team that reports of boiler malfunction, unusual vibration, or occupant complaints about ventilation or heating must be escalated immediately to the TWC and the principal contractor.",
+            "Where the building remains occupied, coordinate with the building manager and, where gas appliances are affected, ensure any isolation or temporary provision is carried out by a competent person.",
+            "Do not proceed with further temporary works that could worsen the interface until the condition is reviewed and accepted under the project temporary works procedure."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "Hackney Citizen, 26 November 2026: Hoxton block’s boilers shut down after builders’ scaffolding blocked gas flues",
+              "url": "https://hackneycitizen.co.uk/2026/11/26/finn-house-hoxton-scaffolding-boiler-flues-gas-emergency/"
+            },
+            {
+              "label": "MyLondon / Local Democracy Reporter, 26 November 2026: Scaffolding blunder on Hackney housing block leads to toxic gas emergency",
+              "url": "https://www.mylondon.news/news/east-london-news/scaffolding-blunder-hackney-housing-block-34960833"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            },
+            {
+              "label": "HSE: Carbon monoxide",
+              "url": "https://www.hse.gov.uk/carbonmonoxide/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named published reports. No cause of any wider incident has been determined. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-banbury-partial-collapse-residual-risk",
+      "date": "2026-11-26",
+      "kicker": "HSE update",
+      "title": "Banbury partial collapse: residual structural risk remains a temporary works control",
+      "excerpt": "HSE is working urgently with contractors to make the Cherwell Street, Banbury site safe after the 21 October 2026 partial collapse of an apartment block under construction and associated scaffolding. Cherwell District Council inspections identified a significant risk of further structural failure. Two workers were injured; nine were on site. Contractors should treat post-incident residual stability, scaffold remediation and public interface as controlled temporary works under BS 5975-1:2024 and CDM 2015.",
+      "tags": [
+        "HSE",
+        "Temporary works",
+        "Structural stability",
+        "Scaffolding",
+        "Banbury",
+        "BS 5975",
+        "CDM",
+        "Public interface"
+      ],
+      "linkedinReady": "Residual risk after a partial collapse is still temporary works.\n\nOn 21 October 2026 an apartment block under construction on Cherwell Street in Banbury partially collapsed alongside scaffolding. Nine workers were on site; two were taken to hospital. HSE is investigating the cause and, as of mid-November, is working urgently with the contractors on site to make it safe. Cherwell District Council inspections identified a significant risk of further structural failure. Scaffolding had deteriorated further. The road has been closed or partially closed for public safety and fencing has been installed against falling debris.\n\nThe permanent structure is incomplete and compromised. Temporary supports, scaffold remediation, exclusion zones and any propping or dismantling sequence required to make the site safe are temporary works. They belong on the Temporary Works Register under BS 5975-1:2024. CDM 2015 Regulation 19 requires practicable steps so that any new or existing structure does not collapse where construction work may leave it in a temporary state of weakness.\n\nWhile the investigation continues, the control points for every contractor are unchanged: design brief for any temporary condition, verified load path, competent inspection, permit-to-use, and a live register that covers residual risk after an event as well as planned work.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Banbury #StructuralStability #Scaffolding #BS5975 #CDM",
+      "body": [
+        {
+          "h": "What has been reported",
+          "p": "On 21 October 2026 an apartment block under construction on the A4260 Cherwell Street in Banbury, Oxfordshire, partially collapsed alongside scaffolding. Thames Valley Police reported that nine workers were on site at the time; two were taken to hospital. The Health and Safety Executive launched an investigation into the partial building collapse and has stated that it is providing advice to the contractor, who is responsible for the works to make the site safe and prevent further injury. By mid-November, Cherwell District Council inspectors had identified that the building presented a significant risk of further structural failure. Scaffolding had deteriorated further. The council closed or partially closed Cherwell Street at various times, installed fencing to mitigate the risk of falling debris, and advised a nearby garage to close. On or around 20 November 2026 HSE confirmed it was working urgently with the contractors on site as they sought to make it safe. The investigation into the cause remains ongoing; no cause has been published."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "A partial collapse of a building under construction with associated scaffolding leaves a residual structural risk that must be controlled. The permanent structure is incomplete and compromised. Any temporary supports, propping, scaffold remediation, controlled dismantling, exclusion zones or public interface measures required to make the site safe and prevent further injury are temporary works. They fall under the project temporary works procedure and BS 5975-1:2024. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. Recent HSE guidance and CROSS reports continue to emphasise that temporary structures must be designed, installed and maintained to withstand foreseeable loads and used only for the purpose for which they were designed. Post-incident residual risk is not exempt from those controls."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat residual stability measures after any partial collapse, scaffold remediation, propping of compromised structure, and associated exclusion or public protection as temporary works items on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure.",
+            "Require a design brief for any temporary condition created by the incident or by the works to make the site safe. Confirm the load path is verified before loading or further alteration.",
+            "Ensure competent inspection of remaining scaffold, temporary supports and the interface with the permanent structure before any permit-to-use or further work. Re-inspect after adverse weather or any further movement.",
+            "Control the sequence for making safe, dismantling or remediation so that temporary conditions are assessed and communicated between permanent works and temporary works designers.",
+            "Maintain exclusion zones and public interface controls until residual risk is reduced. Falling debris and further structural failure remain foreseeable until the site is made safe.",
+            "Do not allow unauthorised alterations or striking of temporary works. While HSE investigation continues, the project temporary works procedure still governs day-to-day control on site."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "BBC News: HSE 'working urgently' on Banbury building site collapse clean-up (20 November 2026)",
+              "url": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
+            },
+            {
+              "label": "Construction News: Council inspection finds ‘significant risk’ in building, following partial collapse (20 November 2026)",
+              "url": "https://www.constructionnews.co.uk/buildings/building-safety/council-inspection-finds-significant-risk-in-building-following-partial-collapse-20-11-2026/"
+            },
+            {
+              "label": "BBC News: Two in hospital after partial building collapse in Banbury (22 October 2026)",
+              "url": "https://www.bbc.co.uk/news/articles/cke8r6qpvdmpo"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
+            },
+            {
+              "label": "CDM 2015 Regulation 19 – Stability of structures",
+              "url": "https://www.legislation.gov.uk/uksi/2015/51/regulation/19"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. The HSE investigation into the cause of the Banbury partial collapse is ongoing; no cause, findings or enforcement outcomes have been published. Exact requirements of BS 5975-1:2024, CDM 2015, the Work at Height Regulations 2005 and any client or principal contractor procedures remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-hse-construction-fatality-statistics-temporary-works",
+      "date": "2026-11-25",
+      "kicker": "HSE statistics",
+      "title": "HSE 2025/26 construction statistics: falls and collapses remain key temporary works risks",
+      "excerpt": "HSE Construction statistics in Great Britain, 2026 (published 19 November 2026) record 25 worker fatalities in construction in 2025/26, below the five-year average of 37. Over 2021/22–2025/26 falls from height accounted for 52% of construction fatalities, with workers trapped by something collapsing or overturning at 11%. Contractors should treat scaffolds, temporary platforms, propping and stability measures as controlled temporary works under BS 5975-1:2024.",
+      "tags": [
+        "HSE",
+        "Temporary works",
+        "Falls from height",
+        "Structural stability",
+        "BS 5975",
+        "Scaffolding",
+        "CDM"
+      ],
+      "linkedinReady": "HSE figures show construction still carries a disproportionate share of fatal risk. Temporary works controls matter.\n\nThe HSE Construction statistics in Great Britain, 2026 (published 19 November 2026) record 25 fatal injuries to workers in the construction sector in 2025/26. That is below the annual average of 37 over the five years 2021/22 to 2025/26. The fatal injury rate for construction was 1.78 per 100,000 workers over that five-year period — around 4.6 times the all-industry rate.\n\nOver those five years, falls from height accounted for 52% of construction fatalities. Workers trapped by something collapsing or overturning accounted for 11%. Struck by moving or falling objects was 12%. These categories frequently involve temporary works: scaffolds, edge protection, temporary platforms, falsework, propping and temporary stability measures while the permanent structure is incomplete.\n\nRecent HSE prosecutions and CROSS reports continue to show the same pattern — temporary structures without design, without verified load path, or without a live Temporary Works Register entry. BS 5975-1:2024 and CDM 2015 Regulation 19 require that temporary conditions are planned, designed, checked and supervised so that structures do not become unstable.\n\nThe statistics are a prompt to check that every scaffold, loading platform, prop or temporary bracing on your site is on the register, has a design brief or recognised standard solution, is inspected, and is controlled by a competent Temporary Works Coordinator.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #BS5975 #FallsFromHeight #StructuralStability #Scaffolding #CDM",
+      "body": [
+        {
+          "h": "What the statistics show",
+          "p": "The Health and Safety Executive published Construction statistics in Great Britain, 2026 on 19 November 2026. The report records 25 fatal injuries to workers in the construction sector in 2025/26 (provisional). This compares with an annual average of 37 fatalities over the five-year period 2021/22 to 2025/26. The fatal injury rate for construction was 1.78 per 100,000 workers over that five-year period, approximately 4.6 times the rate across all industries. Across the same five years, falls from height accounted for 52% of construction fatalities, workers struck by moving or falling objects 12%, workers trapped by something collapsing or overturning 11%, struck by moving vehicles 10%, and contact with electricity 8%. Non-fatal injury estimates average around 48,000 construction workers per year over the three years to 2025/26. An estimated 84,000 construction workers were suffering from work-related ill health over the same three-year period."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Falls from height and collapses or overturning remain leading causes of fatal injury in construction. Both frequently arise where temporary works are involved: scaffolding and edge protection for access and work at height; temporary platforms and loading bays; falsework and formwork; propping of incomplete or altered structures; temporary stability measures during erection or demolition sequences. HSE guidance and recent prosecutions continue to emphasise that temporary structures must be designed, installed and maintained to withstand foreseeable loads and used only for the purpose for which they were designed. CDM 2015 Regulation 19 requires practicable steps to ensure that any new or existing structure does not collapse where construction work may make it unstable or leave it in a temporary state of weakness. BS 5975-1:2024 sets out the management procedures — design brief, Temporary Works Register, independent check where required, permit-to-use and competent coordination — that keep those temporary conditions under control."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat all scaffolds, temporary platforms, edge protection, falsework, formwork, propping and temporary bracing as temporary works items on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure.",
+            "Confirm each item has either a verified design brief and design, or falls within a recognised standard solution (for example TG20:21 for scaffolds where applicable), with the relevant documentation available on site.",
+            "Require inspection by a competent person before first use and after alteration, adverse weather or any event that could affect stability. Hold a permit-to-use only when the Temporary Works Coordinator or Supervisor is satisfied.",
+            "For any sequence that removes permanent elements or changes the load path (demolition, alteration, staged erection), ensure the temporary condition is assessed, designed where necessary, and communicated between permanent and temporary works designers.",
+            "Do not allow loading or striking of temporary works without the relevant permit. Incomplete load paths and unauthorised sequence changes remain common findings in CROSS reports and HSE investigations.",
+            "Review the register regularly against the current programme. Statistics record residual risk; the control is live supervision under the project temporary works procedure."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE: Construction statistics in Great Britain, 2026 (published 19 November 2026)",
+              "url": "https://www.hse.gov.uk/statistics/assets/docs/construction.pdf"
+            },
+            {
+              "label": "GOV.UK: Health and Safety statistics: 2025 to 2026 annual release (19 November 2026)",
+              "url": "https://www.gov.uk/government/statistics/health-and-safety-statistics-2025-to-2026-annual-release"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
+            },
+            {
+              "label": "CDM 2015 Regulation 19 – Stability of structures",
+              "url": "https://www.legislation.gov.uk/uksi/2015/51/regulation/19"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Statistics are provisional where indicated and derived from RIDDOR and Labour Force Survey data as published by HSE. Exact requirements of BS 5975-1:2024, CDM 2015, the Work at Height Regulations 2005 and any client or principal contractor procedures remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-cisrs-cscs-alliance-scaffolder-competence",
+      "date": "2026-11-24",
+      "kicker": "Guidance",
+      "title": "CISRS remains in CSCS Alliance: scaffolder competence clarity for temporary works",
+      "excerpt": "On 23 November 2026 NASC and CISRS confirmed that CISRS will remain a member of the CSCS Alliance after an updated Construction Leadership Council recommendation and a new licence agreement. CISRS cards will continue to carry the CSCS logo. The clarification addresses earlier concerns about cards for recognised construction occupations in other sectors. Scaffolding is temporary works under BS 5975-1:2024. Contractors still need competent operatives, supervised erection and alteration, and control through the Temporary Works Coordinator.",
+      "tags": [
+        "CISRS",
+        "CSCS",
+        "Scaffolding",
+        "Competence",
+        "Temporary works",
+        "BS 5975",
+        "NASC"
+      ],
+      "linkedinReady": "CISRS remains in the CSCS Alliance. Scaffolders’ cards keep the CSCS logo.\n\nOn 23 November 2026 the Construction Industry Scaffolders Record Scheme confirmed it will stay in the CSCS Alliance. An updated Construction Leadership Council recommendation clarifies that CSCS Alliance schemes may issue cards carrying the CSCS logo to those undertaking recognised construction occupations in any sector or working environment. CISRS has agreed a new licence with CSCS. Clive Dickin, Group CEO of NASC and CISRS, said the previous wording had left CISRS potentially in breach of its licence and at risk of termination. The new arrangement removes the possible need for cardholders working across sectors to carry more than one card.\n\nScaffolding is temporary works. Under BS 5975-1:2024 the Temporary Works Coordinator still controls the register, design brief, inspection and permit-to-use. Competence of the people erecting, altering or dismantling the scaffold remains a project requirement. Card schemes support that evidence; they do not replace the project temporary works procedure, supervision or the need for the scaffold to be built to the design or TG20:21 where it applies.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CISRS #Scaffolding #Competence #BS5975 #NASC",
+      "body": [
+        {
+          "h": "What was announced",
+          "p": "On 23 November 2026 the Construction Industry Scaffolders Record Scheme (CISRS), a subsidiary of the National Access and Scaffolding Confederation (NASC), confirmed it will remain a member of the CSCS Alliance. The decision follows an agreement to update the Construction Leadership Council (CLC) recommendation on industry card schemes and a new licence agreement with CSCS. CISRS cards will continue to carry the CSCS logo. Clive Dickin, Group CEO of NASC and CISRS, stated that the previous recommendation left CISRS potentially in breach of its licence agreement with CSCS and therefore at risk of termination. The updated CLC wording clarifies that CSCS Alliance schemes may issue cards carrying the CSCS logo to those undertaking recognised construction occupations in any sector or working environment. The arrangement removes the possible need for CISRS cardholders working across different sectors to carry more than one card. Further details of the new licence are expected in the coming days."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Scaffolding is temporary works. Competence of the people who erect, alter, inspect and dismantle scaffolds is a fundamental control under the Work at Height Regulations 2005, CDM 2015 and BS 5975-1:2024. Card schemes such as CISRS provide one recognised route to evidence that competence. Continuity of the CSCS logo on CISRS cards reduces the risk of site-entry or procurement friction for scaffolders working on construction sites and in other sectors. The clarification does not change the duty to plan, supervise and check the scaffold itself. A valid card is not a substitute for a design brief, a Temporary Works Register entry, inspection before use, or a permit-to-load / permit-to-use under the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat scaffolding (including proprietary system scaffolds, tube-and-fitting, loading bays and associated ties or kentledge) as temporary works on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure.",
+            "Confirm that the scaffold is either built to a design brief and verified design or falls within the scope of a recognised standard solution such as TG20:21, with the relevant compliance sheet completed and available on site.",
+            "Require evidence of competence for the persons erecting, altering or dismantling the scaffold. CISRS cards remain one accepted industry route; the project temporary works procedure and the principal contractor still decide what evidence is acceptable.",
+            "Ensure the Temporary Works Coordinator or Temporary Works Supervisor controls the sequence: design or compliance check, inspection, permit-to-use, and re-inspection after alteration or adverse weather.",
+            "Do not treat a card scheme decision as a change to design responsibility, load capacity or inspection frequency. Those remain project-specific.",
+            "Where scaffolders work in non-construction sectors (for example industrial maintenance or energy), confirm that the same temporary works controls apply if the scaffold supports people, plant or materials at height."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "NASC / CISRS: CISRS agrees new deal with CLC and CSCS (23 November 2026)",
+              "url": "https://nasc.org.uk/resource/cisrs-agrees-new-deal-with-clc-and-cscs.html"
+            },
+            {
+              "label": "Construction News: Scaffolders’ card scheme agrees deal to stay in alliance (23 November 2026)",
+              "url": "https://www.constructionnews.co.uk/skills/scaffolders-card-scheme-agrees-deal-to-stay-in-alliance-23-11-2026/"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
+            },
+            {
+              "label": "HSE: Scaffolds",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/scaffoldinginfo.htm"
+            },
+            {
+              "label": "Work at Height Regulations 2005",
+              "url": "https://www.legislation.gov.uk/uksi/2005/735/contents"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, the Work at Height Regulations 2005, CDM 2015, TG20:21 and any client or principal contractor competence requirements remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. Card schemes support evidence of competence; they do not replace design, inspection or supervision. Further details of the new CISRS–CSCS licence are still to be published. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-23-cross-1589-cavity-wall-instability",
+      "date": "2026-11-23",
+      "kicker": "CROSS learning",
+      "title": "Cavity wall close to collapse: emergency remedial works are temporary works",
+      "excerpt": "CROSS-UK Report 1589 (11 November 2026) records inspection of a six-storey coastal RC-framed building where the outer leaf of a brick cavity wall had displaced outwards by about 60 mm, leaving it without adequate support on the floor slab. The wall was close to collapse. The reporter specified emergency remedial works to make the area safe. Differential movement, limited bearing, possible wall-tie failure and wind vulnerability were identified. Contractors treating emergency propping or restraint as temporary works under BS 5975-1:2024.",
+      "tags": [
+        "CROSS",
+        "Temporary works",
+        "Propping",
+        "Masonry stability",
+        "BS 5975",
+        "CDM",
+        "Remediation"
+      ],
+      "linkedinReady": "Emergency remedial works to a wall close to collapse are temporary works.\n\nCROSS-UK Report 1589 (published 11 November 2026) describes inspection of a six-storey reinforced concrete framed building in an exposed coastal location. The outer leaf of brickwork was supported on approximately 50 mm of bearing at the floor slabs. In one location the outer leaf had displaced outwards by around 60 mm, leaving it without adequate support from the slab below. The wall was close to collapse. The reporter specified emergency remedial works to make the area safe.\n\nNo movement was observed in the inner leaf, raising questions about the presence or condition of wall ties. Differential movement between the shrinking concrete frame and expanding brickwork, limited bearing, absence of adequate movement joints, and possible long-standing wind vulnerability were all identified. The Expert Panel notes that limited bearing and ineffective ties can allow the outer leaf to lose support, and that any remedial works must consider the full wall system.\n\nFor contractors the control is the same as any high-consequence temporary support. Emergency propping, temporary restraint or controlled dismantling belongs on the Temporary Works Register. It needs a design brief that records the current condition, residual risk of further movement, loads the temporary supports must carry, and the sequence for making safe. The Temporary Works Coordinator coordinates design, independent check where required, and acceptance under the project procedure before the works proceed. CDM 2015 Regulation 19 requires practicable steps to ensure the structure does not collapse where it is in a temporary state of weakness.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CROSS #BS5975 #CDM #Masonry #Propping #StructuralStability",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1589 (published 11 November 2026) records a Chartered Structural Engineer’s inspection of a six-storey building in an exposed coastal location following significant observed movement. The building comprises a reinforced concrete frame clad with brickwork. The outer leaf of brickwork was supported on approximately 50 mm of bearing at the floor slabs, with slip bricks used to conceal the slab edges. In one location the brickwork had displaced outwards by around 60 mm, leaving it without adequate support from the slab below. The wall was close to collapse and the reporter specified emergency remedial works to make the area safe. Inside the building there was no evidence of movement of the inner leaf, which may indicate the absence or failure of the wall ties. The reporter attributes the defects to differential movement (concrete frames tend to shrink after construction while brickwork expands), potentially leading to compression, bowing or buckling. Recent hot weather is believed to have exacerbated the problem. The reporter was also informed that cavity walls on the south elevation had previously been rebuilt after part of the original walls were reportedly blown outwards during the Great Storm of 1987, suggesting a long-standing vulnerability to wind loading. The Expert Panel comments that the reported movement resulted in the outer leaf becoming displaced and losing adequate support, that limited bearing and the condition of wall ties (possibly corroded in a coastal location) require investigation, and that the wider building should be assessed rather than only the local panel."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "A wall that has already lost support and is close to collapse presents an immediate residual risk. The emergency remedial works required to make the area safe — temporary propping, restraint, exclusion or controlled intervention — are temporary works. They must be managed under the project temporary works procedure and BS 5975-1:2024. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. Any temporary support must be designed, installed and maintained to withstand foreseeable loads and used only for the purpose for which it was designed. The interface with the permanent works (bearing, ties, movement joints, wind resistance) must be confirmed before the temporary works are loaded or altered. Public interface and exclusion zones remain part of that control until the permanent condition is restored and accepted."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat all emergency remedial works (propping, temporary restraint, exclusion fencing, controlled removal or stabilisation) as temporary works items on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure; escalate where residual collapse risk, public interface, incomplete structure or unknown wall-tie condition are present.",
+            "Require a design brief that records the current condition of the wall (displacement, bearing remaining, observed movement of inner leaf), residual risks identified by inspection, loads the temporary supports must carry, exclusion zones, sequence of works and the criteria for acceptance before any reduction in exclusion or further intervention.",
+            "Do not rely on an earlier design or inspection once the wall has moved. A post-displacement condition needs a fresh assessment of load path, restraint and residual capacity.",
+            "Confirm that the temporary works design addresses both the immediate making-safe of the displaced panel and the effect on the remainder of the wall system. Changes intended to accommodate movement can affect wind resistance.",
+            "Coordinate the interface formally. The Temporary Works Coordinator ensures the permanent works designer or competent structural engineer is engaged and that the design responsibility matrix is clear before the temporary works proceed.",
+            "Hold points for review of the making-safe method, acceptance of the temporary works, and inspection before any propping is loaded or exclusion is reduced."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1589: Cavity wall instability caused by restraint and movement issues (11 November 2026)",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/cavity-wall-instability-caused-restraint-and-movement-issues-1589"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
+            },
+            {
+              "label": "HSE: Temporary works guidance",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "CDM 2015",
+              "url": "https://www.legislation.gov.uk/uksi/2015/51/contents"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, CDM 2015 and any project-specific design or regulator guidance remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. The report is a confidential CROSS submission; identifiable details have been removed. No design, check or permit is implied by this briefing. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-22-cross-1588-sequence-change-splice-connection",
+      "date": "2026-11-22",
+      "kicker": "CROSS learning",
+      "title": "Sequence changes and permanent connections: CROSS 1588 learning for contractors",
+      "excerpt": "CROSS-UK Report 1588 (3 November 2026) records a proposed change on a 60 m steel girder bridge from sequential in-situ splicing of paired lifts to a single ground-spliced lift. The change altered loads through bolted splice connections intended to remain friction-grip. Review by the permanent works designer before the lift identified the conflict. Contractors must route sequence changes through the Temporary Works Coordinator and confirm permanent works assumptions under BS 5975-1:2024 and CDM 2015.",
+      "tags": [
+        "CROSS",
+        "Temporary works",
+        "Structural stability",
+        "Sequence changes",
+        "Bridge construction",
+        "BS 5975",
+        "CDM",
+        "TWC"
+      ],
+      "linkedinReady": "A change to the lift sequence can change the permanent connection behaviour the designer assumed.\n\nCROSS-UK Report 1588 (published 3 November 2026) describes a proposed change on a 60 m steel girder bridge. The permanent works designer had designed for three girder sections to be braced in pairs, lifted, and spliced sequentially in situ. The contractor, with their temporary works designer, proposed splicing the sections on the ground and making a single lift, with lifting points near the splices. That change altered the loads expected through the bolted splice connections.\n\nThe permanent works review found that the single-lift method relied on the connection plates shifting to engage the bolts in end bearing. The connections were intended to maintain a friction-grip (slip-resistant) behaviour. Movement at the faying surfaces during the lift could have damaged those surfaces, reducing long-term slip resistance and potentially affecting fatigue performance over the 120-year design life. The bridge may have remained stable during erection; the permanent performance could still have been compromised. The issue was identified because the contractor’s engineering team followed the review processes in BS 5975 and PAS 8811 and engaged the permanent works designer before construction started.\n\nFor contractors the control is the interface. Anyone specifying or modifying a construction method assumes designer duties under CDM 2015. Sequence changes that affect load path, restraint or connection behaviour must be referred back to the permanent works designer before they are implemented. The Temporary Works Coordinator coordinates that interface, keeps the item on the Temporary Works Register, and confirms that the temporary works design brief captures the permanent works assumptions that matter.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CROSS #BS5975 #CDM #StructuralStability #BridgeConstruction",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1588 (published 3 November 2026) records a proposed change to the construction sequence for erection of a 60 m steel girder bridge. The Permanent Works Designer (PWD) had designed the bridge on the basis that three girder sections would be braced in pairs, lifted, and spliced sequentially in situ after installation onto the bridge supports. The Contractor, working with their Temporary Works Designer (TWD), proposed instead to splice the three sections together on the ground and undertake a single lift. The lifting points for the single fully spliced girder were located near the spliced connections. The proposed change altered the loads expected to be transferred through the splice connections during installation. A review of the single lift by the PWD highlighted changes to key design assumptions in the superstructure calculation report concerning the expected performance of the bolted splice connection. The single lifting operation relied on the connection plates at the splice locations shifting during the lift to engage the bolts in end bearing. The PWD review determined that these connections were intended to maintain a friction-grip connection. Had the single lift proceeded without PWD challenge, movement at the splice interfaces could have damaged the prepared faying surfaces, reducing the long-term slip resistance of the splice connections. While the bridge may have remained stable during erection, the permanent structural performance could have been compromised, with potential impact on long-term fatigue performance over the structure’s 120-year design life. The issue was identified only because the Contractor’s engineering team followed the review processes recommended in BS 5975 and PAS 8811 and engaged with the Permanent Works Designer before construction commenced."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Temporary conditions during construction can be more onerous than the completed structure, and connections are frequently critical elements that also form the interface between different designers. A connection designed for a particular behaviour in the completed structure should not be assumed to behave the same way during erection. Changing the erection methodology changed the way forces would be transferred through the girder splice connections. Under CDM 2015, anyone who specifies or modifies a construction method assumes designer responsibilities and must consider the consequences for both temporary and permanent works. BS 5975-1:2024 provides the framework for managing the interface, including the responsibilities of the permanent works designer. Critical design assumptions (in this case the long-term slip-resistant behaviour of the splices) were documented in the calculations but were not explicitly communicated through a risk register or clear notes on a drawing. The temporary works management process provided the opportunity to identify the conflict before the lift. Contractors therefore need a controlled route for any proposed sequence change that could affect load path, restraint, connection behaviour or permanent works assumptions."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat proposed changes to erection sequence, lift configuration or splicing order as temporary works items that require review against the permanent works design assumptions. Enter or update the item on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure; escalate where connections, load path or long-term permanent performance are affected.",
+            "Require a design brief that records the permanent works assumptions that matter for the temporary condition (connection type and intended behaviour, permitted loads, sequence constraints, faying surface protection) and the proposed change.",
+            "Do not implement a sequence change that alters loading, restraint or connection behaviour until the permanent works designer has reviewed the implications and any necessary design measures have been accepted.",
+            "Confirm that the temporary works design package addresses both the temporary stability of the lift and the effect on the permanent connections. A practical lift that remains stable during erection can still damage surfaces or change the behaviour the permanent design relies on.",
+            "Coordinate the interface formally. The Temporary Works Coordinator ensures the permanent works designer is engaged and that the design responsibility matrix is clear before the change proceeds.",
+            "Hold points for review of the revised method and acceptance of the temporary works before any ground splicing or single lift is permitted."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1588: Bridge girder lifting sequence change affects splice connection performance (3 November 2026)",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/bridge-girder-lifting-sequence-change-affects-splice-connection-1588"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
+            },
+            {
+              "label": "HSE: Temporary works guidance",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "CDM 2015",
+              "url": "https://www.legislation.gov.uk/uksi/2015/51/contents"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, CDM 2015, PAS 8811 and any project-specific design or regulator guidance remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. The report is a confidential CROSS submission; identifiable details have been removed. No design, check or permit is implied by this briefing. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-banbury-hse-making-safe-temporary-stability",
+      "date": "2026-11-21",
+      "kicker": "HSE update",
+      "title": "Banbury: HSE working urgently with contractors to make the site safe",
+      "excerpt": "BBC reported on 20 November 2026 that HSE is working urgently with the contractors on the Cherwell Street, Banbury site to make it safe after the 21 October partial collapse of a building under construction and associated scaffolding. Cherwell District Council’s inspection found a significant risk of further structural failure; northbound lanes remain closed. No cause has been established. Making a damaged structure and scaffold safe is itself a temporary works control under BS 5975-1:2024 and CDM 2015.",
+      "tags": [
+        "HSE",
+        "Scaffold",
+        "Temporary stability",
+        "Banbury",
+        "BS 5975",
+        "CDM",
+        "Public interface"
+      ],
+      "linkedinReady": "Making a collapsed structure and scaffold safe is still temporary works.\n\nOn 20 November 2026 the BBC reported that a Health and Safety Executive spokesperson said HSE is “working urgently with the contractors on site as they seek to make it safe” after the partial collapse of an apartment block under construction and associated scaffolding on Cherwell Street, Banbury on 21 October. Two of the nine workers present were taken to hospital. The cause has not been established; HSE’s investigation continues.\n\nCherwell District Council’s inspection identified a significant risk of further structural failure. Protective fencing was installed and the lanes nearest the site remain closed for public safety. The road closure itself is a matter for the local authorities.\n\nFor contractors the control point is unchanged. Until the structure can stand without temporary support, residual risk of further failure is managed through the project temporary works procedure: design brief for any making-safe works, verified load path and exclusion zones, Temporary Works Register entry, competent inspection and acceptance under BS 5975-1:2024. CDM 2015 Regulation 19 requires practicable steps to ensure the structure does not collapse where it may become unstable or is in a temporary state of weakness. HSE’s advice to the contractor does not replace those duties.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Scaffold #BS5975 #CDM #StructuralStability",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "The BBC published on 20 November 2026 that the Health and Safety Executive has said it is working urgently to help make the site of a partial building collapse safe. An apartment block under construction on the A4260 Cherwell Street in Banbury partly collapsed alongside scaffolding on 21 October. Thames Valley Police reported nine workers on site at the time, with two taken to hospital. A local councillor had accused HSE of holding the town to ransom over delays in the clear-up. An HSE spokesperson responded that it was “working urgently with the contractors on site as they seek to make it safe”, that the road closure is a matter for the local council, and that HSE realises this is a difficult situation for residents and businesses. Cherwell District Council’s inspectors had found the building presented a significant risk of further structural failure. Protective fencing was installed to mitigate the risk of falling debris. The lanes furthest from the site are open; those closer remain closed until the site is made safe. No published statement establishes the cause of the original collapse."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "A partial collapse of a building under construction and its scaffolding leaves a residual risk of further failure. The works required to make the site safe — temporary support, exclusion, controlled dismantling or stabilisation — are temporary works. They must be managed under the project temporary works procedure and BS 5975-1:2024. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. Any temporary support must be designed, installed and maintained to withstand foreseeable loads and used only for the purpose for which it was designed. HSE’s investigation and its advice to the contractor sit alongside, not instead of, the principal contractor’s duties to plan, manage and monitor the work and to appoint a competent Temporary Works Coordinator where required. Public interface and exclusion zones remain part of that control until the permanent condition is restored and accepted."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat all making-safe works (propping, bracing, exclusion fencing, controlled removal) as temporary works items on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure; escalate where residual collapse risk, public interface or incomplete structure are present.",
+            "Require a design brief that records the current condition of the structure and scaffold, residual risks identified by inspection, loads the temporary supports must carry, exclusion zones, sequence of works and the criteria for acceptance before any reduction in exclusion.",
+            "Do not rely on an earlier design or inspection once the structure has changed. A post-collapse condition needs a fresh assessment of load path and stability.",
+            "Coordinate with the local authorities on public exclusion and road management, but do not treat a highway decision as a substitute for a competent temporary works acceptance.",
+            "Hold points for inspection after any temporary support is installed and before any further loading, dismantling or public access is restored.",
+            "Close the temporary works item only when the structure has been verified as stable without the temporary measures, or when the measures have been formally accepted as the residual control."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "BBC News: HSE ‘working urgently’ on Banbury building site collapse clean-up (20 November 2026)",
+              "url": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
+            },
+            {
+              "label": "Banbury Guardian: Cherwell Street disruption — northbound lanes remain closed due to risk of collapse (20 November 2026)",
+              "url": "https://www.banburyguardian.co.uk/news/cherwell-steet-banbury-council-building-safety-oxfordshire-9363288"
+            },
+            {
+              "label": "HSE: Temporary works guidance",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "HSE: Structural stability during alteration, demolition and dismantling",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/stability.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, CDM 2015 and any project-specific design or regulator guidance remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. The cause of the Banbury collapse has not been established in published statements. No design, check or permit is implied by this briefing. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20-manchester-alan-turing-way-mine-shaft-temporary-works",
+      "date": "2026-11-20",
+      "kicker": "Daily briefing",
+      "title": "Alan Turing Way mine shaft: shored excavation and drilling platform as temporary works",
+      "excerpt": "Ground Engineering (20 November 2026) reports Manchester City Council’s response to a March 2026 depression on Alan Turing Way that revealed an unrecorded 3 m diameter, 50 m deep mine shaft. Investigation used a 6.4 m × 6.3 m shored excavation and a drilling platform constructed over it. More than 100 t of grout and a 550 mm reinforced concrete cap followed. For contractors these are temporary works items: excavation support, plant platforms over voids, buried services interfaces and load-path verification under BS 5975-1:2024 and CDM 2015.",
+      "tags": [
+        "Excavation",
+        "Working platform",
+        "Temporary works",
+        "Mine shaft",
+        "BS 5975",
+        "CDM"
+      ],
+      "linkedinReady": "A shored excavation and a drilling platform over an unrecorded mine shaft are temporary works, not just investigation logistics.\n\nGround Engineering reported on 20 November 2026 that Manchester City Council closed the northbound carriageway of Alan Turing Way after a depression appeared in late March. Specialist investigations identified an unrecorded historical mine shaft approximately 3 m in diameter extending to 50 m below ground level, with workings at about 40 m. The initial investigation used a shored excavation roughly 6.4 m by 6.3 m through soft made ground to about 6 m. Ground investigation and treatment were complicated by United Utilities and Openreach apparatus crossing the hole. Probe drilling was carried out from a drilling platform constructed over the excavation.\n\nStabilisation (mid-September to early October) placed more than 100 t of grout into the shaft and surrounding ground, with loose backfill to the top of the glacial till and a 550 mm reinforced concrete cap. Foam concrete and stone then reinstated levels in the initial excavation.\n\nContractors should treat the shored excavation, the platform over the void, and the service crossings as temporary works under the project procedure and BS 5975-1:2024. That means a design brief covering ground conditions, plant loads, surcharge, buried services, exclusion zones and the residual risk of further collapse until the permanent cap and reinstatement are complete. A highway reopening decision does not replace a competent temporary works inspection or permit.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Excavation #WorkingPlatform #BS5975 #CDM #MineShaft",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "Ground Engineering published on 20 November 2026 an account of Manchester City Council’s works on Alan Turing Way. A depression in the road surface in late March 2026 led to closure of the northbound carriageway between Ashton Old Road and Grey Mare Lane. Initial speculation of a utility failure was superseded by specialist investigations that identified an unrecorded historical mine shaft. A Manchester City Council spokesperson told GE that the area was investigated through a shored excavation approximately 6.4 m by 6.3 m in extent, with soft made ground recorded to about 6 m below ground level. A smaller area of around 3 m by 2 m immediately beneath the initial feature contained a greater thickness of made ground. Ground investigation and treatment works were complicated by the depth of the excavation and by United Utilities and Openreach infrastructure across the hole. Ground investigation was completed in the surrounding area and from a drilling platform constructed over the excavation. Rotary percussive probe holes, including inclined probes, from that platform identified an approximately 3 m diameter mine shaft extending to 50 m below ground level, with mine workings at about 40 m. The Mining Remediation Authority completed desktop research on 1 June 2026 and determined the issue was not coal-mining related. Stabilisation work between 17 September and early October pumped more than 100 t of grout into the shaft and surrounding ground, added loose shaft backfill to the level of the top of the glacial till, and installed a 550 mm thick reinforced concrete cap over the shaft. Foam concrete and stone reinstated levels within the initial excavation. Road reconstruction is expected to allow reopening by early to mid-December."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "The shored excavation and the drilling platform constructed over it are temporary works. They support plant, people and investigation loads above and beside an unrecorded deep void in soft made ground, with live utility apparatus crossing the works. Until the permanent cap and reinstatement are complete and accepted, residual risk of further ground movement or collapse remains. CDM 2015 Regulation 19 requires that a structure be stable and capable of withstanding the loads to which it is subjected during construction. BS 5975-1:2024 sets out the management procedures (register, design brief, design check, TWC/TWS roles, permits) that demonstrate those duties are being met for temporary works. A public-highway interface and buried services raise the consequence of failure. The fact that the Mining Remediation Authority concluded the feature was not coal-mining related does not remove the need for a temporary works design brief that covers the actual ground conditions, the platform loading, the shoring system and the sequence of grouting and capping."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Enter the shored excavation and the drilling platform as separate or linked items on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and the project temporary works procedure; escalate where deep voids, soft ground, live services or public interface are present.",
+            "Require a design brief that records excavation geometry, ground conditions (including soft made ground thickness), plant and surcharge loads on the platform, buried services clearances, exclusion zones and the residual risk until the permanent cap is in place and verified.",
+            "Verify the load path for the drilling platform: how loads are transferred into competent ground or supported across the excavation without relying on the void or unpropped soft ground.",
+            "Coordinate with utility owners (United Utilities, Openreach) for temporary support, protection or diversion of apparatus crossing the excavation. Do not treat service crossings as outside the temporary works scope.",
+            "Inspect shoring and the platform after any change in ground conditions, rainfall, or additional plant. Do not reuse an earlier inspection once the sequence has moved to grouting or capping.",
+            "Do not proceed with excavation, platform loading, grouting or capping until the arrangement has been reviewed and accepted by the competent person under the project temporary works procedure."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "Ground Engineering: Manchester road repairs underway after discovery of unrecorded mine shaft (20 November 2026)",
+              "url": "https://www.geplus.co.uk/news/project-news/manchester-road-repairs-underway-after-discovery-of-unrecorded-mine-shaft-20-11-2026/"
+            },
+            {
+              "label": "Manchester City Council: Alan Turing Way timeframe to repair 50 m void (21 October 2026)",
+              "url": "https://www.manchester.gov.uk/news-stories/2026/alan-turing-way-timeframe-set-out-to-repair-50m-void-under-road"
+            },
+            {
+              "label": "HSE: Temporary works guidance",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "HSE: Excavations",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/excavations.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, CDM 2015 and any project-specific design or regulator guidance remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. Dimensions, ground descriptions and quantities are as reported by Ground Engineering and Manchester City Council; they are not a design basis. No design, check or permit is implied by this briefing. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-banbury-scaffolding-residual-risk",
+      "date": "2026-11-19",
+      "kicker": "Site safety",
+      "title": "Banbury: residual risk after further deterioration of collapsed scaffolding",
+      "excerpt": "Cherwell District Council’s 18 November 2026 inspection of the Cherwell Street site found a significant risk of further structural failure and closed the road while protective fencing was installed. Oxfordshire County Council then said work had addressed the deteriorated collapsed scaffolding and that two-way traffic would return from the afternoon of 19 November, with part of the carriageway still unavailable beside the scaffold. No cause of the 21 October collapse has been published. Residual risk, public interface and exclusion zones remain temporary works controls until the investigation and the making-safe works are closed.",
+      "tags": [
+        "Scaffold",
+        "Temporary stability",
+        "Public interface",
+        "Banbury",
+        "BS 5975",
+        "CDM"
+      ],
+      "linkedinReady": "Collapsed scaffolding that has deteriorated further is still a temporary works and public-interface problem.\n\nOn 18 November 2026 Cherwell District Council reported that a council-led structural inspection of the building affected by the Cherwell Street, Banbury scaffolding collapse found a significant risk of further structural failure. The road was closed on the night of 17 November while additional protective fencing was installed against debris falling onto the highway. The adjacent garage was advised to close to the public, and residents of adjoining flats were advised to move vehicles from the nearest part of the car park. The council said it is working with the developer, structural engineers and Oxfordshire County Council, and that it will use enforcement powers if needed.\n\nOxfordshire County Council, in a statement timed 13:16 on 18 November, said the overnight closure followed an inspection showing that the collapsed scaffolding had deteriorated further. It said work had been undertaken to address that issue and that Cherwell Street would return to two-way working from the afternoon of Thursday 19 November. Part of the normal road space stays unavailable because it is immediately beside the scaffolding. The road first closed on 21 October, was partially reopened on 30 October, and from the evening of 11 November the open section was southbound only.\n\nNothing in either statement establishes the cause of the original collapse. HSE’s investigation, noted in earlier briefings, is separate from these traffic decisions. For contractors the control point is unchanged: a damaged scaffold and an incomplete structure beside a live highway need a current exclusion zone, a competent inspection, and acceptance under the project temporary works procedure before anyone treats the site as stable.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Scaffold #BS5975 #CDM #PublicInterface",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "On 18 November 2026 Cherwell District Council published an update on the Cherwell Street site in Banbury, the building affected by the scaffolding collapse the previous month. The council said a council-led structural inspection and survey had identified that the current condition of the building presents a significant risk of further structural failure. As a precaution, Cherwell Street was closed on the night of Tuesday 17 November. The council said the closure would remain while additional protective fencing was installed to mitigate the risk of debris falling onto the public highway. It contacted the adjacent garage and recommended immediate closure of those premises to the public, and advised residents of the adjoining flats to remove vehicles from the section of the car park nearest the site. The council said it is working with the building developer, structural engineers, Oxfordshire County Council and other agencies, will keep monitoring the site, and will take enforcement action necessary to protect the public and secure it. Councillor Chris Aramini-Brant, Portfolio Holder for Planning and Enforcement, said the inspection was on Tuesday afternoon and that the priority is working with the developer so the site is made safe."
+        },
+        {
+          "h": "What the highway authority then decided",
+          "p": "Oxfordshire County Council published a highways update at 13:16 UK time on 18 November 2026. It said Cherwell Street had to close overnight on 17/18 November after a Cherwell District Council safety inspection showed that the condition of the collapsed scaffolding had further deteriorated. The county council said work had been undertaken to address that issue and that the route can reopen to both northbound and southbound traffic. Northbound use is to resume from the afternoon of Thursday 19 November. Part of the normal road space will remain unavailable because of its immediate proximity to the scaffolding site. The same note records the earlier sequence: the road closed on 21 October when the scaffolding collapse occurred; it was partially opened both ways late on 30 October after Cherwell District Council advised that this could safely happen; and from the evening of Wednesday 11 November the open section was designated southbound only, with northbound traffic diverted via George Street, Marlborough Road, Horse Fair and North Bar Street, and Lower Cherwell Street restricted to a left turn onto Cherwell Street. The county statement does not withdraw the district council’s finding of significant risk of further structural failure. It is a decision about traffic, after work on the deteriorated scaffold, with a reduced carriageway left in place beside the site."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "A scaffold that has already collapsed, and a building the local authority has assessed as presenting a significant risk of further structural failure, are not a completed permanent-works condition. Until the structure can stand without temporary support and the investigation is closed, stability, exclusion and the public interface remain temporary works matters under BS 5975-1:2024 and CDM 2015. The new public facts are the further deterioration, the precautionary closure, the fencing against falling debris, the advice to the neighbouring garage and flats, and a partial reopening that still keeps road space out of use beside the scaffold. None of those statements gives a cause for the 21 October collapse, and none should be read as a design check or a permit to load, alter or strike any remaining scaffold. Where a damaged temporary structure stands next to a live highway, the consequence of a further failure includes people who are not on the site. That is why the exclusion zone, the inspection by a competent person, and a current decision under the project temporary works procedure matter more than the traffic bulletin."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat a collapsed or deteriorated scaffold, and any incomplete structure it is tied to or standing against, as still inside the temporary works procedure. Do not assume a highway reopening means the structure has been accepted as stable.",
+            "Keep a physical exclusion zone that matches the current risk of falling debris, including neighbouring premises and parked vehicles, and record who set it and on what inspection.",
+            "Re-inspect after any further deterioration, high wind, or making-safe works, and do not reuse an inspection from before the condition changed.",
+            "Separate the traffic management decision from the temporary works decision. A reduced carriageway beside the scaffold is a remaining public interface, not evidence that the scaffold can be altered, loaded or removed.",
+            "Do not publish or adopt a cause. The 21 October collapse remains without a published finding. Briefings and toolbox talks should stay with the controls: design brief, competent inspection, register, permit and interface with the permanent works.",
+            "Do not proceed with erection, alteration, loading or striking until the arrangement has been reviewed and accepted by the competent person under the project temporary works procedure."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "Oxfordshire County Council: Short closure of Cherwell Street to end (18 November 2026, 13:16 UK)",
+              "url": "https://news.oxfordshire.gov.uk/short-closure-of-cherwell-street-to-end-and-bring-return-for-north-and-southbound-traffic/"
+            },
+            {
+              "label": "Cherwell District Council: further safety concerns at Cherwell Street (published 18 November 2026)",
+              "url": "https://www.cherwell.gov.uk/news/article/1364/council-takes-immediate-action-following-further-safety-concerns-at-cherwell-street-site"
+            },
+            {
+              "label": "Oxfordshire County Council: Update on Cherwell Street, Banbury",
+              "url": "https://news.oxfordshire.gov.uk/update-on-cherwell-street-banbury/"
+            },
+            {
+              "label": "HSE: Temporary works guidance",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, CDM 2015 and any project-specific design or regulator guidance remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. No cause of the 21 October 2026 collapse is stated or implied. The highway reopening is reported only as the county council described it, and it does not replace a competent temporary works inspection. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-ciria-108-low-carbon-formwork-pressure",
+      "date": "2026-11-18",
+      "kicker": "Guidance",
+      "title": "CIRIA Report 108 and modern concretes: formwork pressure assumptions require project-specific review",
+      "excerpt": "A 9 November 2026 discussion of the Temporary Works Forum’s June 2026 quarterly meeting highlights that low-carbon, self-consolidating and rheotropic concretes can hydrate more slowly and remain fluid longer than the mixes underlying CIRIA Report 108. Rate-of-rise charts may therefore understate formwork pressure. Site practices such as high-pressure pumping, bottom-up placing and re-energising lower lifts compound the risk. Temporary Works Coordinators must obtain mix-specific data, align pour rates with the design basis, and consider monitoring or independent checking before falsework is accepted under the project temporary works procedure.",
+      "tags": [
+        "Formwork",
+        "Falsework",
+        "CIRIA",
+        "Low-carbon concrete",
+        "Temporary works",
+        "BS 5975"
+      ],
+      "linkedinReady": "Formwork pressure calculations based on CIRIA Report 108 assume concrete behaviour that modern low-carbon mixes do not always follow.\n\nCIRIA Report 108 (Clear and Harrison, 1985) remains the common UK method for estimating concrete pressure on formwork. It was calibrated to site measurements of the concretes then in use. At the Temporary Works Forum’s 66th quarterly meeting in June 2026, practitioners discussed the impact of modern ultra-low-carbon, low-heat, self-consolidating and rheotropic mixes. These can show slower hydration, altered temperature profiles and extended fluid behaviour, so the point at which the concrete stops acting as a fluid can shift. Rate-of-rise assumptions may therefore understate pressure even when the programme pour rate is unchanged.\n\nSite practices already known to drive pressures higher—over-compaction or re-energising lower lifts, high-pressure pumping, bottom-up placing, irregular rates and delays between lifts—compound the issue when combined with slower-setting mixes. The Temporary Works Forum session left the question open: revised guidance has not yet been published.\n\nFor principal contractors and Temporary Works Coordinators the practical steps are clear before any falsework design is accepted:\n\n- Obtain the actual mix design, binder blend, setting-time and heat-development data from the supplier rather than relying on a generic low-carbon label.\n- Confirm that the pour rate, placing method and any re-energising practices used in the calculation match what will be used on site.\n- Treat a mix whose behaviour sits outside the CIRIA 108 calibration population as a case for independent design check.\n- Where monitoring is feasible, link the falsework design to a plan for real-time pressure or maturity data so deviations are visible before a problem develops.\n- Enter the falsework on the Temporary Works Register with the correct category and ensure it is designed, checked and permitted under the project procedure and BS 5975-1:2024 / BS 5975-2:2024.\n\nCDM 2015 Regulation 19 and HSE temporary-works guidance require temporary structures to be designed, installed and maintained for the loads they will actually see. Do not proceed until the arrangement has been reviewed and accepted by the competent person under the project temporary works procedure.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Formwork #Falsework #CIRIA #LowCarbonConcrete #BS5975 #TWC",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "A practitioner note published on 9 November 2026 summarises discussion at the Temporary Works Forum’s 66th quarterly meeting (June 2026 at the Institution of Civil Engineers). Aaron Lucid of Vemaventuri GmbH (a PERI partner) presented on the impact of modern concretes on CIRIA Report 108 rate-of-rise assumptions. The session reviewed CIRIA 108 assumptions on rate of rise, temperature and concrete grouping against today’s mix designs. Modern ultra-low-carbon and low-heat concretes were described as showing slower hydration, altered temperature profiles and extended fluid behaviour that challenge traditional pressure envelopes. Self-consolidating and rheotropic mixes bring thixotropy, prolonged hydrostatic conditions and non-linear solidification rates. Site practices that can drive pressures beyond model expectations—over-compaction or re-energising lower lifts, high-pressure pumping and bottom-up placing, irregular pour rates and delays between lifts—were also highlighted. The stated aim was to prompt discussion on whether current use of CIRIA Report 108 remains conservative for modern and ultra-low-carbon concretes and how monitoring data should inform future guidance. No revised published guidance has closed the question."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "CIRIA Report 108 (Clear & Harrison, 1985) is the established UK method for estimating concrete pressure on formwork. It was derived from a programme of site measurements and applies coefficients that reflect the concretes and placing practices of that period. Where a modern mix remains fluid longer than the calibration population assumed, design pressure at a given height can exceed the chart value even if the nominal rate of rise is unchanged. Falsework and formwork are temporary works that must be designed, installed and maintained to withstand foreseeable loads (HSE temporary-works guidance; CDM 2015 Regulation 19). An understated pressure is a load-path and stability risk for the formwork system, ties, props and supporting falsework. The Temporary Works Coordinator is the person who must ensure suitable designs are prepared, checked and correctly erected. Treating the CIRIA method as automatically conservative for every low-carbon or self-consolidating mix without mix-specific verification is not supported by the open discussion at the TWf meeting."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Obtain the actual mix design (binder blend, admixtures, target strength) and supplier data on setting time and heat development before the falsework design is finalised. Do not rely on a generic “low-carbon” label.",
+            "Confirm that the rate of rise, placing method (including any bottom-up or high-pressure pumping) and any planned re-energising or over-compaction practices used in the pressure calculation match the intended site method.",
+            "Where the mix behaviour is outside the population for which CIRIA Report 108 was calibrated, treat independent design checking as essential rather than discretionary and record the check on the Temporary Works Register.",
+            "Consider whether real-time monitoring (embedded pressure or maturity sensors) should form part of the design package so that actual pressures can be compared with the calculated envelope during the pour.",
+            "Enter the formwork/falsework on the live Temporary Works Register with the correct provisional design and check category, brief the designer against the confirmed mix and pour parameters, and issue a permit only after the arrangement has been accepted under the project temporary works procedure.",
+            "Do not allow the pour to proceed if the design basis (mix data, rate of rise or placing method) has changed and the revised calculation and check have not been completed."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "PV Consulting: Low Carbon Concrete and Formwork Pressure: Does CIRIA 108 Still Hold? (9 November 2026)",
+              "url": "https://www.pv-consulting.co.uk/blog/low-carbon-concrete-formwork-pressure-ciria-108"
+            },
+            {
+              "label": "CIRIA Report 108: Concrete pressure on formwork (Clear & Harrison, 1985)",
+              "url": "https://www.ciria.org/ci/iCore/Store/StoreLayouts/Item_Detail.aspx?iProductCode=R108&Category=BOOK"
+            },
+            {
+              "label": "HSE: Temporary works guidance",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "ICE event listing: TWf 66th quarterly meeting and 14th AGM (June 2026)",
+              "url": "https://www.ice.org.uk/events/previous-events/twf-66th-quarterly-meeting-and-14th-agm-twf-jun-2026"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, BS 5975-2:2024, CDM 2015, CIRIA Report 108 and any project-specific design or regulator guidance remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. The Temporary Works Forum session left the technical question open; no revised published method has been issued. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-17-cross-sequence-temporary-stability",
+      "date": "2026-11-17",
+      "kicker": "CROSS learning",
+      "title": "Sequence changes and temporary stability: CROSS learning for contractors",
+      "excerpt": "CROSS-UK Report 1486 records a partial collapse of underpinning after intermediate floors and walls were removed before excavation. Report 1479 records a near-miss on a filler-beam bridge deck when a late change to lift beams individually created a lateral-torsional buckling risk under wet concrete. Both highlight the need to route sequence changes through the Temporary Works Coordinator, confirm the temporary condition on the register, and maintain clear communication between permanent and temporary works designers under BS 5975-1:2024 and CDM 2015 Regulation 19.",
+      "tags": [
+        "CROSS",
+        "Temporary works",
+        "Structural stability",
+        "Sequence changes",
+        "BS 5975",
+        "Underpinning",
+        "Bridge construction",
+        "TWC"
+      ],
+      "linkedinReady": "Sequence changes can remove the stability the permanent design assumed. CROSS reports show the pattern clearly.\n\nCROSS-UK Report 1486 (published 20 November 2025) describes a partial collapse of underpinning overnight. Before excavation for a new section of underpinning, the principal contractor had removed portions of intermediate internal floors and walls to create workspace. Those elements had been providing restraint and load path. The building became unstable. The permanent works designer had already flagged the risk and asked for a temporary works design and close collaboration. No one was injured, but the Expert Panel noted the absence of an effective Temporary Works Coordinator role under BS 5975-1:2024 and the potential for HSE enforcement on the creation of risk, not only on harm.\n\nCROSS-UK Report 1479 (published 13 January 2026) covers a late contractor change on a filler-beam bridge deck. Instead of lifting beams in connected pairs with precast concrete infill for temporary stability, beams were to be lifted individually. The Category II checker identified a risk of lateral-torsional buckling under wet concrete, with utilisation potentially exceeding 200%. Temporary LTB restraints became necessary. The issue was re-opened close to the pour, responsibility for the bracing design was unclear for a period, and the final design had to be produced under time pressure with reinforcement already fixed. Network Rail later issued engineering advice on temporary conditions.\n\nThese reports sit alongside recent HSE prosecutions in which temporary platforms and blockwork walls collapsed because there was no design, no calculation of loading, and no temporary works procedure or competent coordinator in place. CDM 2015 Regulation 19 requires that any new or existing structure is prevented from becoming unstable or remaining in a temporary state of weakness, and that temporary supports are designed, installed and maintained for the loads they will see. The duty is strict: if it is practicable, it must be done.\n\nFor principal contractors and Temporary Works Coordinators the practical controls remain straightforward:\n\n- Treat any proposed change to sequence, removal of permanent elements, or alteration of temporary bracing as a change that must come through the Temporary Works Coordinator before work proceeds.\n- Confirm that the temporary condition (including intermediate stages and overnight states) has been designed or checked, entered on the live Temporary Works Register with the correct category, and accepted under the project procedure.\n- Do not remove floors, walls, props or bracing that form part of the current load path until the designer has confirmed the revised temporary works arrangement is in place and permitted.\n- Require clear communication of design assumptions and restraints between permanent works and temporary works teams. Independent checking of change proposals remains essential.\n- Where the permanent structure is being modified (underpinning, openings, partial demolition), the design brief must address both the structure itself and any adjacent buildings or highways that could be affected by movement.\n\nCause of the October 2026 partial collapse of the building and scaffolding under construction on Cherwell Street in Banbury remains under HSE investigation. No determination has been published. The incident continues to illustrate why sequence, bracing and load-path controls must be verified before work starts and again whenever the planned sequence changes.\n\nDo not proceed until the arrangement has been reviewed and accepted by the competent person under the project temporary works procedure.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #StructuralStability #CROSS #BS5975 #HSE #TWC",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1486 (published 20 November 2025) records a partial collapse of a section of underpinning overnight outside working hours. The collapse occurred during excavation for a new section of the underpinning process. Prior to the underpinning work the principal contractor had removed portions of intermediate internal floors and walls to create more workspace. These actions effectively destabilised the building. The permanent works designer had previously notified the client of the risks of removing critical permanent elements ahead of foundation work and had instructed that a temporary works design be commissioned with close collaboration with the principal contractor. The Expert Panel highlighted the importance of a clearly defined and agreed sequence, the potential loss of lateral restraint or load-bearing capacity from removed elements, the need for coordination between permanent and temporary works designers, and the likely value of a competent Temporary Works Coordinator fulfilling duties under BS 5975-1:2024. The Panel also noted that underpinning requires particular care with excavations left open overnight and that the event may justify HSE enforcement action on the creation of risk of harm. CDM 2015 Regulation 19 requires all practicable steps to ensure that any new or existing structure does not become unstable or remain in a temporary state of weakness, and that temporary supports are designed, installed and maintained to withstand foreseeable loads."
+        },
+        {
+          "h": "Related CROSS learning on sequence change",
+          "p": "CROSS-UK Report 1479 (published 13 January 2026) describes a late contractor change during design of an approximately 20 m span filler-beam bridge deck. Instead of lifting steel beams in connected pairs (with concrete precast between pairs to provide temporary stability), the beams were to be lifted individually. The Category II checker identified that the main beams, if left unbraced and without rotational restraint at the ends of the flanges, could experience lateral-torsional buckling under the weight of wet concrete with a utilisation factor over 200%. Temporary LTB restraints were therefore required. The contractor’s temporary works design team initially took responsibility, but the necessity of the bracing was challenged again close to the pour. The final bracing design had to be produced under compressed programme with reinforcement already fixed. The Expert Panel noted vulnerability of single beams to LTB (including during lifting with possible load reversal), that plan bracing is generally required in addition to cross-bracing, the importance of clear communication of temporary conditions, and the value of independent checking. Network Rail subsequently produced a definition of temporary conditions and issued B&S Engineering advice note EAN03/2025 in September 2025."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Both reports illustrate the same temporary works failure mode: a change to sequence or removal of elements alters the temporary load path or restraint that the design (or previous stage) had assumed. In one case the outcome was a partial collapse; in the other it was identified as a near-miss by the independent checker. Recent HSE prosecutions involving collapsed temporary platforms and blockwork walls have similarly found absence of design, absence of loading calculations, and absence of a temporary works procedure or appointed coordinator. Under the project temporary works procedure and BS 5975-1:2024 any item that affects structural stability during construction must be entered on the Temporary Works Register, briefed against a design or confirmed standard solution, and subject to the required check category and permit regime. CDM 2015 places duties on principal contractors to plan, manage and monitor the work. Sequence changes and removal of permanent elements are classic points at which those duties are tested."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat any proposed change to construction sequence, removal of permanent structural elements (floors, walls, beams), or alteration/removal of temporary bracing or props as a formal change that must be routed through the Temporary Works Coordinator before work proceeds.",
+            "Confirm that the temporary condition at every intermediate stage (including overnight and weather-exposed states) has been designed or checked by a competent person, entered on the live Temporary Works Register with the correct provisional design and check category, and accepted under the project procedure.",
+            "Do not allow removal of floors, walls, props or bracing that currently form part of the load path until the designer has confirmed that the revised temporary works arrangement is in place, checked and permitted.",
+            "Require explicit communication of design assumptions, required restraints and temporary conditions between the permanent works designer, temporary works designer and TWC. Independent checking of change proposals remains essential.",
+            "For underpinning, openings or partial demolition, ensure the design brief addresses both the structure being modified and any adjacent buildings, highways or services that could be affected by movement or loss of support.",
+            "Document the change control decision, the temporary works file entry and the permit status so the arrangement remains auditable.",
+            "If programme or commercial pressure is cited as a reason to proceed without the verified temporary works arrangement, escalate through the project temporary works procedure and the client; do not proceed."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1486: Partial collapse during underpinning, 20 November 2025",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/partial-collapse-during-underpinning-1486"
+            },
+            {
+              "label": "CROSS-UK Report 1479: Temporary stability risk due to construction changes on bridge deck, 13 January 2026",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/temporary-stability-risk-due-construction-changes-1479"
+            },
+            {
+              "label": "HSE: Construction company fined after worker crushed by collapsing wall (temporary works not designed or managed), 16 December 2025",
+              "url": "https://press.hse.gov.uk/2025/12/16/construction-company-fined-after-worker-crushed-by-collapsing-wall/"
+            },
+            {
+              "label": "HSE: Two firms fined after worker fractures neck during platform collapse (no design for temporary platforms), 15 June 2026",
+              "url": "https://press.hse.gov.uk/2026/06/15/two-firms-fined-after-worker-fractures-neck-during-platform-collapse/"
+            },
+            {
+              "label": "BBC News: Banbury partial collapse investigation ongoing (HSE statement), 17 November 2026",
+              "url": "https://www.bbc.co.uk/news/articles/cwgklxdy3xjno"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, CDM 2015, any project-specific design or regulator guidance remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. Cause of the Banbury incident has not been determined. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-16-bsr-scaffolder-shortage-cladding",
+      "date": "2026-11-16",
+      "kicker": "Guidance",
+      "title": "BSR chair: specialist scaffolder shortage must not force unsuitable contractors on cladding remediation",
+      "excerpt": "On 12 November 2026 Lord Roe, Chair of the Building Safety Regulator, told the Public Bill Committee examining the Building Safety (Remediation of Unsafe Cladding etc) Bill that a shortage of specialist scaffolders and façade engineers remains profound. He said enforcement powers would be used pragmatically so that applicants are not forced to engage poor or unskilled contractors simply because none with the right competence is available in their area. The comments underline that temporary works competence for cladding remediation scaffolds cannot be compromised by programme or supply pressure.",
+      "tags": [
+        "BSR",
+        "Scaffolding",
+        "Cladding remediation",
+        "Competence",
+        "Temporary works",
+        "Building safety"
+      ],
+      "linkedinReady": "Specialist scaffolder availability is now a stated constraint on cladding remediation enforcement.\n\nOn 12 November 2026 Lord Roe, Chair of the Building Safety Regulator, gave evidence to the Public Bill Committee on the Building Safety (Remediation of Unsafe Cladding etc) Bill. He confirmed that the shortage of specialist contractors and façade engineers remains significant. When asked whether enough qualified workers exist, he answered no. He added that if an applicant cannot secure a specialist scaffolder or the right façade engineer, the BSR would need to be pragmatic in chasing the application. Otherwise, he said, applicants could be forced toward poor or unskilled contractors. He described the skills gap as built over decades and noted that the regulator itself competes for the same limited pool of specialists.\n\nFor contractors this is a temporary works issue. Cladding remediation scaffolds are high-consequence temporary works: they must support workers, materials and plant at height on occupied or partially occupied buildings, often with complex load paths, edge protection, netting and public interface. Competence of the scaffolding contractor, the design of the temporary works, and the temporary works procedure (design brief, register entry, check category, permit) remain essential under BS 5975-1:2024 and CDM 2015. A pragmatic regulator approach does not relax the duty to use competent people and a verified temporary works system. Do not accept an unsuitable scaffolder simply to meet a remediation programme. Confirm the contractor’s competence, the design category and the independent check before any erection starts.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Scaffolding #BuildingSafety #BSR #Competence",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "On 12 November 2026 Lord Roe, Chair of the Building Safety Regulator, gave evidence to the Public Bill Committee examining the Building Safety (Remediation of Unsafe Cladding etc) Bill. He stated that the shortage of specialist contractors and façade engineers remains profound. When asked by Lewis Cocking MP whether the industry had enough qualified workers, he answered no. He said the skills problem had been built over decades through under-investment in construction skills and would take time to reverse. He added that the BSR would use its enforcement powers but would need to be pragmatic: if an applicant cannot obtain a specialist scaffolder because none is available in their area, or cannot find the right façade engineer, the regulator would adjust how it chases the application so as not to force engagement with poor or unskilled contractors. He noted that the BSR itself is competing for the same small pool of specialist engineers."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Cladding remediation on buildings over 11 m is a major programme. The access system is temporary works. Specialist scaffolding for these projects is not generic access; it involves complex configurations, public protection, load management for materials and plant, and interfaces with occupied buildings. Lord Roe’s evidence places the availability of competent scaffolders and façade engineers explicitly inside the enforcement discussion. A pragmatic approach by the regulator does not create an exemption from existing duties. Under CDM 2015 contractors must plan, manage and monitor the work. Under the project temporary works procedure and BS 5975-1:2024 the scaffolding design, its check category, the competence of the scaffolding contractor and the Temporary Works Supervisor must still be verified. Programme pressure or supply shortage cannot justify accepting an unsuitable contractor or an unverified temporary works arrangement."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat the cladding remediation scaffold as a temporary works item requiring a design brief that covers height, configuration, loading (workers, materials, plant, wind), public interface, occupied building constraints and any special requirements for façade access.",
+            "Confirm the scaffolding contractor’s competence for the specific class of work (complex external remediation scaffolds) before appointment; do not rely on general CISRS cards alone if the project procedure requires additional evidence.",
+            "Enter the scaffold on the live Temporary Works Register with the correct design category and required check category (provisional category only — to be confirmed by the TWC).",
+            "Require a verified temporary works design (or confirmed standard solution where appropriate) and the independent check before any permit-to-erect or permit-to-load is issued.",
+            "Do not allow programme or remediation-target pressure to override the requirement for a competent contractor and an accepted temporary works arrangement.",
+            "Document the competence assessment and the decision path so that the temporary works file remains auditable if the regulator later reviews the project.",
+            "If a specialist scaffolder is genuinely unavailable, escalate the issue through the project temporary works procedure and the client; do not proceed with an alternative that lacks the required competence."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "Construction News: Skills shortage may blunt BSR cladding crackdown, 13 November 2026",
+              "url": "https://www.constructionnews.co.uk/buildings/building-safety/skills-shortage-undermines-crackdown-on-worst-blockers-in-building-safety-13-11-2026/"
+            },
+            {
+              "label": "ScaffMag: BSR warns of scaffolder shortages in cladding work, 15 November 2026",
+              "url": "https://scaffmag.com/scaffolding-news/construction/bsr-scaffolder-shortages-cladding-enforcement/"
+            },
+            {
+              "label": "Hansard: Building Safety (Remediation of Unsafe Cladding etc) Bill (First sitting), 12 November 2026",
+              "url": "https://hansard.parliament.uk/Commons/2026-11-12/debates/05f576ad-528e-4980-a810-17be312792b8/BuildingSafetyRemediationOfUnsafeCladdingEtcBillFirstSitting"
+            },
+            {
+              "label": "Inside Housing: BSR chair: shortage of specialist contractors ‘profound’ in tackling cladding crisis, 13 November 2026",
+              "url": "https://www.insidehousing.co.uk/news/shortage-of-specialist-contractors-still-profound-in-tackling-cladding-crisis-bsr-chair-warns-99645"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, CDM 2015, the Building Safety Act and any project-specific design or regulator guidance remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-12-hse-fragile-barn-roof-fall-aj-riley",
+      "date": "2026-11-12",
+      "kicker": "HSE prosecutions",
+      "title": "HSE: company fined £20,000 after worker falls through fragile barn roof",
+      "excerpt": "AJ Riley Landscapes and Building Limited was fined £20,000 at Warrington Magistrates’ Court on 3 November 2026 after employee Josh Huddleston fell approximately 10 metres through a fragile barn roof on 24 February 2025 while replacing a damaged skylight. He suffered fractures to his ribs, vertebrae and pelvis. HSE found inadequate planning of the work and insufficient training so that workers were not competent in the control measures identified in the company’s risk assessment. Breach of Section 2(1) of the Health and Safety at Work etc. Act 1974.",
+      "tags": [
+        "HSE",
+        "Fragile roof",
+        "Work at height",
+        "Planning",
+        "Competence",
+        "Temporary works"
+      ],
+      "linkedinReady": "A worker replacing a skylight fell approximately 10 metres through a fragile barn roof because the work was not adequately planned and the control measures in the risk assessment were not backed by competent training.\n\nHSE press release of 5 November 2026 records that AJ Riley Landscapes and Building Limited was fined £20,000 (plus £4,955 costs) at Warrington Magistrates’ Court on 3 November 2026. Employee Josh Huddleston, 47, suffered fractures to his ribs, vertebrae and pelvis on 24 February 2025. The investigation found the company had failed to plan the work adequately and to ensure appropriate measures were in place to prevent a fall through the fragile roof. Workers had not received sufficient training to be competent in the use of the control measures identified in the company’s own risk assessment. The company pleaded guilty to breaching Section 2(1) of the Health and Safety at Work etc. Act 1974.\n\nFalls from height remain a leading cause of workplace fatalities. Work on fragile roofs (including skylights and rooflights) is a well-known high-consequence activity. Under the Work at Height Regulations 2005 the work must be properly planned, appropriately supervised and carried out by competent people, with suitable and sufficient measures to prevent a fall. HSE guidance on working on roofs (HSG33) sets out the hierarchy of controls. For temporary works purposes, any access system, temporary cover, staging, crawl boards, netting or edge protection used to allow work on or near a fragile surface must be entered on the Temporary Works Register, briefed against a design or manufacturer limits, and confirmed competent before use. A risk assessment that lists controls is not enough if the people doing the work have not been trained and verified as competent to apply them.\n\nDo not proceed until the arrangement has been reviewed and accepted by the competent person under the project temporary works procedure.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #FragileRoof #WorkAtHeight #Competence",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "HSE press release dated 5 November 2026 records that AJ Riley Landscapes and Building Limited of Caton, Lancashire, was fined £20,000 and ordered to pay £4,955 in costs at Warrington Magistrates’ Court on 3 November 2026. Employee Josh Huddleston, 47, was replacing a damaged skylight on the roof of a barn on 24 February 2025 when he fell approximately 10 metres through the fragile roof. He suffered fractures to his ribs, vertebrae and pelvis. An HSE investigation found that the company had failed to adequately plan the work and ensure appropriate control measures were in place to prevent a fall through the fragile roof. The investigation also found that workers had not received sufficient training to ensure they were competent in the use of the control measures identified in the company’s risk assessment. The company pleaded guilty to breaching Section 2(1) of the Health and Safety at Work etc. Act 1974. HSE inspector Matthew Shepherd noted that the risks of working at height on fragile roof surfaces are well known and that the incident could have been prevented through proper planning, risk assessment and effective control measures."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Fragile roofs and rooflights are a classic high-consequence work-at-height hazard. A fall of approximately 10 metres produced serious fractures; the outcome could easily have been fatal. The HSE findings point to two linked failures: inadequate planning of the work (so that suitable measures were not in place) and insufficient training so that workers were not competent to apply the controls listed in the company’s own risk assessment. Under the Work at Height Regulations 2005, work at height must be properly planned, appropriately supervised and carried out by competent people, and suitable and sufficient measures must be taken to prevent a fall. CDM 2015 places duties on contractors to plan, manage and monitor construction work so that it is carried out without risks to health and safety. For temporary works, any system used to provide access, distribute load, cover openings or protect against falls (crawl boards, temporary staging, netting, edge protection, covers) falls within the project temporary works procedure and BS 5975-1:2024 management framework. A paper risk assessment is not a substitute for a planned method, competent people and verified controls."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat work on or near fragile roofs or rooflights as a temporary works activity requiring a design brief or confirmed standard solution, entry on the live Temporary Works Register, and acceptance under the project procedure before work starts.",
+            "Confirm the hierarchy of controls from HSG33 and the Work at Height Regulations 2005 has been applied: avoid the work if possible; otherwise use a safe system that prevents falls (e.g. roof ladders, crawl boards, temporary covers, netting, edge protection) rather than relying solely on personal fall-arrest.",
+            "Require the method statement or temporary works design to identify the specific fragile elements (skylights, cement sheets, rooflights), the access route, the load-spreading measures and how persons are prevented from stepping on unsupported fragile material.",
+            "Verify competence: the people carrying out the work must have received sufficient training in the control measures identified and must be supervised by a competent person. A risk assessment listing controls is not evidence of competence.",
+            "Ensure any temporary access equipment, covers or netting is suitable for the load, installed in accordance with the design or manufacturer instructions, and inspected before use.",
+            "Hold a permit-to-work or equivalent authorisation under the project temporary works procedure before anyone steps onto the roof. Do not allow work to start on the basis of an unreviewed method.",
+            "Record the planning, the competence check, the inspection of temporary measures and the acceptance so the file is auditable."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE Media Centre: Construction and landscaping company fined after worker falls through fragile barn roof, 5 November 2026",
+              "url": "https://press.hse.gov.uk/2026/11/05/construction-and-landscaping-company-fined-after-worker-falls-through-fragile-barn-roof/"
+            },
+            {
+              "label": "HSE: Working on roofs (HSG33)",
+              "url": "https://www.hse.gov.uk/pubns/books/hsg33.htm"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of the Work at Height Regulations 2005, CDM 2015, BS 5975-1:2024, HSG33 and any manufacturer instructions or project-specific design remain those of the appointed designers and the project temporary works procedure. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-11-msf-mobile-scaffold-collapse-three-decks",
+      "date": "2026-11-11",
+      "kicker": "Guidance",
+      "title": "Marine Safety Forum Alert 26-17: three-tier mobile scaffold collapsed three decks while being moved",
+      "excerpt": "Marine Safety Forum Safety Alert 26-17 (28 October 2026) records a high-potential incident on an offshore support vessel. A three-tier mobile scaffold with seized wheels was dragged then lifted near a skylight and collapsed three deck levels to the main deck. No exclusion zone had been established. No injuries occurred because no one was below. The alert requires scaffolds to be confirmed fit before movement and Stop Work when risk increases.",
+      "tags": [
+        "Scaffolding",
+        "Mobile scaffold",
+        "Dropped objects",
+        "Exclusion zone",
+        "Temporary works",
+        "Offshore"
+      ],
+      "linkedinReady": "A three-tier mobile scaffold with seized wheels was dragged then lifted and collapsed three decks onto the main deck of an offshore support vessel.\\n\\nMarine Safety Forum Safety Alert 26-17, published 28 October 2026, describes the Bosun and an AB repositioning the unit near a provisions-crane pedestal. Because the wheels were seized it was dragged rather than rolled. When it reached a raised metal plate beside a skylight the crew lifted it to continue the move. It became unstable and fell three deck levels. No exclusion or drop zone had been established on the lower deck. No one was below and no injuries were sustained.\\n\\nThe alert identifies that the scaffold was not confirmed fit for movement, the risk of moving a multi-tier unit was underestimated, planning and reassessment were insufficient, controls including exclusion were not implemented, and Stop Work was not applied when the task became difficult.\\n\\nMobile scaffolds used for access, inspection or light temporary works must be confirmed fit (wheels free, brakes effective, locking pins secure) before any move. Height and stability must suit the location and the competence of the team. Establish an exclusion or drop zone before the move starts. If the unit will not roll freely, or the path changes, pause and reassess. Enter the scaffold and the movement task on the Temporary Works Register where the project procedure requires it. Do not treat a routine reposition as outside temporary works control.\\n\\nEducational briefing only. Not for construction. Subject to the project temporary works procedure.\\n\\nhttps://www.temporaryworksconsulting.com/news.html\\n\\n#TemporaryWorks #Scaffolding #MobileScaffold #DroppedObjects #StopWork",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "Marine Safety Forum Safety Alert 26-17, published 28 October 2026, records a high-potential incident on an offshore support vessel. A three-tier mobile scaffolding unit was being repositioned near the provisions-crane pedestal by the Bosun and an AB. Because the wheels were seized, the scaffold was dragged rather than rolled. When the unit reached a raised metal plate near a skylight it was lifted to continue the movement. It became unstable and collapsed, falling three deck levels to the main deck. No exclusion or drop zone had been established on the lower deck. No personnel were present below and no injuries were sustained. The alert does not name the vessel, operator or exact date of the incident."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Mobile scaffolds are temporary works equipment. Moving a multi-tier unit changes its stability and introduces a falling-object risk to anyone below. Seized wheels, ineffective brakes or unsecured locking pins increase the chance of loss of control. Lifting the unit over an obstruction further reduces stability. The absence of an exclusion zone meant the only reason there were no injuries was that no one happened to be below at the time. The same conditions can arise on a construction site when a mobile tower is repositioned for access, inspection or light work without a documented method, a confirmed fit-for-movement check, or a controlled drop zone. Under the Work at Height Regulations 2005 and the project temporary works procedure, the activity must be planned, supervised and controlled. BS 5975-1:2024 provides the management framework for temporary works, including items that may appear routine."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Confirm the mobile scaffold is fit for movement before any handling: wheels free to roll, brakes effective, locking pins secured, overall stability adequate for the height and location.",
+            "Enter the mobile scaffold and any planned repositioning on the live Temporary Works Register where the project procedure requires it, and confirm the design category or manufacturer limits.",
+            "Require a task-specific method that identifies the path, any obstacles, the competence of the team and how an exclusion or drop zone will be established and maintained on levels below.",
+            "Do not drag a unit with seized wheels or lift it over obstructions without a reassessment and, if necessary, a revised method or additional controls.",
+            "Apply Stop Work if the task becomes difficult, the path changes, or the unit will not move as expected; reassess before continuing.",
+            "Ensure the Temporary Works Supervisor or a competent person verifies the exclusion zone and the condition of the scaffold before the move starts.",
+            "Record the check and the outcome so the temporary works file remains auditable."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "Marine Safety Forum Safety Alert 26-17: Scaffolding Unit Collapse – Hi Potential Incident, 28 October 2026",
+              "url": "https://www.marinesafetyforum.org/safety-alerts/scaffolding-unit-collapse-hi-potential-incident/"
+            },
+            {
+              "label": "Marine Safety Forum Safety Alert 26-17 PDF",
+              "url": "https://www.marinesafetyforum.org/wp-content/uploads/2026/10/msf-safety-alert-26.17.pdf"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, the Work at Height Regulations 2005, TG20:21 and any manufacturer instructions or project-specific design remain those of the appointed designers and the project temporary works procedure. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-10-cross-1588-bridge-girder-lifting-sequence",
+      "date": "2026-11-10",
+      "kicker": "CROSS-UK",
+      "title": "CROSS 1588: changing the bridge girder lift sequence altered the splice load path",
+      "excerpt": "CROSS-UK Report 1588 (3 November 2026) records a proposed change from sequential in-situ splicing of braced girder pairs to a single ground-spliced lift. The permanent works designer had assumed friction-grip behaviour; the temporary works proposal relied on plate shift and end-bearing. The conflict was caught before the lift because the contractor’s engineering team engaged the permanent works designer under BS 5975 and PAS 8811 processes.",
+      "tags": [
+        "CROSS-UK",
+        "Temporary works",
+        "Bridge erection",
+        "Load path",
+        "Design assumptions",
+        "BS 5975",
+        "CDM"
+      ],
+      "linkedinReady": "A change to the lift sequence can rewrite the permanent works assumptions.\n\nCROSS-UK Report 1588, published 3 November 2026, describes a 60 m steel girder bridge. The permanent works designer had designed on the basis that three girder sections would be braced in pairs, lifted, and spliced sequentially in situ. The contractor, with their temporary works designer, proposed instead to splice the three sections on the ground and undertake a single lift, with lifting points near the splices.\n\nThe permanent works calculation assumed the bolted splices would maintain friction-grip behaviour. The single-lift proposal relied on the connection plates shifting to engage the bolts in end bearing. Had it proceeded unchallenged, movement could have damaged the prepared faying surfaces, reducing long-term slip resistance and potentially affecting fatigue performance over the 120-year design life. The issue was identified because the contractor’s team followed the review processes in BS 5975 and PAS 8811 and engaged the permanent works designer before construction.\n\nUnder CDM 2015, specifying or modifying a construction method carries designer duties. Temporary conditions can be more onerous than the completed structure. Connections are frequent interfaces between permanent and temporary works designers. Confirm the permanent works assumptions (load path, connection behaviour, construction sequence) are explicit in the design brief. When the temporary works proposal changes that sequence, refer it back. Enter the lift, the temporary bracing or supports, and the splice condition on the live Temporary Works Register. Do not treat a practical-looking alternative lift as automatically compatible with the permanent works design.\n\nEducational briefing only. Not for construction. Subject to the project temporary works procedure.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CROSS #BS5975 #CDM #BridgeErection",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1588, published 3 November 2026, concerns a proposed change to the construction sequence for erection of a 60 m steel girder bridge. The permanent works designer had designed the bridge on the basis that three girder sections would be braced in pairs, lifted, and spliced sequentially in situ after installation onto the supports. The contractor, working with their temporary works designer, proposed instead to splice the three sections together on the ground and undertake a single lift. The lifting points for the fully spliced girder were located near the spliced connections. This altered the loads expected to be transferred through the splice connections during installation."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "A review by the permanent works designer identified that the permanent works calculation report assumed the bolted splice connections would maintain friction-grip behaviour. The single-lift proposal relied on the connection plates at the splice locations shifting during the lift to engage the bolts in end bearing. Had the proposal proceeded without challenge, movement at the splice interfaces could have damaged the prepared faying surfaces, reducing long-term slip resistance. While the bridge may have remained stable during erection, the permanent structural performance could have been compromised, with potential effects on fatigue performance over the structure’s 120-year design life. The critical permanent works assumptions were documented in the calculations but were not explicitly communicated through a risk register or clear notes on a drawing. The conflict was identified only because the contractor’s engineering team followed the review processes recommended in BS 5975 and PAS 8811 and engaged the permanent works designer before construction commenced. Under the Construction (Design and Management) Regulations 2015, anyone specifying or modifying a construction method assumes designer responsibilities and must consider the consequences for both temporary and permanent works."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Require the design brief for any major lift or erection sequence to state the permanent works designer’s assumed construction sequence, connection behaviour (e.g. friction-grip vs bearing) and any constraints on temporary loading or movement.",
+            "Enter the lift, temporary bracing or supports, and the temporary condition of the splices on the live Temporary Works Register before any alternative sequence is developed.",
+            "Where the temporary works proposal changes the sequence, load path or support arrangement assumed by the permanent works designer, refer the proposal back for assessment before acceptance.",
+            "Confirm that the temporary works design package addresses the behaviour of critical connections during the temporary condition and that any change in connection behaviour is explicitly accepted.",
+            "Treat a practical-looking alternative (ground assembly and single lift) as a design change that requires coordination, not merely a method change.",
+            "Record the engagement with the permanent works designer and the outcome in the temporary works file so the interface is auditable.",
+            "Do not proceed with the revised lift until the permanent works implications have been resolved and the register entry updated."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1588: Bridge girder lifting sequence change affects splice connection performance, 3 November 2026",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/bridge-girder-lifting-sequence-change-affects-splice-connection-1588"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, PAS 8811, CDM 2015 and any project-specific design remain those of the appointed designers and the project temporary works procedure. AI-generated or third-party summaries require competent review before use on site."
+        }
+      ]
+    }
+  ]
+}
