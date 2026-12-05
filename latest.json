@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-04T07:45:00+00:00",
-  "count": 91,
+  "updated": "2026-12-05T07:45:00+00:00",
+  "count": 92,
   "latest": [
+    {
+      "id": "2026-12-05-nasc-sg46-cold-weather-scaffold-inspections",
+      "date": "2026-12-05",
+      "kicker": "NASC guidance",
+      "title": "Cold weather and scaffolds: NASC SG46:24 reminder on adverse weather inspections and control",
+      "source": "https://nasc.org.uk/resource/cold-weather-is-here-and-so-are-the-risks-be-prepared.html"
+    },
     {
       "id": "2026-12-04-bragg-temporary-works-controls-breakdown",
       "date": "2026-12-04",
@@ -64,13 +71,6 @@
       "kicker": "HSE statistics",
       "title": "HSE 2025/26 construction statistics: falls and collapses remain key temporary works risks",
       "source": "https://www.hse.gov.uk/statistics/assets/docs/construction.pdf"
-    },
-    {
-      "id": "2026-11-24-cisrs-cscs-alliance-scaffolder-competence",
-      "date": "2026-11-24",
-      "kicker": "Guidance",
-      "title": "CISRS remains in CSCS Alliance: scaffolder competence clarity for temporary works",
-      "source": "https://nasc.org.uk/resource/cisrs-agrees-new-deal-with-clc-and-cscs.html"
     }
   ]
 }
