@@ -1,8 +1,76 @@
 {
-  "updated": "2026-12-04T07:45:00+00:00",
+  "updated": "2026-12-05T07:55:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-05-nasc-sg46-cold-weather-scaffold-inspections",
+      "date": "2026-12-05",
+      "kicker": "NASC guidance",
+      "title": "Cold weather and scaffolds: NASC SG46:24 reminder on adverse weather inspections and control",
+      "excerpt": "On 4 December 2026 NASC highlighted its SG46:24 Adverse and Inclement Weather Conditions guidance in the context of winter risks. Snow and ice add load, create slip hazards and can conceal gaps or defects. Cold affects material performance and worker capability. Scaffolding must be inspected after high winds, heavy snow or any event liable to jeopardise safety, in addition to the normal seven-day interval under the Work at Height Regulations 2005. Contractors should clear accumulation, reassess the Temporary Works Register and hold points, and only resume after competent inspection under the project temporary works procedure.",
+      "tags": [
+        "NASC",
+        "SG46",
+        "Scaffold",
+        "Adverse weather",
+        "Inspections",
+        "Temporary works",
+        "BS 5975"
+      ],
+      "linkedinReady": "Cold weather is already here. NASC has reminded the industry that SG46:24 Adverse and Inclement Weather Conditions applies from planning through to dismantling.\n\nPublished on 4 December 2026, the note points to snow and ice accumulation on scaffolds: extra weight, hidden gaps, slippery platforms and potential effects on material performance. Cold stress impairs coordination and decision-making. The guidance covers wind, rain, snow, ice, lightning, heat and cold.\n\nThe statutory trigger remains clear. Under the Work at Height Regulations 2005, scaffolds and working platforms must be inspected after any circumstances liable to jeopardise the safety of the installation — high winds and heavy snow are classic examples — as well as at intervals not exceeding seven days. A weekly inspection completed before the weather event does not satisfy the post-event requirement.\n\nFor Temporary Works Coordinators and Supervisors the practical controls are straightforward. Record the scaffold on the Temporary Works Register. Confirm the design or TG20/TG30 compliance sheet accounts for wind and any additional loading from snow or ice. After adverse weather, stop use until a competent person has inspected and cleared accumulation using appropriate methods (plastic tools preferred; caution with heat or chemicals that can damage boards or fittings). Update the inspection record and only release the scaffold under the project temporary works procedure. Do not assume a structure that looks sound from the ground has not moved, lost ties or developed board gaps under snow.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #NASC #SG46 #Scaffold #Inspections #AdverseWeather #BS5975 #WAHR",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "On 4 December 2026 the National Access and Scaffolding Confederation (NASC) published a note titled “Cold weather is here and so are the risks, be prepared.” It draws attention to the December Safety, Health and Environment (SHE) update and points contractors to NASC SG46:24 Adverse and Inclement Weather Conditions. SG46:24 covers wind, rain, snow, ice, lightning, heat and cold and applies across planning, design, erection, use, alteration and dismantling. The note highlights that snow and ice accumulation creates dangerous working conditions, adds weight to the structure and can hide gaps. Cold weather can also affect the performance of scaffolding materials. SG46 recommends regularly inspecting and clearing the structure using plastic snow shovels, brushes or scrapers, and exercising caution with heat or chemicals that may damage materials. De-icing salts less harsh on timber are noted as available. The note explicitly reminds readers that scaffolding must be inspected following any circumstances liable to jeopardise the safety of the installation, which includes high winds and heavy snow, as well as at intervals of no more than seven days."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Scaffolds are temporary works. Adverse weather is a foreseeable change of condition that can alter loading, stability, access and the integrity of ties, bracing, boards and foundations. CDM 2015 and the Work at Height Regulations 2005 require that working platforms and scaffolds are inspected by a competent person after events liable to affect strength or stability. BS 5975-1:2024 requires the Temporary Works Coordinator to ensure that temporary works remain suitable for the conditions in which they are used and that changes or exceptional events are controlled. A compliance sheet or design that did not consider snow load, or a weekly inspection completed before a storm, does not discharge the post-event duty. Failure to re-inspect and clear accumulation has led to falls, overload and progressive collapse in past cases. Provisional category only — to be confirmed by the TWC and the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Ensure every scaffold on the Temporary Works Register has a defined inspection regime that includes both the routine interval (not exceeding seven days) and explicit post-event inspection after high winds, heavy snow, ice accumulation or any other circumstance liable to jeopardise safety.",
+            "Confirm that the design, TG20/TG30 compliance sheet or standard configuration accounts for wind loading and any additional loading from snow or ice where these are reasonably foreseeable. Where the parameters are exceeded, commission a review or bespoke design before the weather window.",
+            "After adverse weather, stop use of the scaffold until a competent person has inspected it. Record the inspection. Clear snow and ice using methods that do not damage boards, fittings or sheeting (plastic tools preferred; exercise caution with heat or chemicals).",
+            "Check for movement of standards, loss or damage to ties and bracing, displaced or missing boards, gaps hidden by snow, changes to base or ground conditions, and integrity of sheeting or fans. Do not rely on a ground-level visual only.",
+            "Update the Temporary Works Register and any permit-to-use or handover records. Do not release the scaffold for use until the inspection is complete and any remedial actions accepted under the project temporary works procedure.",
+            "Brief the site team that cold stress affects coordination and decision-making. Provide suitable PPE, warm break facilities and the authority to stop work when conditions deteriorate.",
+            "Where scaffold tubes or straps are transported or stored in freezing conditions, check that loads remain secure; frozen straps or tubes frozen together can become insecure."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "NASC: Cold weather is here and so are the risks, be prepared (4 December 2026)",
+              "url": "https://nasc.org.uk/resource/cold-weather-is-here-and-so-are-the-risks-be-prepared.html"
+            },
+            {
+              "label": "NASC SG46:24 Adverse and Inclement Weather Conditions",
+              "url": "https://nasc.org.uk/product/sg46-24.html"
+            },
+            {
+              "label": "HSE: Scaffolds and working platforms — inspection",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/scaffold.htm"
+            },
+            {
+              "label": "Work at Height Regulations 2005",
+              "url": "https://www.legislation.gov.uk/uksi/2005/735/contents"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named NASC publication and the description of SG46:24. Exact requirements of SG46:24 and clause references in BS 5975-1:2024 or the Work at Height Regulations should be confirmed against the project’s licensed copies. AI-enhanced summary requires competent review before use on site. Provisional categories and control points are indicative only and must be confirmed by the Temporary Works Coordinator under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-04-bragg-temporary-works-controls-breakdown",
       "date": "2026-12-04",
@@ -1236,65 +1304,6 @@
         {
           "h": "Limitations",
           "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of the Work at Height Regulations 2005, CDM 2015, BS 5975-1:2024, HSG33 and any manufacturer instructions or project-specific design remain those of the appointed designers and the project temporary works procedure. AI-generated or third-party summaries require competent review before use on site."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-11-msf-mobile-scaffold-collapse-three-decks",
-      "date": "2026-11-11",
-      "kicker": "Guidance",
-      "title": "Marine Safety Forum Alert 26-17: three-tier mobile scaffold collapsed three decks while being moved",
-      "excerpt": "Marine Safety Forum Safety Alert 26-17 (28 October 2026) records a high-potential incident on an offshore support vessel. A three-tier mobile scaffold with seized wheels was dragged then lifted near a skylight and collapsed three deck levels to the main deck. No exclusion zone had been established. No injuries occurred because no one was below. The alert requires scaffolds to be confirmed fit before movement and Stop Work when risk increases.",
-      "tags": [
-        "Scaffolding",
-        "Mobile scaffold",
-        "Dropped objects",
-        "Exclusion zone",
-        "Temporary works",
-        "Offshore"
-      ],
-      "linkedinReady": "A three-tier mobile scaffold with seized wheels was dragged then lifted and collapsed three decks onto the main deck of an offshore support vessel.\\n\\nMarine Safety Forum Safety Alert 26-17, published 28 October 2026, describes the Bosun and an AB repositioning the unit near a provisions-crane pedestal. Because the wheels were seized it was dragged rather than rolled. When it reached a raised metal plate beside a skylight the crew lifted it to continue the move. It became unstable and fell three deck levels. No exclusion or drop zone had been established on the lower deck. No one was below and no injuries were sustained.\\n\\nThe alert identifies that the scaffold was not confirmed fit for movement, the risk of moving a multi-tier unit was underestimated, planning and reassessment were insufficient, controls including exclusion were not implemented, and Stop Work was not applied when the task became difficult.\\n\\nMobile scaffolds used for access, inspection or light temporary works must be confirmed fit (wheels free, brakes effective, locking pins secure) before any move. Height and stability must suit the location and the competence of the team. Establish an exclusion or drop zone before the move starts. If the unit will not roll freely, or the path changes, pause and reassess. Enter the scaffold and the movement task on the Temporary Works Register where the project procedure requires it. Do not treat a routine reposition as outside temporary works control.\\n\\nEducational briefing only. Not for construction. Subject to the project temporary works procedure.\\n\\nhttps://www.temporaryworksconsulting.com/news.html\\n\\n#TemporaryWorks #Scaffolding #MobileScaffold #DroppedObjects #StopWork",
-      "body": [
-        {
-          "h": "What was reported",
-          "p": "Marine Safety Forum Safety Alert 26-17, published 28 October 2026, records a high-potential incident on an offshore support vessel. A three-tier mobile scaffolding unit was being repositioned near the provisions-crane pedestal by the Bosun and an AB. Because the wheels were seized, the scaffold was dragged rather than rolled. When the unit reached a raised metal plate near a skylight it was lifted to continue the movement. It became unstable and collapsed, falling three deck levels to the main deck. No exclusion or drop zone had been established on the lower deck. No personnel were present below and no injuries were sustained. The alert does not name the vessel, operator or exact date of the incident."
-        },
-        {
-          "h": "Why it matters for contractors",
-          "p": "Mobile scaffolds are temporary works equipment. Moving a multi-tier unit changes its stability and introduces a falling-object risk to anyone below. Seized wheels, ineffective brakes or unsecured locking pins increase the chance of loss of control. Lifting the unit over an obstruction further reduces stability. The absence of an exclusion zone meant the only reason there were no injuries was that no one happened to be below at the time. The same conditions can arise on a construction site when a mobile tower is repositioned for access, inspection or light work without a documented method, a confirmed fit-for-movement check, or a controlled drop zone. Under the Work at Height Regulations 2005 and the project temporary works procedure, the activity must be planned, supervised and controlled. BS 5975-1:2024 provides the management framework for temporary works, including items that may appear routine."
-        },
-        {
-          "h": "Practical TWC / TWS control points",
-          "ul": [
-            "Confirm the mobile scaffold is fit for movement before any handling: wheels free to roll, brakes effective, locking pins secured, overall stability adequate for the height and location.",
-            "Enter the mobile scaffold and any planned repositioning on the live Temporary Works Register where the project procedure requires it, and confirm the design category or manufacturer limits.",
-            "Require a task-specific method that identifies the path, any obstacles, the competence of the team and how an exclusion or drop zone will be established and maintained on levels below.",
-            "Do not drag a unit with seized wheels or lift it over obstructions without a reassessment and, if necessary, a revised method or additional controls.",
-            "Apply Stop Work if the task becomes difficult, the path changes, or the unit will not move as expected; reassess before continuing.",
-            "Ensure the Temporary Works Supervisor or a competent person verifies the exclusion zone and the condition of the scaffold before the move starts.",
-            "Record the check and the outcome so the temporary works file remains auditable."
-          ]
-        },
-        {
-          "h": "Sources",
-          "sources": [
-            {
-              "label": "Marine Safety Forum Safety Alert 26-17: Scaffolding Unit Collapse – Hi Potential Incident, 28 October 2026",
-              "url": "https://www.marinesafetyforum.org/safety-alerts/scaffolding-unit-collapse-hi-potential-incident/"
-            },
-            {
-              "label": "Marine Safety Forum Safety Alert 26-17 PDF",
-              "url": "https://www.marinesafetyforum.org/wp-content/uploads/2026/10/msf-safety-alert-26.17.pdf"
-            },
-            {
-              "label": "HSE: Temporary works",
-              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
-            }
-          ]
-        },
-        {
-          "h": "Limitations",
-          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. Exact requirements of BS 5975-1:2024, the Work at Height Regulations 2005, TG20:21 and any manufacturer instructions or project-specific design remain those of the appointed designers and the project temporary works procedure. AI-generated or third-party summaries require competent review before use on site."
         }
       ]
     }
