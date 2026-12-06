@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-05T07:45:00+00:00",
-  "count": 92,
+  "updated": "2026-12-06T07:45:00+00:00",
+  "count": 93,
   "latest": [
+    {
+      "id": "2026-12-06-cross-uk-1446-railway-scaffold-twc-bypass",
+      "date": "2026-12-06",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1446: free-standing scaffold tower erected beside live railway without TWC or engineering assurance",
+      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/ramifications-dangerous-scaffold-railway-1446"
+    },
     {
       "id": "2026-12-05-nasc-sg46-cold-weather-scaffold-inspections",
       "date": "2026-12-05",
@@ -64,13 +71,6 @@
       "kicker": "HSE update",
       "title": "Banbury partial collapse: residual structural risk remains a temporary works control",
       "source": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
-    },
-    {
-      "id": "2026-11-25-hse-construction-fatality-statistics-temporary-works",
-      "date": "2026-11-25",
-      "kicker": "HSE statistics",
-      "title": "HSE 2025/26 construction statistics: falls and collapses remain key temporary works risks",
-      "source": "https://www.hse.gov.uk/statistics/assets/docs/construction.pdf"
     }
   ]
 }

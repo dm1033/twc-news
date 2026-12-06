@@ -1,8 +1,72 @@
 {
-  "updated": "2026-12-05T07:45:00+00:00",
+  "updated": "2026-12-06T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-06-cross-uk-1446-railway-scaffold-twc-bypass",
+      "date": "2026-12-06",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1446: free-standing scaffold tower erected beside live railway without TWC or engineering assurance",
+      "excerpt": "CROSS-UK Report 1446 (published 13 November 2026) records a principal contractor’s project manager instructing a 3 m free-standing scaffold tower in the cess of a live railway during operational hours, less than 2 m from the dynamic gauge. The Temporary Works Coordinator and Contractor’s Engineering Manager were not informed; no design coordination, track clearance, bonding assessment, permit or inspection occurred. A same-day task briefing and an incomplete Work Package Plan bypassed established railway and temporary works controls. The report underlines that programme pressure must not override BS 5975 identification, design, check and inspection, especially where failure could affect operational railway infrastructure.",
+      "tags": [
+        "CROSS-UK",
+        "Scaffold",
+        "Railway",
+        "Temporary works",
+        "TWC",
+        "BS 5975",
+        "Change control"
+      ],
+      "linkedinReady": "A free-standing scaffold tower was erected less than 2 m from the dynamic gauge of a live railway without the Temporary Works Coordinator or Contractor’s Engineering Manager being informed.\n\nCROSS-UK Report 1446 (13 November 2026) describes a principal contractor’s project manager instructing a 3 m free-standing tower in the cess during operational hours. No design coordination, track clearance check, bonding assessment, permit or inspection took place. The task briefing was prepared on the day; the Work Package Plan did not include the scaffold. The arrangement was only discovered during a later audit and was then removed.\n\nThe CROSS Expert Panel notes that temporary works adjacent to an operational railway should be identified, designed, checked, assured and inspected before construction. Verbal instructions or late briefings must not bypass the Temporary Works Coordinator or railway safety procedures. BS 5975-1:2024 provides the recognised management framework; railway infrastructure managers have their own assurance requirements that sit alongside it.\n\nFor contractors: every scaffold or temporary structure near live infrastructure must be on the Temporary Works Register before work starts. Confirm the design covers proximity, stability, wind, and any bonding or clearance constraints. Do not accept a same-day verbal instruction that skips the TWC. Record the inspection and permit before use. Provisional category only — to be confirmed by the TWC and the project temporary works procedure.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CROSS #Scaffold #Railway #TWC #BS5975 #CDM",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1446, published on 13 November 2026, records a reporter’s account of a free-standing scaffold tower erected beside a live railway. A principal contractor was constructing a new station on an existing line. The project manager instructed a scaffolding company to install a 3 m high free-standing tower in the cess during operational hours. The tower was positioned less than 2 m from the dynamic gauge of passing trains. The reporter states that the installation lacked proper design coordination, track clearance checks and bonding assessments. The Temporary Works Coordinator and the Contractor’s Engineering Manager were not informed. No permits or inspections were conducted. The task briefing sheet was prepared on the day of the work, and the Work Package Plan did not include the scaffold details. The scaffold was later identified during a routine site audit and removed at the request of the Contractor’s Engineering Manager. The reporter raises concerns about the subsequent handling of the matter and the absence of independent investigation of the underlying causes."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Temporary works adjacent to operational railway infrastructure carry the potential for collapse onto the track, with consequences for derailment, fatalities and network disruption. The reported sequence shows a bypass of the identification, design, check, assurance and inspection steps that BS 5975-1:2024 and railway procedures are intended to provide. CDM 2015 requires that construction work is planned, managed and monitored, and that temporary structures are designed and installed to withstand foreseeable loads and used only for their intended purpose. A free-standing tower of this height and proximity is not a standard low-risk item when placed next to a live dynamic gauge. Programme or operational pressure does not override the duty to involve the Temporary Works Coordinator. Provisional category only — to be confirmed by the TWC and the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Identify all temporary works that could affect or be affected by operational railway infrastructure at the earliest stage and record them on the Temporary Works Register before any instruction is given to a scaffolding or specialist contractor.",
+            "Ensure the Temporary Works Coordinator and, where applicable, the Contractor’s Engineering Manager are notified and have the opportunity to require design, check and railway assurance before erection.",
+            "Require a design or competent assessment that addresses freestanding stability, proximity to the dynamic gauge, wind loading, base conditions, any bonding or electrical constraints, and the need for ties or ballast where the configuration is outside standard free-standing limits.",
+            "Do not accept a same-day verbal instruction or a task briefing prepared after the decision to proceed. The Work Package Plan or method statement must include the temporary works before work starts.",
+            "Confirm that the required railway permits, track clearance checks and any infrastructure manager approvals are in place and recorded before the tower is erected.",
+            "Inspect and record the completed scaffold under the project temporary works procedure before any permit-to-use is issued. Do not rely on the scaffolding contractor’s self-certification alone when the interface is live railway.",
+            "Treat any later discovery of an unauthorised installation as a stop-and-investigate event. Remove or make safe under controlled conditions and review why the Temporary Works Register and instruction route were bypassed."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1446: Ramifications from a dangerous scaffold on a railway (13 November 2026)",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/ramifications-dangerous-scaffold-railway-1446"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "Temporary Works Forum",
+              "url": "https://www.twforum.org.uk/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the published CROSS-UK Report 1446. The report reflects the reporter’s account; contractual arrangements, the identity of the infrastructure manager and the precise railway standards applicable are not established in the published text. Exact clause references in BS 5975-1:2024, CDM 2015 or railway standards should be confirmed against the project’s licensed copies and the applicable infrastructure manager requirements. AI-enhanced summary requires competent review before use on site. Provisional categories and control points are indicative only and must be confirmed by the Temporary Works Coordinator under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-05-nasc-sg46-cold-weather-scaffold-inspections",
       "date": "2026-12-05",
