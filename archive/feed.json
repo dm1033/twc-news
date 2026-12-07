@@ -1,8 +1,73 @@
 {
-  "updated": "2026-12-06T07:45:00+00:00",
+  "updated": "2026-12-07T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-07-cross-uk-1539-propping-existing-structure-load-path",
+      "date": "2026-12-07",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1539: temporary propping for column replacement failed to verify the existing structure’s load path",
+      "excerpt": "CROSS-UK Report 1539 (published 14 May 2026) describes heavy-duty props proposed for the replacement of a defective reinforced-concrete column carrying an estimated characteristic load over 1,165 kN. The props were sized for the forces assigned to them, but no evidence was found that the designer had checked whether the existing beams and slabs could transfer the redistributed loads. Opening-up works showed the existing structure would fail in bending and shear. The report underlines that temporary works design must verify the full load path through the permanent structure, not just the capacity of the temporary elements.",
+      "tags": [
+        "CROSS-UK",
+        "Propping",
+        "Load path",
+        "Existing structure",
+        "Temporary works",
+        "TWC",
+        "BS 5975",
+        "Refurbishment"
+      ],
+      "linkedinReady": "Heavy-duty props can be correctly sized and still leave a building at risk of partial collapse if the existing structure is not checked.\n\nCROSS-UK Report 1539 (14 May 2026) records a multi-storey residential block where a defective reinforced-concrete column carrying an estimated characteristic load exceeding 1,165 kN was to be replaced. Pairs of heavy-duty props had already been installed under the beams and slab on either side of the column. The prop designer’s drawing was marked “For Approval” and contained a note that the client must ensure the existing structure could support any additional loads. No evidence was found that this check had been carried out.\n\nOpening-up works later confirmed that the existing beams and slabs were not strong enough to transfer the loads and would fail in bending and shear. The contractor could have removed the column without the additional temporary works that were subsequently designed, with a significant risk of partial collapse.\n\nThe CROSS Expert Panel describes this as a failure of the temporary works procedure. When temporary supports are introduced to an existing structure, a viable load path must be understood and verified from the point of application through to a suitable foundation. Designing the props in isolation is not sufficient. The design brief must explicitly require assessment of the permanent structure that will carry the redistributed loads. The Temporary Works Coordinator must ensure the scheme is coordinated, checked and approved before installation.\n\nFor contractors: do not accept a propping drawing that stops at the temporary elements. Confirm the design brief includes the existing beams, slabs, walls and foundations. Require independent checking where the permanent structure is being relied upon. Record the full load-path verification on the Temporary Works Register before any column is removed. Provisional category only — to be confirmed by the TWC and the project temporary works procedure.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CROSS #Propping #LoadPath #TWC #BS5975 #Refurbishment #CDM",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1539, published on 14 May 2026, records a reporter’s account of temporary works proposed for the replacement of a defective reinforced-concrete column at the base of a multi-storey block of flats. The column took an estimated characteristic load of over 1,165 kN and an estimated design load of approximately 1,590 kN. On arrival the reporter found that heavy-duty props had already been installed. The prop designer had left a drawing marked “For Approval” showing pairs of props under the beams and slab on either side of the column. The drawing included a note that the client must be assured the existing structure could safely support any additional loads. No evidence was found that the temporary prop designer had checked the existing structure. Opening-up works established the dimensions of the propped beam, the thickness of the slab and the reinforcement details. It became apparent that the existing beams and slabs were not strong enough to transfer the loads from the temporary props to the column above and would fail in bending and shear under the applied loads. The reporter designed a more complex temporary works system and prepared a written method statement. The contractor could have removed the defective column without these additional temporary works, in which case a significant part of the building would have been at risk of collapse."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Refurbishment and alteration projects frequently require temporary support while permanent elements are removed or replaced. The temporary works must not be considered in isolation. CDM 2015 requires that temporary structures are designed, installed and maintained to withstand foreseeable loads and used only for their intended purpose. BS 5975-1:2024 provides the recognised management framework, including the appointment of a Temporary Works Coordinator with authority to coordinate design, check and inspection. A completed propping drawing that addresses only the capacity of the props does not establish that the permanent structure can safely redistribute the loads. The CROSS Expert Panel notes that this appears to have been a failure of the temporary works procedure and that a viable load path must be verified from the point of load application through to a suitable foundation. Designing individual elements in isolation can leave unsafe assumptions unchallenged. Provisional category only — to be confirmed by the TWC and the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Ensure the design brief for any propping or temporary support to an existing structure explicitly requires verification of the full load path, including the capacity of existing beams, slabs, walls, connections and foundations that will carry redistributed loads.",
+            "Do not accept a temporary works drawing that stops at the temporary elements or that places the responsibility for checking the permanent structure solely on a client note without evidence that the check has been carried out.",
+            "Require the temporary works designer to demonstrate, with calculations or reference to an independent structural assessment, that the permanent structure can safely transfer the applied forces under the temporary arrangement.",
+            "Coordinate with the permanent works designer or an independent checker where the permanent structure is being relied upon. Record the acceptance of the load-path verification on the Temporary Works Register before installation or before any permanent element is removed.",
+            "Confirm that the scheme has been checked to the appropriate category under the project temporary works procedure and that a written method statement addresses the sequence of installation, loading and removal.",
+            "Inspect and record the installed temporary works before any permit-to-load or permit-to-remove is issued. Do not proceed with column removal until the additional temporary works required by the verified load path are in place and accepted.",
+            "Treat any later discovery that the permanent structure was not assessed as a stop-and-review event. Redesign or strengthen as necessary under controlled conditions and review why the design brief and checking process did not capture the full load path."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1539: Temporary works failed to consider possibility of existing reinforced concrete (RC) slab and beam failing (14 May 2026)",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/temporary-works-fail-consider-possibility-concrete-failing-1539"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "Temporary Works Forum",
+              "url": "https://www.twforum.org.uk/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the published CROSS-UK Report 1539. The report reflects the reporter’s account; contractual arrangements, the identity of the parties and the precise permanent works design details are not established in the published text. Exact clause references in BS 5975-1:2024 or CDM 2015 should be confirmed against the project’s licensed copies. AI-enhanced summary requires competent review before use on site. Provisional categories and control points are indicative only and must be confirmed by the Temporary Works Coordinator under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-06-cross-uk-1446-railway-scaffold-twc-bypass",
       "date": "2026-12-06",

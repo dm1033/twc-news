@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-06T07:45:00+00:00",
-  "count": 93,
+  "updated": "2026-12-07T07:45:00+00:00",
+  "count": 94,
   "latest": [
+    {
+      "id": "2026-12-07-cross-uk-1539-propping-existing-structure-load-path",
+      "date": "2026-12-07",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1539: temporary propping for column replacement failed to verify the existing structure’s load path",
+      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/temporary-works-fail-consider-possibility-concrete-failing-1539"
+    },
     {
       "id": "2026-12-06-cross-uk-1446-railway-scaffold-twc-bypass",
       "date": "2026-12-06",
@@ -64,13 +71,6 @@
       "kicker": "Daily briefing",
       "title": "Scaffolding and sealed sheeting over boiler flues: temporary works interface in an occupied building",
       "source": "https://hackneycitizen.co.uk/2026/11/26/finn-house-hoxton-scaffolding-boiler-flues-gas-emergency/"
-    },
-    {
-      "id": "2026-11-26-banbury-partial-collapse-residual-risk",
-      "date": "2026-11-26",
-      "kicker": "HSE update",
-      "title": "Banbury partial collapse: residual structural risk remains a temporary works control",
-      "source": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
     }
   ]
 }
