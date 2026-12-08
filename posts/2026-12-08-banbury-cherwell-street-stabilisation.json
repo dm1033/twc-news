@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-08-banbury-cherwell-street-stabilisation",
+  "date": "2026-12-08",
+  "kicker": "Ongoing incident",
+  "title": "Banbury Cherwell Street: residual collapse risk after scaffolding and building failure — emergency stabilisation is temporary works",
+  "excerpt": "On 21 October 2026 scaffolding and the building under construction at 2 Cherwell Street, Banbury partially collapsed; two of nine workers on site were taken to hospital. The public highway has remained under restriction. Cherwell District Council inspections identified significant residual risk of further structural failure. After weeks of delay the council has invoked Section 78 of the Building Act 1984 and instructed specialist contractors; work to stabilise the structure began this week. HSE investigation continues. For contractors the lesson is clear: residual risk after a collapse, and the works to make the structure safe, are temporary works requiring design, check, exclusion zones and public-interface control under BS 5975-1:2024 and CDM 2015.",
+  "tags": [
+    "Scaffold",
+    "Collapse",
+    "Residual risk",
+    "Public interface",
+    "Temporary works",
+    "BS 5975",
+    "CDM 2015"
+  ],
+  "linkedinReady": "Residual risk after a collapse is still temporary works.\n\nOn 21 October 2026 scaffolding and the building under construction at 2 Cherwell Street, Banbury partially collapsed. Two workers were injured. The public highway has been closed or restricted for weeks. Council inspections found a significant risk of further structural failure. Cherwell District Council has now used Section 78 of the Building Act 1984 to instruct specialist contractors; stabilisation work began this week. The HSE investigation into the original incident continues.\n\nFor Temporary Works Coordinators the control points are immediate. Any structure that has already moved or partially failed is in a temporary state of weakness. The works to prop, restrain, exclude or dismantle it must be identified on the Temporary Works Register, briefed, designed or assessed for the residual loads, independently checked where the category requires it, and only loaded or altered under a permit. Public interface and exclusion zones are part of the design, not an afterthought. Sequence changes or late decisions under programme pressure must still route through the TWC. Provisional category only — to be confirmed under the project temporary works procedure.\n\nDo not proceed with further construction or load transfer until the residual condition has been verified and accepted.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Scaffold #Collapse #PublicInterface #TWC #BS5975 #CDM2015",
+  "body": [
+    {
+      "h": "What was reported",
+      "p": "On 21 October 2026 scaffolding and the building under construction at 2 Cherwell Street, Banbury (a former car sales site being redeveloped into a mixed-use scheme with apartments) partially collapsed. Thames Valley Police reported nine workers on site; two were taken to hospital. The A4260 Cherwell Street was closed. Subsequent inspections by Cherwell District Council identified deterioration and a significant risk of further structural failure, prompting renewed closures, protective fencing and advice to adjacent premises. After weeks of disruption and repeated efforts by the Health and Safety Executive to secure action from the developer, the council decided to use its powers under Section 78 of the Building Act 1984. It served notice on the landowner and instructed a suitable qualified and competent contractor. Reports on 7 December 2026 state that specialist contractors began stabilisation work that week. The HSE investigation into the original incident continues. Once the site is made safe, responsibility for completion returns to the developer and its private building-control approver."
+    },
+    {
+      "h": "Why it matters for contractors",
+      "p": "A structure that has already partially failed remains in a temporary state of weakness or instability. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. The emergency or residual works required to prop, restrain, exclude the public or dismantle the damaged scaffolding and building are temporary works. They must be managed under the project temporary works procedure and the principles of BS 5975-1:2024. Public interface on a busy urban road raises the consequence of failure. Delays in making the residual condition safe have kept exclusion zones and traffic management in place for weeks. Provisional category only — to be confirmed by the TWC and the project temporary works procedure; escalate where residual collapse risk, incomplete structure, public interface or unknown load path are present."
+    },
+    {
+      "h": "Practical TWC / TWS control points",
+      "ul": [
+        "Treat the residual damaged structure, any remaining scaffold, and all works to stabilise, prop, restrain or exclude it as temporary works items on the Temporary Works Register immediately after any partial failure or significant movement.",
+        "Prepare a design brief that records the known residual condition, the purpose of the temporary works (make safe / prevent further movement / protect the public), the loads and load paths that must be verified, ground or foundation conditions, public interface, and the sequence of installation and any later removal.",
+        "Require design (or competent assessment for standard configurations) and independent check at the category confirmed by the TWC. Do not rely on the original scaffold design or permanent-works assumptions once the structure has moved.",
+        "Confirm exclusion zones, protective fencing, traffic management and any public-protection measures form part of the temporary works package and are inspected before and during the works.",
+        "Issue permits to load, alter or strike only after the design, check, inspection and any hold points required by the project procedure have been completed and recorded.",
+        "Do not allow further construction, load transfer or removal of temporary supports until the residual condition has been verified and the temporary works have been accepted under the project temporary works procedure.",
+        "Maintain communication with the HSE, local authority and any building-control approver; emergency powers under the Building Act do not remove the contractor’s duties under CDM 2015 or the temporary works procedure."
+      ]
+    },
+    {
+      "h": "Sources",
+      "sources": [
+        {
+          "label": "Cherwell District Council: Cherwell Street road works – latest update (Section 78 Building Act 1984)",
+          "url": "https://www.cherwell.gov.uk/info/40/building-control/1426/cherwell-street-road-works"
+        },
+        {
+          "label": "Banbury FM: Work begins to make collapsed Cherwell Street building safe (7 December 2026)",
+          "url": "https://banburyfm.com/news/work-begins-to-make-collapsed-cherwell-street-building-safe/"
+        },
+        {
+          "label": "Construction News: Council invokes emergency powers over building collapse (2 December 2026)",
+          "url": "https://www.constructionnews.co.uk/health-and-safety/council-invokes-emergency-powers-over-building-collapse-02-12-2026/"
+        },
+        {
+          "label": "BBC News: Two in hospital after partial building collapse in Banbury (22 October 2026)",
+          "url": "https://www.bbc.co.uk/news/articles/cke8r6qpvdmpo"
+        },
+        {
+          "label": "HSE: Temporary works",
+          "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+        },
+        {
+          "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+          "url": "https://www.bsigroup.com/"
+        }
+      ]
+    },
+    {
+      "h": "Limitations",
+      "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from publicly available reports by Cherwell District Council, Banbury FM, Construction News and BBC News as at 8 December 2026. The precise cause of the original collapse, the detailed condition of the residual structure, the identity of the stabilisation contractor and the technical content of any temporary works design are not established in the published material. Exact clause references in BS 5975-1:2024, CDM 2015 or the Building Act 1984 should be confirmed against the project’s licensed copies and the applicable legislation. AI-enhanced summary requires competent review before use on site. Provisional categories and control points are indicative only and must be confirmed by the Temporary Works Coordinator under the project temporary works procedure."
+    }
+  ]
+}

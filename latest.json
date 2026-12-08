@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-07T07:45:00+00:00",
-  "count": 94,
+  "updated": "2026-12-08T07:45:00+00:00",
+  "count": 95,
   "latest": [
+    {
+      "id": "2026-12-08-banbury-cherwell-street-stabilisation",
+      "date": "2026-12-08",
+      "kicker": "Ongoing incident",
+      "title": "Banbury Cherwell Street: residual collapse risk after scaffolding and building failure — emergency stabilisation is temporary works",
+      "source": "https://www.cherwell.gov.uk/info/40/building-control/1426/cherwell-street-road-works"
+    },
     {
       "id": "2026-12-07-cross-uk-1539-propping-existing-structure-load-path",
       "date": "2026-12-07",
@@ -64,13 +71,6 @@
       "kicker": "HSE / Council update",
       "title": "Banbury: council uses emergency powers as residual structural risk persists",
       "source": "https://www.banburyguardian.co.uk/news/council-secures-collapsed-banbury-building-9380040"
-    },
-    {
-      "id": "2026-11-27-hackney-scaffolding-flue-interface",
-      "date": "2026-11-27",
-      "kicker": "Daily briefing",
-      "title": "Scaffolding and sealed sheeting over boiler flues: temporary works interface in an occupied building",
-      "source": "https://hackneycitizen.co.uk/2026/11/26/finn-house-hoxton-scaffolding-boiler-flues-gas-emergency/"
     }
   ]
 }
