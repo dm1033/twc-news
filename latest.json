@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-08T07:45:00+00:00",
-  "count": 95,
+  "updated": "2026-12-09T07:45:00+00:00",
+  "count": 96,
   "latest": [
+    {
+      "id": "2026-12-09-cross-uk-1211-gable-wall-demolition-sequence",
+      "date": "2026-12-09",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1211: incorrect demolition sequence caused gable wall collapse — competence and sequencing still control temporary stability",
+      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/incorrect-demolition-works-led-gable-wall-collapse-1211"
+    },
     {
       "id": "2026-12-08-banbury-cherwell-street-stabilisation",
       "date": "2026-12-08",
@@ -64,13 +71,6 @@
       "kicker": "Guidance / NASC",
       "title": "NASC SG21:26: sheeting and encapsulation can create confined-space and flue risks",
       "source": "https://nasc.org.uk/resource/guidance-update-safe-planning-and-work-in-confined-spaces.html"
-    },
-    {
-      "id": "2026-11-29-banbury-council-emergency-powers-residual-risk",
-      "date": "2026-11-29",
-      "kicker": "HSE / Council update",
-      "title": "Banbury: council uses emergency powers as residual structural risk persists",
-      "source": "https://www.banburyguardian.co.uk/news/council-secures-collapsed-banbury-building-9380040"
     }
   ]
 }

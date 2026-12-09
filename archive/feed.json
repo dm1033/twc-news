@@ -1,8 +1,78 @@
 {
-  "updated": "2026-12-08T07:45:00+00:00",
+  "updated": "2026-12-09T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-09-cross-uk-1211-gable-wall-demolition-sequence",
+      "date": "2026-12-09",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1211: incorrect demolition sequence caused gable wall collapse — competence and sequencing still control temporary stability",
+      "excerpt": "CROSS-UK Report 1211 (published 27 October 2026) records the partial collapse of a gable end wall on a domestic alteration project. After the section of ground-floor brickwork was isolated by needling and propping, workers began demolition at the base. The wall collapsed outwards, taking the external props with it and seriously injuring a worker. The Principal Designer had repeatedly raised concerns about the absence of proper temporary works information; the contractor provided only an email of options without drawings or calculations. The Expert Panel notes that domestic temporary works still require competent design, a defined sequence, and oversight — principles set out in BS 5975-1:2024.",
+      "tags": [
+        "CROSS-UK",
+        "Demolition",
+        "Sequence",
+        "Temporary works",
+        "Domestic projects",
+        "TWC",
+        "BS 5975",
+        "CDM 2015",
+        "Structural stability"
+      ],
+      "linkedinReady": "Starting demolition at the base of a needled wall is a predictable route to collapse.\n\nCROSS-UK Report 1211 (27 October 2026) describes a domestic structural alteration. A section of ground-floor brickwork had been isolated by needling and propping. Workers then began removing the unwanted brickwork from the bottom. The wall collapsed outwards, taking the external props with it. One worker was seriously injured.\n\nThe Principal Designer had chased temporary works information from the Principal Contractor before the work started. What was received was an email suggesting options; no drawings or calculations were issued. Concerns raised on site visits were not addressed. The CROSS Expert Panel is clear: temporary works on domestic projects still require the same competence as permanent works. A Temporary Works Coordinator (even on a smaller job) and a reviewed method statement that defines the sequence are practical controls, not paperwork for large sites only.\n\nFor contractors: do not start removal until the temporary works design (or accepted standard solution), calculations and sequence are in place and briefed to the people doing the work. Demolish from the top or in the sequence the designer set out. Do not rely on “experience” alone when the load path changes. Record the item on the Temporary Works Register and issue a permit only after the design, check and inspection are complete. Provisional category only — to be confirmed under the project temporary works procedure.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CROSS #Demolition #Sequence #TWC #BS5975 #StructuralStability #CDM2015",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1211, published on 27 October 2026, records a reporter’s account of a partial collapse of a gable end wall during demolition of part of the ground-floor brickwork on a domestic project involving structural alterations. An architect acting as CDM Principal Designer had sought temporary works information from the Principal Contractor. The contractor provided only an email from a consulting engineer suggesting options; no supporting drawings or calculations were issued. After the section of brickwork had been isolated by needling and propping, workers began demolition starting at the base. The wall collapsed outwards, taking the external props with it. One worker suffered serious injuries. The Principal Designer had raised concerns on earlier site visits. The remaining internal props continued to support the upper floors. The HSE became involved. The Expert Panel notes that the Principal Designer had correctly identified the contractor’s responsibility for temporary works and structural stability, and that the absence of a defined sequence and competent supervision were central."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Temporary works for demolition, needling and propping are not limited to large commercial sites. CDM 2015 applies to domestic projects (with simplified client duties). BS 5975-1:2024 sets out recognised management principles, including identification of temporary works, design briefs, competent design and checking, and formal authorisation before loading or alteration. Starting demolition at the base of a wall that has been needled removes the very support the temporary works were intended to provide and creates an uncontrolled load path. The CROSS Expert Panel highlights that temporary works must be designed and constructed with the same degree of competence as permanent works, and that a Temporary Works Coordinator can help ensure the sequence is understood by the people carrying out the work. Provisional category only — to be confirmed by the TWC and the project temporary works procedure; escalate where the existing structure is incomplete, the sequence is not defined, or public or occupied premises are affected."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Identify all needling, propping and temporary supports for wall removal or opening-up as temporary works on the Temporary Works Register before work starts.",
+            "Require a design brief that records the existing structure, the loads to be supported, the purpose of the temporary works, the sequence of installation, removal of permanent elements, and final striking.",
+            "Obtain a temporary works design (or documented assessment of a standard solution within its published limits) with calculations and a clear method sequence. Do not accept an email of options in place of a design.",
+            "Ensure the method statement or RAMS is reviewed against the design and briefed to the operatives who will carry out the demolition. Confirm they understand the sequence — typically remove from the top or as the designer specifies, never from the base of an isolated panel.",
+            "Issue a permit to load or alter only after the design, independent check (where the category requires it), inspection and any hold points are complete and recorded.",
+            "Stop the work and escalate if the sequence on site differs from the approved method, or if competent supervision is not present.",
+            "On domestic or smaller projects the same principles apply; the Temporary Works Forum procedures provide a proportionate starting point."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1211: Incorrect demolition works led to gable wall collapse (27 October 2026)",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/incorrect-demolition-works-led-gable-wall-collapse-1211"
+            },
+            {
+              "label": "HSE: Temporary works",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "HSE: Domestic client – Project owner",
+              "url": "https://www.hse.gov.uk/construction/areyou/domestic-client.htm"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            },
+            {
+              "label": "Temporary Works Forum procedures",
+              "url": "https://www.twforum.org.uk/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the published CROSS-UK Report 1211 as at 9 December 2026. The precise temporary works arrangement, calculations (if any), identities of the parties, and the full HSE outcome are not established beyond what the report records. Exact clause references in BS 5975-1:2024 or CDM 2015 should be confirmed against the project’s licensed copies and the applicable legislation. AI-enhanced summary requires competent review before use on site. Provisional categories and control points are indicative only and must be confirmed by the Temporary Works Coordinator under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-08-banbury-cherwell-street-stabilisation",
       "date": "2026-12-08",
