@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-09T07:45:00+00:00",
-  "count": 96,
+  "updated": "2026-12-10T07:45:00+00:00",
+  "count": 97,
   "latest": [
+    {
+      "id": "2026-12-10-hse-staines-builders-fragile-roof",
+      "date": "2026-12-10",
+      "kicker": "HSE prosecutions",
+      "title": "HSE: Staines Builders fined after carpenter falls through fragile shed roof — planning still required before work starts",
+      "source": "https://press.hse.gov.uk/2026/12/09/construction-company-fined-after-worker-falls-through-fragile-roof-2/"
+    },
     {
       "id": "2026-12-09-cross-uk-1211-gable-wall-demolition-sequence",
       "date": "2026-12-09",
@@ -64,13 +71,6 @@
       "kicker": "HSE prosecutions",
       "title": "Telehandler tips on loch bed: £300k fine for inadequate lifting plan and ground conditions",
       "source": "https://press.hse.gov.uk/2026/11/30/engineering-firm-fined-300000-after-worker-seriously-injured-by-toppling-telehandler-at-highland-loch/"
-    },
-    {
-      "id": "2026-11-30-nasc-sg21-sheeting-flues-confined-spaces",
-      "date": "2026-11-30",
-      "kicker": "Guidance / NASC",
-      "title": "NASC SG21:26: sheeting and encapsulation can create confined-space and flue risks",
-      "source": "https://nasc.org.uk/resource/guidance-update-safe-planning-and-work-in-confined-spaces.html"
     }
   ]
 }

@@ -1,8 +1,75 @@
 {
-  "updated": "2026-12-09T07:45:00+00:00",
+  "updated": "2026-12-10T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-10-hse-staines-builders-fragile-roof",
+      "date": "2026-12-10",
+      "kicker": "HSE prosecutions",
+      "title": "HSE: Staines Builders fined after carpenter falls through fragile shed roof — planning still required before work starts",
+      "excerpt": "HSE press release (9 December 2026) records that Staines Builders Limited of Torrington, Devon was fined £32,400 plus costs after a 28-year-old carpenter fell approximately four metres through a fragile corrugated roof panel while replacing damaged sheets on a work shed at Huntshaw Barton Farm. The incident occurred on 6 November 2024. The worker sustained fractures to his ribs, hand, wrist and skull and a bleed on the brain. HSE found the company had failed to adequately plan the work and put in place control measures to prevent a fall through the fragile surface. The company pleaded guilty to Regulation 4(1) of the Work at Height Regulations 2005. For contractors the case underlines that work on or near fragile roofs is temporary works that must be identified, planned, and controlled before anyone steps onto the surface.",
+      "tags": [
+        "HSE",
+        "Fragile roofs",
+        "Work at height",
+        "Planning",
+        "Temporary works",
+        "TWC"
+      ],
+      "linkedinReady": "Work on a fragile roof is temporary works that must be planned before anyone steps onto it.\n\nHSE’s 9 December 2026 press release records that Staines Builders Limited (Torrington, Devon) was fined £32,400 plus costs after a carpenter fell approximately four metres through a corrugated roof panel. He was replacing damaged sheets on a work shed at Huntshaw Barton Farm on 6 November 2024. He suffered fractures to his ribs, hand, wrist and skull and a bleed on the brain. The company pleaded guilty to Regulation 4(1) of the Work at Height Regulations 2005. HSE found the work had not been adequately planned and appropriate control measures had not been put in place to prevent a fall through the fragile surface.\n\nHSE guidance is clear: work at height must be properly planned, appropriately supervised and carried out by competent people. Suitable precautions (crawling boards, stagings, edge protection, netting or other collective measures) are readily available. For Temporary Works Coordinators the practical steps are: identify fragile-roof work on the Temporary Works Register; require a design brief that records the surface condition, access route, fall-prevention measures and sequence; obtain competent design or a documented standard solution within its limits; brief the method to the people doing the work; and issue a permit only after inspection confirms the measures are in place. Do not treat a short repair as low risk because the job looks simple.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #FragileRoofs #WorkAtHeight #TWC #BS5975 #CDM2015",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "HSE Media Centre press release of 9 December 2026 records that Staines Builders Limited of Torrington, Devon pleaded guilty to breaching Regulation 4(1) of the Work at Height Regulations 2005. The company was fined £32,400 and ordered to pay £6,801 in costs at Bristol Magistrates’ Court on 4 December 2026. A 28-year-old carpenter employed by the company was replacing damaged corrugated roof panels on the roof of a work shed at Huntshaw Barton Farm in Torrington when he fell approximately four metres through the fragile roof on 6 November 2024. He sustained fractures to his ribs, hand, wrist and skull and a bleed on the brain. HSE’s investigation found that the company had failed to adequately plan the work and ensure appropriate control measures were in place to prevent the man from falling through the fragile roof. HSE inspector Simon Jones noted that the risks of working at height on fragile roof surfaces are well known and that suitable precautions are readily available."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Falls from height remain one of the leading causes of workplace death and injury. Work on or near fragile roofs (corrugated sheets, fibre-cement, rooflights, liner panels) is construction work that creates a temporary state of risk. Regulation 4 of the Work at Height Regulations 2005 requires that work at height is properly planned, appropriately supervised and carried out by competent people, and that suitable and sufficient measures are taken to prevent a fall. CDM 2015 requires the Principal Contractor to plan, manage and monitor the construction phase and to take account of the general principles of prevention. BS 5975-1:2024 provides recognised management principles for temporary works, including identification, design briefs, competent design and checking, and formal authorisation before the works are loaded or altered. A short repair on a shed roof is not automatically low risk; the consequence of failure through a fragile surface is severe. Provisional category only — to be confirmed by the TWC and the project temporary works procedure; escalate where the surface condition is uncertain, public interface exists, or the access method is not covered by a standard solution."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Identify all work on or near fragile roofs, and the temporary access or fall-prevention measures required, as temporary works items on the Temporary Works Register before work starts.",
+            "Prepare a design brief that records the surface type and condition, the access route, the purpose of the temporary works (prevent fall through or from the roof), any plant or materials loads, the sequence of installation and removal, and the competence required.",
+            "Require a temporary works design or a documented assessment confirming that a standard solution (for example crawling boards, proprietary stagings or netting systems) is being used within its published limits and manufacturer’s instructions.",
+            "Ensure the method statement or RAMS is reviewed against the design or standard solution and is briefed to the operatives who will carry out the work. Confirm they understand that the roof is to be treated as fragile until a competent person has confirmed otherwise.",
+            "Issue a permit to load or alter only after the measures have been installed, inspected by a competent person and any hold points required by the project procedure have been completed and recorded.",
+            "Do not allow the work to start if the planning, risk assessment or control measures are incomplete. Stop and escalate if site conditions differ from the brief.",
+            "Record the residual risks and the inspection regime. Even short-duration jobs require the same planning discipline."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE press release: Construction company fined after worker falls through fragile roof (9 December 2026)",
+              "url": "https://press.hse.gov.uk/2026/12/09/construction-company-fined-after-worker-falls-through-fragile-roof-2/"
+            },
+            {
+              "label": "HSE: Working on roofs (HSG33)",
+              "url": "https://www.hse.gov.uk/pubns/books/hsg33.htm"
+            },
+            {
+              "label": "HSE: Fragile surfaces",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/fragile.htm"
+            },
+            {
+              "label": "Work at Height Regulations 2005",
+              "url": "https://www.legislation.gov.uk/uksi/2005/735/contents"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the HSE Media Centre press release of 9 December 2026. The precise temporary access arrangements, risk assessment content, training records and full site conditions are not established beyond what the press release records. Exact clause references in the Work at Height Regulations 2005, CDM 2015 or BS 5975-1:2024 should be confirmed against the project’s licensed copies and the applicable legislation. AI-enhanced summary requires competent review before use on site. Provisional categories and control points are indicative only and must be confirmed by the Temporary Works Coordinator under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-09-cross-uk-1211-gable-wall-demolition-sequence",
       "date": "2026-12-09",
