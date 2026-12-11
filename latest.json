@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-10T07:45:00+00:00",
-  "count": 97,
+  "updated": "2026-12-11T07:45:00+00:00",
+  "count": 98,
   "latest": [
+    {
+      "id": "2026-12-11-hse-ember-energy-apprentice-rooflight",
+      "date": "2026-12-11",
+      "kicker": "HSE prosecutions",
+      "title": "HSE: Ember Energy fined £134,000 after apprentice falls through fragile fibre-cement rooflight during solar installation",
+      "source": "https://press.hse.gov.uk/2026/12/10/solar-company-fined-after-apprentice-robbed-of-his-future-following-devastating-fall/"
+    },
     {
       "id": "2026-12-10-hse-staines-builders-fragile-roof",
       "date": "2026-12-10",
@@ -64,13 +71,6 @@
       "kicker": "HSE / CPS charges",
       "title": "Didcot A boiler-house collapse: corporate manslaughter charges after a decade",
       "source": "https://press.hse.gov.uk/2026/12/01/two-companies-and-five-people-charged-in-connection-with-didcot-power-station-collapse/"
-    },
-    {
-      "id": "2026-12-01-ross-shire-telehandler-ground-conditions",
-      "date": "2026-12-01",
-      "kicker": "HSE prosecutions",
-      "title": "Telehandler tips on loch bed: £300k fine for inadequate lifting plan and ground conditions",
-      "source": "https://press.hse.gov.uk/2026/11/30/engineering-firm-fined-300000-after-worker-seriously-injured-by-toppling-telehandler-at-highland-loch/"
     }
   ]
 }
