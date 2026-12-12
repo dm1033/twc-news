@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-11T07:45:00+00:00",
-  "count": 98,
+  "updated": "2026-12-12T07:45:00+00:00",
+  "count": 99,
   "latest": [
+    {
+      "id": "2026-12-12-hse-ask-scaffolding-trainee-fall",
+      "date": "2026-12-12",
+      "kicker": "HSE prosecutions",
+      "title": "HSE: Ask Scaffolding fined £16,000 after trainee scaffolder dies in 5 m fall during partial erection — safe zones and harnesses required",
+      "source": "https://press.hse.gov.uk/2026/11/06/scaffolding-company-fined-after-trainee-scaffolder-killed-in-five-metre-fall/"
+    },
     {
       "id": "2026-12-11-hse-ember-energy-apprentice-rooflight",
       "date": "2026-12-11",
@@ -64,13 +71,6 @@
       "kicker": "NASC guidance",
       "title": "NASC clarifies TG20 and TG30 compliance sheets: standard configurations are engineered",
       "source": "https://nasc.org.uk/resource/nasc-clarifies-the-use-of-tg20-and-tg30-compliance-sheets.html"
-    },
-    {
-      "id": "2026-12-02-didcot-boiler-house-charges",
-      "date": "2026-12-02",
-      "kicker": "HSE / CPS charges",
-      "title": "Didcot A boiler-house collapse: corporate manslaughter charges after a decade",
-      "source": "https://press.hse.gov.uk/2026/12/01/two-companies-and-five-people-charged-in-connection-with-didcot-power-station-collapse/"
     }
   ]
 }
