@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-12T07:45:00+00:00",
-  "count": 99,
+  "updated": "2026-12-13T07:45:00+00:00",
+  "count": 100,
   "latest": [
+    {
+      "id": "2026-12-13-hse-staines-builders-fragile-roof",
+      "date": "2026-12-13",
+      "kicker": "HSE prosecutions",
+      "title": "HSE: Staines Builders fined £32,400 after carpenter falls 4 m through fragile corrugated roof — plan and control before work starts",
+      "source": "https://press.hse.gov.uk/2026/12/09/construction-company-fined-after-worker-falls-through-fragile-roof-2/"
+    },
     {
       "id": "2026-12-12-hse-ask-scaffolding-trainee-fall",
       "date": "2026-12-12",
@@ -64,13 +71,6 @@
       "kicker": "Industry learning",
       "title": "More than 50 years after Bragg: where temporary works controls still break down",
       "source": "https://www.constructionmagazine.uk/2026/11/bragg-temporary-works-control-procedures-engineering-risk.html"
-    },
-    {
-      "id": "2026-12-03-nasc-tg20-tg30-compliance-sheets",
-      "date": "2026-12-03",
-      "kicker": "NASC guidance",
-      "title": "NASC clarifies TG20 and TG30 compliance sheets: standard configurations are engineered",
-      "source": "https://nasc.org.uk/resource/nasc-clarifies-the-use-of-tg20-and-tg30-compliance-sheets.html"
     }
   ]
 }
