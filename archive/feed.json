@@ -1,8 +1,70 @@
 {
-  "updated": "2026-12-13T07:45:00+00:00",
+  "updated": "2026-12-14T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-14-cross-uk-1588-bridge-sequence-splice",
+      "date": "2026-12-14",
+      "kicker": "CROSS learning",
+      "title": "CROSS-UK 1588: late sequence change on 60 m steel bridge nearly compromised splice connection performance",
+      "excerpt": "CROSS-UK Report 1588 (published 3 November 2026) records a proposed change to the erection sequence of a 60 m steel girder bridge. The permanent works designer assumed paired lifts and sequential in-situ splicing; the contractor proposed a single lift of the fully spliced girder with points near the splices. This altered the load path through friction-grip bolted splices during erection. The change was identified and stopped before the lift because review processes in BS 5975 and PAS 8811 were followed and the permanent works designer was engaged. Critical assumptions about long-term slip resistance were in the calculations but not explicitly communicated on drawings or a risk register.",
+      "tags": [
+        "CROSS-UK",
+        "Sequence change",
+        "Bridge construction",
+        "Splice connections",
+        "Temporary conditions",
+        "Temporary works",
+        "TWC",
+        "BS 5975",
+        "CDM 2015"
+      ],
+      "linkedinReady": "A change to a steel bridge erection sequence nearly compromised the long-term performance of critical splice connections.\n\nCROSS-UK Report 1588 (published 3 November 2026) records a proposed change for a 60 m steel girder bridge. The permanent works designer had assumed three girder sections would be braced in pairs, lifted, and spliced sequentially in situ. The contractor and temporary works designer proposed splicing the three sections on the ground and performing a single lift, with lifting points near the splices. This altered the loads through the bolted splice connections during erection. The connections were intended to maintain friction-grip behaviour; the single-lift method relied on the plates shifting to engage bolts in end bearing. Had it proceeded unchallenged, movement could have damaged faying surfaces, reducing long-term slip resistance and potentially affecting fatigue performance over the 120-year design life.\n\nThe issue was identified because the contractor’s engineering team followed the review processes in BS 5975 and PAS 8811 and engaged the permanent works designer before construction. Critical permanent works assumptions (slip-resistant behaviour) were in the calculations but not explicitly flagged on drawings or in a risk register.\n\nFor Temporary Works Coordinators and contractors: any change to sequence, lifting method or temporary conditions must be identified on the Temporary Works Register, briefed against a design, and referred back to the permanent works designer where it alters assumed load paths, restraints or connection behaviour. CDM 2015 places designer duties on anyone specifying or modifying a construction method. Do not treat a practical erection proposal as automatically compatible with the permanent works design.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CROSS #SequenceChange #BridgeConstruction #TWC #BS5975 #CDM2015",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1588, published on 3 November 2026, records a reporter’s account of a proposed change to the construction sequence for a 60 m steel girder bridge. The Permanent Works Designer (PWD) had designed the bridge on the basis that three girder sections would be braced in pairs, lifted, and spliced sequentially in situ after installation onto the bridge supports. The Contractor, working with their Temporary Works Designer (TWD), proposed instead to splice the three sections together on the ground and undertake a single lift. The lifting points for the single fully spliced girder were located near the spliced connections. The proposed change altered the loads expected to be transferred through the splice connections during installation. A review by the PWD highlighted changes to key design assumptions concerning the expected performance of the bolted splice connection. The single lifting operation relied on the connection plates at the splice locations shifting during the lift to engage the bolts in end bearing. However, the PWD review determined that these connections were intended to maintain a friction-grip connection. Had the single lift proceeded without challenge, movement at the splice interfaces could have damaged the prepared faying surfaces, reducing the long-term slip resistance of the splice connections. While the bridge may have remained stable during erection, the permanent structural performance could have been compromised, with potential impacts on long-term fatigue performance over the structure’s 120-year design life. The Reporter notes that critical design assumptions such as the long-term performance of the splice connections were documented in the design calculations but were not explicitly communicated through a risk register or clear notes on a drawing. The issue was identified because the Contractor’s engineering team followed the review processes recommended in BS 5975 and PAS 8811 and engaged with the Permanent Works Designer before construction commenced."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Temporary conditions during construction can be more onerous than the completed structure and can introduce load paths, support arrangements or connection behaviours that differ from those assumed by the permanent works designer. A change to sequence or lifting method can invalidate those assumptions and, if unchallenged, leave residual effects on the permanent structure. CDM 2015 places duties on anyone who specifies or modifies a construction method; such changes carry designer responsibilities that must consider consequences for both temporary and permanent works. BS 5975-1:2024 provides the recognised management framework for identifying temporary works, coordinating with permanent works designers, and controlling changes. In this case the established review processes caught the incompatibility before the lift. Contractors and Temporary Works Coordinators must treat sequence changes as temporary works items that require identification, design or assessment, and referral back to the permanent works designer where load paths or connection behaviour are affected. Provisional category only — to be confirmed by the TWC and the project temporary works procedure; escalate where the change affects critical permanent works elements or residual capacity."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Identify all proposed changes to erection sequence, lifting method, splicing sequence or temporary conditions as temporary works items on the Temporary Works Register before any change is implemented.",
+            "Prepare or update the design brief to record the original permanent works assumptions (including connection behaviour, load paths and sequence), the proposed change, the temporary loads and restraints, and the interfaces with permanent works.",
+            "Require the temporary works design (or the contractor’s proposal) to be reviewed against the permanent works design assumptions. Refer any change that alters assumed load paths, restraints or connection behaviour back to the Permanent Works Designer for assessment before implementation.",
+            "Ensure critical permanent works assumptions (for example friction-grip versus bearing behaviour of splices) are explicitly communicated — on drawings, in a risk register or in the design brief — not left solely inside calculation packages.",
+            "Follow the project temporary works procedure and the principles of BS 5975-1:2024 (and any client-specific procedures such as PAS 8811) for design check, change control and authorisation. Do not treat a practical erection proposal as automatically compatible.",
+            "Brief the method and the residual risks to the people who will carry out the work. Issue a permit to load or alter only after the reviewed design and any required permanent works designer acceptance are in place.",
+            "Record the residual risks and the inspection or monitoring regime for the temporary condition. Stop and escalate if site conditions or the sequence differ from the agreed brief."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1588: Bridge girder lifting sequence change affects splice connection performance (3 November 2026)",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/bridge-girder-lifting-sequence-change-affects-splice-connection-1588"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://www.bsigroup.com/"
+            },
+            {
+              "label": "Construction (Design and Management) Regulations 2015",
+              "url": "https://www.legislation.gov.uk/uksi/2015/51/contents"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the published CROSS-UK Safety Report 1588 of 3 November 2026. The precise temporary works procedure, design brief content, calculation packages and full site conditions are not established beyond what the report records. Exact clause references in CDM 2015 or BS 5975-1:2024 should be confirmed against the project’s licensed copies and the applicable legislation. AI-enhanced summary requires competent review before use on site. Provisional categories and control points are indicative only and must be confirmed by the Temporary Works Coordinator under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-13-hse-staines-builders-fragile-roof",
       "date": "2026-12-13",
