@@ -33,9 +33,14 @@ and you do not need them.
 STEP 2. Decide whether to publish (use today's date in Europe/London)
 
 - If latest.json already lists a briefing dated today, stop. Publish nothing.
-- If your story's main source URL is the "source" of the newest briefing in
-  latest.json, choose a different story, or stop.
-- A source that appears on an older briefing with a different date is fine.
+- If your story's main source URL (the first source in the body) is already
+  the first source of a briefing from the last 30 days, choose a different
+  story, or stop. latest.json lists the ten newest. The publish job checks
+  the full 30 days and leaves a repeat out without failing the run.
+- If the slug of your id, without the date, matches one of those briefings
+  (hse-staines-builders-fragile-roof), choose a different story, or stop.
+- A guidance or standards URL that also appears on an older briefing is fine.
+  The same primary source on a briefing older than 30 days is fine.
 
 
 STEP 3. Write the briefing as one JSON object

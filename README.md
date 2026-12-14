@@ -67,7 +67,7 @@ Taken in:
 Refused:
 
 - placeholder text, an empty file, a file that is not JSON, a stub with a short body. A refused post file is removed. A refused `feed.json` is regenerated
-- a second post on the same date with the same title or the same first source URL as a stored one. It is not added, and this alone does not fail the run
+- a repeat of a story stored within the last 30 days: the same primary source URL (the first source in the body), or, failing that, the same id slug without the date. It is not added. This alone does not fail the run, so the next valid briefing still publishes. A guidance URL shared with another briefing does not count. A briefing already in the feed is not rewritten
 - a push that deletes a stored briefing or replaces it with a shorter copy. The stored briefing is put back
 
 One unreadable file in `posts/` used to make the whole archive unreadable to the older commands. `sync` removes or restores that file first, so it cannot.
@@ -88,7 +88,7 @@ python3 scripts/publish.py check           # fail if the feeds are not what post
 python3 -m unittest discover -s tests      # includes an end-to-end run against a temporary git remote
 ```
 
-`add` refuses placeholder and stub posts, refuses a same-day repeat, and will not replace a stored briefing with a shorter body. `capture-feed` and `guard` are the older single-purpose commands. `sync` does both and they are kept for use by hand.
+`add` refuses placeholder and stub posts, refuses a repeat of a story from the last 30 days, and will not replace a stored briefing with a shorter body. `capture-feed` and `guard` are the older single-purpose commands. `sync` does both and they are kept for use by hand.
 
 ## Workflows
 
