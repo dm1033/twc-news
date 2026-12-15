@@ -21,7 +21,7 @@ Do not write `feed.json`, `archive/feed.json`, or `latest.json` in this reposito
 Read `latest.json` (ten newest: id, date, kicker, title, first source URL) before writing. Do not read `feed.json`.
 
 - If `latest.json` already has a briefing dated today (Europe/London), publish nothing.
-- If the story's first source URL is the source of the newest briefing, choose another story or stop.
+- If the story's first source URL, or the id slug without the date, matches a briefing from the last 30 days, choose another story or stop. `latest.json` shows the ten newest. The publish job checks the full 30 days.
 
 ## JSON object
 
@@ -57,7 +57,9 @@ Exactly these keys, and no others. Unknown keys are removed; a missing key is re
 - Validates the object.
 - Drops unknown keys.
 - Duplicate ids in the same push: the longer body is kept.
-- Same calendar date and the same title or the same first source URL as a stored briefing: not added. A source used on a different date is allowed.
+- A repeat of a story stored within the last 30 days: not added. The primary source is the first URL in the body (scheme, a leading `www`, a query and a trailing slash are ignored). Later guidance and standards URLs do not count. If those primary URLs differ, the id slug without the date is the fallback (`hse-staines-builders-fragile-roof`). The file is removed, the run logs the repeat, and the job does not fail.
+- Same calendar date and the same title as a stored briefing: not added.
+- The same primary source on a briefing older than 30 days is allowed.
 - A longer body replaces a shorter stored copy of the same id. A shorter copy does not.
 - `posts/<id>.json` is the stored copy. `archive/feed.json` is every briefing, newest first. `feed.json` is the newest 20. `latest.json` is the newest 10.
 - The incoming file is removed after a successful merge.

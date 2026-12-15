@@ -177,8 +177,99 @@ class SyncTests(unittest.TestCase):
         self.assertTrue(result["ok"])
         self.assertEqual(result["published"], [])
         self.assertEqual(result["duplicates"][0]["of"], "2026-01-21-item-21")
+        self.assertIn("primary source URL", result["duplicates"][0]["reason"])
         self.assertFalse(path.exists())
         self.assertEqual(len(publish.load_archive(self.tmp)), 21)
+        code, text = publish.sync_verdict(result)
+        self.assertEqual(code, 0)
+        self.assertIn("::warning title=Duplicate left out::", text)
+        self.assertNotIn("::error", text)
+        self.assertIn("not merged", publish.sync_report(result))
+        self.assertEqual(
+            publish.sync_subject(result),
+            f"chore: leave out duplicate {repeat['id']}",
+        )
+
+    def test_a_repeat_does_not_block_a_new_post_when_feed_json_is_a_placeholder(self):
+        repeat = briefing(98, "2026-02-10", "http://www.example.com/01/21/", title="Repeat of item 21")
+        fresh = briefing(99, "2026-02-11", "https://example.com/brand-new-story", title="A different case")
+        fresh["id"] = "2026-02-11-hse-other-company-scaffold-collapse"
+        folder = self.tmp / "incoming"
+        folder.mkdir()
+        (folder / f"{repeat['id']}.json").write_text(json.dumps(repeat), encoding="utf-8")
+        (folder / f"{fresh['id']}.json").write_text(json.dumps(fresh), encoding="utf-8")
+        (self.tmp / "feed.json").write_text(PUSHED_PLACEHOLDER, encoding="utf-8")
+        result = publish.sync(self.tmp)
+        self.assertEqual(result["published"], [fresh["id"]])
+        self.assertEqual(result["duplicates"][0]["id"], repeat["id"])
+        self.assertEqual(result["duplicates"][0]["of"], "2026-01-21-item-21")
+        self.assertIn("primary source URL", result["duplicates"][0]["reason"])
+        self.assertTrue(any(entry["path"] == "feed.json" for entry in result["rejected"]))
+        self.assertIn(fresh["id"], publish.load_archive(self.tmp))
+        self.assertNotIn(repeat["id"], publish.load_archive(self.tmp))
+        self.assertFalse((folder / f"{repeat['id']}.json").exists())
+        self.assertEqual(feed_ids(self.tmp)[0], fresh["id"])
+        self.assertNotIn("PLACEHOLDER", (self.tmp / "feed.json").read_text(encoding="utf-8"))
+        code, text = publish.sync_verdict(result)
+        self.assertEqual(code, 0)
+        self.assertIn("Duplicate left out", text)
+        self.assertIn(fresh["id"], text)
+        self.assertNotIn("::error", text)
+        publish.check(self.tmp)
+
+    def test_story_slug_repeat_within_30_days_is_left_out(self):
+        original = briefing(97, "2026-02-01", "https://example.com/ember-press", title="Ember apprentice rooflight")
+        original["id"] = "2026-02-01-hse-ember-energy-apprentice-rooflight"
+        publish.add_post(self.tmp, original)
+        repeat = briefing(96, "2026-02-14", "https://example.com/ember-rewrite", title="Ember fragile rooflight again")
+        repeat["id"] = "2026-02-14-hse-ember-energy-apprentice-rooflight"
+        folder = self.tmp / "incoming"
+        folder.mkdir()
+        (folder / f"{repeat['id']}.json").write_text(json.dumps(repeat), encoding="utf-8")
+        result = publish.sync(self.tmp)
+        self.assertEqual(result["published"], [])
+        self.assertEqual(result["duplicates"][0]["of"], original["id"])
+        self.assertIn("story slug", result["duplicates"][0]["reason"])
+        self.assertNotIn(repeat["id"], publish.load_archive(self.tmp))
+        self.assertIn(original["id"], publish.load_archive(self.tmp))
+        self.assertFalse((folder / f"{repeat['id']}.json").exists())
+        code, text = publish.sync_verdict(result)
+        self.assertEqual(code, 0)
+        self.assertIn("Duplicate left out", text)
+        self.assertNotIn("::error", text)
+        publish.check(self.tmp)
+
+    def test_sync_leaves_a_duplicate_already_in_the_archive(self):
+        root = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, root)
+        first = briefing(1, "2026-03-10", "https://press.example/staines", title="First write-up")
+        first["id"] = "2026-03-10-hse-staines-builders-fragile-roof"
+        second = briefing(2, "2026-03-13", "https://press.example/staines", title="Second write-up")
+        second["id"] = "2026-03-13-hse-staines-builders-fragile-roof"
+        posts = {post["id"]: publish.normalize_post(post) for post in (first, second)}
+        publish.write_archive(root, posts)
+        result = publish.sync(root)
+        self.assertEqual((result["duplicates"], result["published"]), ([], []))
+        window = [post["id"] for post in json.loads((root / "feed.json").read_text(encoding="utf-8"))["posts"]]
+        self.assertEqual(window, [second["id"], first["id"]])
+        publish.check(root)
+
+    def test_placeholder_to_be_replaced_is_restored(self):
+        before = (self.tmp / "feed.json").read_bytes()
+        (self.tmp / "feed.json").write_text(PUSHED_PLACEHOLDER, encoding="utf-8")
+        result = publish.sync(self.tmp)
+        self.assertFalse(result["ok"])
+        self.assertEqual(result["published"], [])
+        self.assertEqual(result["action"], "restored")
+        self.assertEqual((self.tmp / "feed.json").read_bytes(), before)
+        code, text = publish.sync_verdict(result)
+        self.assertEqual(code, 0)
+        self.assertNotIn("::error", text)
+        self.assertEqual(
+            publish.sync_subject(result),
+            "fix: restore the feed after a push that failed validation",
+        )
+        publish.check(self.tmp)
 
     def test_deleted_and_shortened_stored_briefings_are_put_back(self):
         deleted = self.tmp / "posts" / "2026-01-03-item-3.json"

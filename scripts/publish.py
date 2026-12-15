@@ -29,13 +29,15 @@ import re
 import subprocess
 import sys
 from contextlib import contextmanager
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 ROLLING_LIMIT = 20
 LATEST_LIMIT = 10
+# A new briefing that repeats a story already stored this recently is left out.
+DUPLICATE_WINDOW_DAYS = 30
 LONDON = ZoneInfo("Europe/London")
 MIN_BODY_TEXT = 800
 POST_KEYS = ("id", "date", "kicker", "title", "excerpt", "tags", "linkedinReady", "body")
@@ -43,6 +45,7 @@ BODY_KEYS = ("h", "p", "ul", "sources")
 SOURCE_KEYS = ("label", "url")
 
 ID_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
+_DATE_PREFIX = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}-")
 DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 URL_RE = re.compile(r"^https?://")
 PLACEHOLDER_VALUE = re.compile(
@@ -124,6 +127,12 @@ def body_text(post: dict) -> str:
 
 
 def top_source_url(post: dict) -> str:
+    """Primary source URL: the first source in the body.
+
+    Later sources are guidance and standards. Unrelated briefings cite
+    the same ones (BS 5975, HSE topic pages, legislation), so only this
+    first URL identifies the story.
+    """
     for block in post.get("body") or []:
         if not isinstance(block, dict):
             continue
@@ -131,6 +140,40 @@ def top_source_url(post: dict) -> str:
             if isinstance(source, dict) and isinstance(source.get("url"), str):
                 return source["url"]
     return ""
+
+
+def canonical_source_url(url: str) -> str:
+    """Host and path of a source URL, for comparing two briefings.
+
+    Scheme, a leading www, a fragment, a query and a trailing slash do
+    not make a different story. The path keeps its case.
+    """
+    text = url.strip()
+    if not text:
+        return ""
+    text = text.split("#", 1)[0].split("?", 1)[0].rstrip("/")
+    match = re.match(r"^[a-z][a-z0-9+.-]*://([^/?#]+)(.*)$", text, re.I)
+    if not match:
+        return text.lower()
+    host = match.group(1).lower()
+    if host.startswith("www."):
+        host = host[4:]
+    path = (match.group(2) or "").rstrip("/")
+    return f"{host}{path}"
+
+
+def story_slug(post_id: str) -> str:
+    """Id with the date prefix removed.
+
+    ``2026-12-10-hse-staines-builders-fragile-roof`` and
+    ``2026-12-13-hse-staines-builders-fragile-roof`` are the same story.
+    """
+    slug = _DATE_PREFIX.sub("", post_id.strip().lower())
+    return re.sub(r"[^a-z0-9]+", "-", slug).strip("-")
+
+
+def _within_days(left: str, right: str, days: int) -> bool:
+    return abs((date.fromisoformat(left) - date.fromisoformat(right)).days) <= days
 
 
 def _placeholder_text(value: str) -> bool:
@@ -271,7 +314,7 @@ def latest_document(posts: list[dict]) -> dict:
     """Small index of the newest briefings.
 
     The publisher reads this instead of feed.json to see what is already
-    out: the date and first source URL are what its duplicate test needs.
+    out. The merge step's own duplicate test reads the stored briefings.
     """
     ordered = sort_posts(posts)
     newest = ordered[0]["date"] if ordered else "1970-01-01"
@@ -428,25 +471,49 @@ def archive_lock(root: Path):
         handle.close()
 
 
-def duplicate_of(existing: dict[str, dict], post: dict) -> dict | None:
-    """Return the stored briefing a new post would repeat.
+def duplicate_of(existing: dict[str, dict], post: dict) -> tuple[dict, str] | None:
+    """Return the stored briefing a new post would repeat, and why.
 
-    The scheduled task treats a briefing as already published when the
-    Europe/London date matches or the new item's first source URL matches
-    the newest item. Historical briefings cite the same reports on later
-    days, so a shared URL on a different date is not a duplicate.
+    A story already stored within 30 days of this post's date is a repeat
+    when the primary source URLs match. The primary source is the first
+    URL in the body. Later sources are guidance and standards that
+    unrelated briefings share, so they do not count. Scheme, www, a
+    query and a trailing slash are ignored.
+
+    If the primary URLs differ, the id slug with the date removed is the
+    fallback. The same calendar date and the same title is still a repeat.
+    A shared primary URL older than 30 days is not: later briefings cite
+    earlier reports. This does not remove a briefing that is already stored.
     """
     if post["id"] in existing:
-        return existing[post["id"]]
+        return existing[post["id"]], "same id"
+    url = canonical_source_url(top_source_url(post))
+    slug = story_slug(post["id"])
     title = post["title"].strip().lower()
-    url = top_source_url(post)
+    url_hit = None
+    slug_hit = None
+    title_hit = None
     for stored in existing.values():
-        if stored["date"] != post["date"]:
+        if stored["id"] == post["id"]:
             continue
-        if stored["title"].strip().lower() == title:
-            return stored
-        if url and top_source_url(stored) == url:
-            return stored
+        if not _within_days(stored["date"], post["date"], DUPLICATE_WINDOW_DAYS):
+            continue
+        if url_hit is None and url and canonical_source_url(top_source_url(stored)) == url:
+            url_hit = stored
+        if slug_hit is None and slug and story_slug(stored["id"]) == slug:
+            slug_hit = stored
+        if (
+            title_hit is None
+            and stored["date"] == post["date"]
+            and stored["title"].strip().lower() == title
+        ):
+            title_hit = stored
+    if url_hit is not None:
+        return url_hit, f"shared primary source URL within {DUPLICATE_WINDOW_DAYS} days"
+    if slug_hit is not None:
+        return slug_hit, f"same story slug within {DUPLICATE_WINDOW_DAYS} days"
+    if title_hit is not None:
+        return title_hit, "same date and title"
     return None
 
 
@@ -455,8 +522,8 @@ def merge_post(existing: dict[str, dict], incoming: dict) -> str:
     post = normalize_post(incoming)
     current = existing.get(post["id"])
     if current is None:
-        other = duplicate_of(existing, post)
-        if other is not None and other["id"] != post["id"]:
+        found = duplicate_of(existing, post)
+        if found is not None and found[0]["id"] != post["id"]:
             return "duplicate"
         existing[post["id"]] = post
         return "added"
@@ -471,9 +538,10 @@ def add_post(root: Path, raw_post: dict) -> str:
         existing = load_archive(root)
         outcome = merge_post(existing, raw_post)
         if outcome == "duplicate":
-            stored = duplicate_of(load_archive(root), normalize_post(raw_post))
+            found = duplicate_of(load_archive(root), normalize_post(raw_post))
+            stored, reason = found if found is not None else ({"id": "?", "date": "?"}, "duplicate")
             raise FeedError(
-                f"duplicate of {stored['id']} on {stored['date']}; history was not changed"
+                f"duplicate of {stored['id']} on {stored['date']} ({reason}); history was not changed"
             )
         write_archive(root, existing)
         return outcome
@@ -939,7 +1007,9 @@ def sync(root: Path) -> dict:
     file that holds only the new briefing, a list of briefings, or one
     post object. That is where the older instructions put them. Unknown
     keys are dropped, duplicate ids keep the longer body, and the public
-    file is rewritten as the newest 20.
+    file is rewritten as the newest 20. A repeat of a story from the last
+    30 days (the same primary source URL, or the same id slug without the
+    date) is not merged. That does not fail the run.
 
     Anything that is not a briefing is refused: placeholder text, a stub,
     a file that does not parse. A stored briefing that a push deleted or
@@ -1021,9 +1091,12 @@ def sync(root: Path) -> dict:
         for source, post in incoming:
             current = posts.get(post["id"])
             if current is None:
-                other = duplicate_of(posts, post) if stored else None
-                if other is not None:
-                    duplicates.append({"path": source, "id": post["id"], "of": other["id"]})
+                found = duplicate_of(posts, post) if stored else None
+                if found is not None:
+                    other, reason = found
+                    duplicates.append(
+                        {"path": source, "id": post["id"], "of": other["id"], "reason": reason}
+                    )
                     continue
                 posts[post["id"]] = post
             elif longer(post, current):
@@ -1091,6 +1164,10 @@ def sync_subject(result: dict) -> str:
         return f"News: publish {published[0]}{more}"
     if result.get("rejected"):
         return "fix: restore the feed after a push that failed validation"
+    duplicates = result.get("duplicates") or []
+    if duplicates:
+        more = f" and {len(duplicates) - 1} more" if len(duplicates) > 1 else ""
+        return f"chore: leave out duplicate {duplicates[0]['id']}{more}"
     return "chore: regenerate the feeds from posts/"
 
 
@@ -1098,9 +1175,14 @@ def sync_report(result: dict) -> str:
     """Plain summary of one sync, for the workflow run page."""
     published = result.get("published") or []
     rejected = result.get("rejected") or []
+    duplicates = result.get("duplicates") or []
     lines = []
     if published:
         lines.append("**Published:** " + ", ".join(f"`{item}`" for item in published))
+    elif duplicates and not rejected:
+        lines.append(
+            "**No new briefing was published.** A repeat of a story already in the feed was left out."
+        )
     elif rejected:
         lines.append("**No briefing was published.** The push did not contain one.")
     else:
@@ -1115,12 +1197,14 @@ def sync_report(result: dict) -> str:
         lines.append("Refused:")
         for entry in rejected:
             lines.append(f"- `{entry['path']}`: {entry['problem']}")
-    for entry in result.get("duplicates") or []:
+    if duplicates:
         lines.append("")
-        lines.append(
-            f"`{entry['id']}` from `{entry['path']}` repeats `{entry['of']}` "
-            "(same date, same title or first source) and was not added."
-        )
+        lines.append("Left out as a repeat (not merged; the run continues):")
+        for entry in duplicates:
+            lines.append(
+                f"- `{entry['id']}` from `{entry['path']}` repeats `{entry['of']}` "
+                f"({entry.get('reason', 'duplicate')})."
+            )
     if result.get("replaced"):
         lines.append("")
         lines.append("Fuller copy stored for: " + ", ".join(f"`{item}`" for item in result["replaced"]))
@@ -1181,6 +1265,11 @@ def sync_verdict(result: dict) -> tuple[int, str]:
     lines = []
     for entry in result.get("rejected") or []:
         lines.append(f"::warning title=Refused {entry['path']}::{entry['problem']}")
+    for entry in result.get("duplicates") or []:
+        lines.append(
+            f"::warning title=Duplicate left out::{entry['id']} repeats {entry['of']} "
+            f"({entry.get('reason', 'duplicate')}); not merged"
+        )
     published = result.get("published") or []
     if published:
         lines.append("::notice title=Briefing published::" + ", ".join(published))

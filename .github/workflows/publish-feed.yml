@@ -13,6 +13,11 @@ name: publish-feed
 # a file that does not parse, a deleted or shortened stored briefing) is
 # restored from posts/. Recoverable briefings are kept.
 #
+# A briefing that repeats a story from the last 30 days (the same primary
+# source URL, or the same id slug without the date) is left out. That is a
+# warning in the job summary, not a failed run, so the next valid briefing
+# is not blocked. Briefings already in the feed are not rewritten.
+#
 # A refused push is a warning, not a failure: the publisher usually tries
 # again within a minute, and on many days it pushed three placeholders before
 # the briefing, each one a red run and an issue comment. The job is red only

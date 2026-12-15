@@ -74,10 +74,64 @@ class ArchiveTests(unittest.TestCase):
             publish.add_post(self.tmp, rival)
         self.assertEqual(set(publish.load_archive(self.tmp)), {"2026-03-02-item-1"})
 
-    def test_same_source_url_on_a_later_date_is_kept(self):
+    def test_same_primary_source_within_30_days_is_rejected(self):
         publish.add_post(self.tmp, briefing(1, "2026-03-02", "https://example.com/same"))
-        publish.add_post(self.tmp, briefing(2, "2026-03-03", "https://example.com/same", title="Follow-up"))
+        rival = briefing(2, "2026-03-03", "http://www.example.com/same/", title="Follow-up")
+        with self.assertRaises(publish.FeedError) as caught:
+            publish.add_post(self.tmp, rival)
+        self.assertIn("primary source URL", str(caught.exception))
+        self.assertEqual(set(publish.load_archive(self.tmp)), {"2026-03-02-item-1"})
+
+    def test_same_primary_source_outside_30_days_is_kept(self):
+        publish.add_post(self.tmp, briefing(1, "2026-01-01", "https://example.com/same"))
+        publish.add_post(self.tmp, briefing(2, "2026-02-01", "https://example.com/same", title="Later citation"))
         self.assertEqual(len(publish.load_archive(self.tmp)), 2)
+
+    def test_primary_source_on_day_30_is_rejected_and_day_31_is_kept(self):
+        publish.add_post(self.tmp, briefing(1, "2026-01-01", "https://example.com/edge"))
+        with self.assertRaises(publish.FeedError):
+            publish.add_post(self.tmp, briefing(2, "2026-01-31", "https://example.com/edge", title="Day 30"))
+        self.assertEqual(publish.add_post(self.tmp, briefing(3, "2026-02-01", "https://example.com/edge", title="Day 31")), "added")
+        self.assertEqual(set(publish.load_archive(self.tmp)), {"2026-01-01-item-1", "2026-02-01-item-3"})
+
+    def test_same_story_slug_within_30_days_is_rejected(self):
+        first = briefing(1, "2026-03-10", "https://example.com/first", title="First write-up")
+        first["id"] = "2026-03-10-hse-staines-builders-fragile-roof"
+        second = briefing(2, "2026-03-13", "https://example.com/other-writeup", title="Second write-up")
+        second["id"] = "2026-03-13-hse-staines-builders-fragile-roof"
+        publish.add_post(self.tmp, first)
+        with self.assertRaises(publish.FeedError) as caught:
+            publish.add_post(self.tmp, second)
+        self.assertIn("story slug", str(caught.exception))
+        self.assertEqual(set(publish.load_archive(self.tmp)), {first["id"]})
+
+    def test_same_story_slug_outside_30_days_is_kept(self):
+        first = briefing(1, "2026-01-01", "https://example.com/a", title="First")
+        first["id"] = "2026-01-01-hse-staines-builders-fragile-roof"
+        second = briefing(2, "2026-03-01", "https://example.com/b", title="Later angle")
+        second["id"] = "2026-03-01-hse-staines-builders-fragile-roof"
+        publish.add_post(self.tmp, first)
+        self.assertEqual(publish.add_post(self.tmp, second), "added")
+        self.assertEqual(set(publish.load_archive(self.tmp)), {first["id"], second["id"]})
+
+    def test_a_shared_guidance_url_is_not_a_repeat(self):
+        first = briefing(1, "2026-03-02", "https://example.com/story-a")
+        second = briefing(2, "2026-03-03", "https://example.com/story-b", title="Different story")
+        for post in (first, second):
+            post["body"].append({"sources": [{"label": "BS 5975", "url": "https://www.bsigroup.com/"}]})
+        publish.add_post(self.tmp, first)
+        self.assertEqual(publish.add_post(self.tmp, second), "added")
+        self.assertEqual(len(publish.load_archive(self.tmp)), 2)
+
+    def test_slug_and_source_url_normalisation(self):
+        self.assertEqual(
+            publish.story_slug("2026-12-13-hse-staines-builders-fragile-roof"),
+            "hse-staines-builders-fragile-roof",
+        )
+        self.assertEqual(
+            publish.canonical_source_url("http://www.Example.com/01/21/?utm=1#frag"),
+            publish.canonical_source_url("https://example.com/01/21"),
+        )
 
     def test_placeholder_empty_and_truncated_feeds_do_not_delete_history(self):
         publish.add_post(self.tmp, briefing(1, "2026-04-01", "https://example.com/1"))
@@ -168,6 +222,8 @@ class RepositoryTests(unittest.TestCase):
             "2026-11-07-hse-trainee-scaffolder-fall-safe-zone",
             "2026-11-03-hse-staines-roof-hot-works",
             "2026-10-11-banstead-unsupported-trench",
+            "2026-12-10-hse-staines-builders-fragile-roof",
+            "2026-12-13-hse-staines-builders-fragile-roof",
         ):
             self.assertIn(known, archived)
         dates = {post["date"] for post in archived.values()}
@@ -189,6 +245,42 @@ class RepositoryTests(unittest.TestCase):
         before = (ROOT / "feed.json").read_bytes()
         self.assertEqual(publish.guard(ROOT)["action"], "none")
         self.assertEqual((ROOT / "feed.json").read_bytes(), before)
+
+    def test_observed_repeats_match_the_30_day_rule_and_stay_in_the_feed(self):
+        """The 10 and 13 December Staines posts are one story. Leave both stored."""
+        staines_10 = publish.normalize_post(
+            json.loads((ROOT / "posts" / "2026-12-10-hse-staines-builders-fragile-roof.json").read_text(encoding="utf-8"))
+        )
+        staines_13 = publish.normalize_post(
+            json.loads((ROOT / "posts" / "2026-12-13-hse-staines-builders-fragile-roof.json").read_text(encoding="utf-8"))
+        )
+        ember = publish.normalize_post(
+            json.loads((ROOT / "posts" / "2026-12-11-hse-ember-energy-apprentice-rooflight.json").read_text(encoding="utf-8"))
+        )
+        by_url = publish.duplicate_of({staines_10["id"]: staines_10}, staines_13)
+        self.assertIsNotNone(by_url)
+        self.assertEqual(by_url[0]["id"], staines_10["id"])
+        self.assertIn("primary source URL", by_url[1])
+        rewritten = json.loads(json.dumps(ember))
+        rewritten["id"] = "2026-12-14-hse-ember-energy-fragile-rooflight"
+        rewritten["date"] = "2026-12-14"
+        by_press_url = publish.duplicate_of({ember["id"]: ember}, publish.normalize_post(rewritten))
+        self.assertIsNotNone(by_press_url)
+        self.assertEqual(by_press_url[0]["id"], ember["id"])
+        self.assertIn("primary source URL", by_press_url[1])
+        different_url = json.loads(json.dumps(staines_10))
+        different_url["id"] = "2026-12-13-hse-staines-builders-fragile-roof"
+        different_url["date"] = "2026-12-13"
+        different_url["title"] = "A second write-up of the same prosecution"
+        for block in different_url["body"]:
+            if block.get("sources"):
+                block["sources"][0]["url"] = "https://example.com/a-different-writeup"
+                break
+        by_slug = publish.duplicate_of({staines_10["id"]: staines_10}, publish.normalize_post(different_url))
+        self.assertIsNotNone(by_slug)
+        self.assertIn("story slug", by_slug[1])
+        self.assertIn(staines_13["id"], publish.load_archive(ROOT))
+        self.assertIn(staines_10["id"], publish.load_archive(ROOT))
 
 
 if __name__ == "__main__":
