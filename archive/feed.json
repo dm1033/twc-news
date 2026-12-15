@@ -1,8 +1,59 @@
 {
-  "updated": "2026-12-14T07:45:00+00:00",
+  "updated": "2026-12-15T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-15-ayrshire-wm-smith-fragile-roof-light",
+      "date": "2026-12-15",
+      "kicker": "Court report",
+      "title": "Ayrshire firm admits work-at-height failings after worker falls through roof light on livestock shed",
+      "excerpt": "Ayr Advertiser reports that Wm Smith Engineering of Stewarton, East Ayrshire, pleaded guilty at Ayr Sheriff Court last week to failing to ensure work at height was properly planned, supervised and carried out safely on 9 January 2024 at Crooks Farm, Dundonald. The firm admitted it had not carried out a suitable and sufficient risk assessment for two workers on the roof of a livestock shed, had not appropriately supervised the work, and had not provided sufficient edge protection, crawler boards or safety nets. One worker stepped onto a roof light approximately 4 m above the ground and fell through it, sustaining severe injury. Sentencing has been deferred to the new year. The case reinforces the familiar temporary works controls required before any access to fragile roofs.",
+      "tags": [
+        "Work at height",
+        "Fragile roofs",
+        "Roof lights",
+        "Temporary works",
+        "TWC",
+        "Risk assessment",
+        "Edge protection"
+      ],
+      "linkedinReady": "Another fragile roof light, another preventable fall.\n\nAyr Advertiser reports that Wm Smith Engineering pleaded guilty at Ayr Sheriff Court to failing to plan, supervise and carry out work at height safely on a livestock shed roof at Crooks Farm, Dundonald, on 9 January 2024. The firm admitted it had not undertaken a suitable and sufficient risk assessment, had not supervised the work appropriately, and had not provided sufficient edge protection, crawler boards or safety nets. One worker stepped onto a roof light about 4 m above ground and fell through it, sustaining severe injury. Sentencing is deferred.\n\nFor TWC and TWS teams this is a classic temporary works item: identify the fragile surface before anyone goes onto the roof, produce a design brief for the access method (edge protection, staging, nets or other collective measures), check the solution, and control the permit. Roof lights are not “just part of the roof”.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #WorkAtHeight #FragileRoofs #TWC #BS5975",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "Ayr Advertiser (15 December 2026) reports that lawyers for Wm Smith Engineering pleaded guilty during a hearing at Ayr Sheriff Court last week. The firm, based at Bottoms Farm, Stewarton, admitted failing to ensure that work at height was properly planned, appropriately supervised and carried out in a safe manner, so far as was reasonably practicable, on 9 January 2024 at Crooks Farm, Tarbolton Road, Dundonald. The admitted failures included not carrying out a suitable and sufficient assessment of the risks to two persons working at height on the roof of a livestock shed, not appropriately supervising the work, and not utilising sufficient edge protection and crawler boards, nor having safety nets in place to minimise the distance or consequence of a fall. One worker stepped onto a roof light at a height of approximately four metres and fell through it to his severe injury. Sheriff Michael Meehan deferred sentencing; the firm is to return to court in the new year."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Falls through fragile roof lights and roof sheets remain one of the most frequent and foreseeable causes of serious injury in construction and maintenance work. The temporary works procedure must treat roof access as a temporary works item whenever collective protection, staging, nets or other engineered measures are required. A generic method statement that simply says “use crawler boards” is not a design brief, a check or a permit. The absence of edge protection, suitable boards and nets, combined with inadequate supervision, is the classic combination that leaves workers exposed to a known hazard."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Identify all fragile surfaces (roof lights, fibre-cement, asbestos cement, aged metal) on the design brief or site survey before any access is planned.",
+            "Produce a temporary works design brief that states the access method, edge protection, load-spreading boards or staging, and fall-arrest or mitigation measures (nets, air bags) required under the Work at Height Regulations 2005.",
+            "Ensure the solution is designed (or selected from a standard solution with documented applicability) and checked to the category required by the project temporary works procedure; provisional category only — to be confirmed by the TWC.",
+            "Control the activity with a permit-to-work that references the accepted design, the competent person, and the hold points for installation and inspection of protection.",
+            "Supervise and inspect: the TWS or nominated competent person must verify that edge protection, boards and nets are in place and undamaged before work starts, and after any alteration.",
+            "Do not allow workers to step onto or near unprotected roof lights. If a light must be crossed, the temporary works solution must eliminate or mitigate that risk."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "Ayr Advertiser, 15 December 2026: Ayrshire company admits safety breach after worker falls",
+              "url": "https://www.ayradvertiser.com/news/26817362.ayrshire-company-admits-safety-breach-worker-falls/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. All temporary works must be subject to competent review and acceptance by the TWC and the project temporary works procedure. Exact details of the court case, injuries and any subsequent sentencing remain subject to verification against the official court record and any HSE or other regulator publication. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-14-cross-uk-1588-bridge-sequence-splice",
       "date": "2026-12-14",

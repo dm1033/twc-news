@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-14T07:45:00+00:00",
-  "count": 101,
+  "updated": "2026-12-15T07:45:00+00:00",
+  "count": 102,
   "latest": [
+    {
+      "id": "2026-12-15-ayrshire-wm-smith-fragile-roof-light",
+      "date": "2026-12-15",
+      "kicker": "Court report",
+      "title": "Ayrshire firm admits work-at-height failings after worker falls through roof light on livestock shed",
+      "source": "https://www.ayradvertiser.com/news/26817362.ayrshire-company-admits-safety-breach-worker-falls/"
+    },
     {
       "id": "2026-12-14-cross-uk-1588-bridge-sequence-splice",
       "date": "2026-12-14",
@@ -64,13 +71,6 @@
       "kicker": "CROSS-UK",
       "title": "CROSS-UK 1446: free-standing scaffold tower erected beside live railway without TWC or engineering assurance",
       "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/ramifications-dangerous-scaffold-railway-1446"
-    },
-    {
-      "id": "2026-12-05-nasc-sg46-cold-weather-scaffold-inspections",
-      "date": "2026-12-05",
-      "kicker": "NASC guidance",
-      "title": "Cold weather and scaffolds: NASC SG46:24 reminder on adverse weather inspections and control",
-      "source": "https://nasc.org.uk/resource/cold-weather-is-here-and-so-are-the-risks-be-prepared.html"
     }
   ]
 }
