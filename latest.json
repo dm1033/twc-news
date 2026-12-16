@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-15T07:45:00+00:00",
-  "count": 102,
+  "updated": "2026-12-16T07:45:00+00:00",
+  "count": 103,
   "latest": [
+    {
+      "id": "2026-12-16-hounslow-estate-suspected-fall-investigation",
+      "date": "2026-12-16",
+      "kicker": "Incident alert",
+      "title": "Hounslow estate: man in his 40s dies after suspected fall during construction work — joint Met and HSE investigation under way",
+      "source": "https://www.mylondon.news/news/west-london-news/man-dies-workplace-incident-housing-35059948"
+    },
     {
       "id": "2026-12-15-ayrshire-wm-smith-fragile-roof-light",
       "date": "2026-12-15",
@@ -64,13 +71,6 @@
       "kicker": "CROSS-UK",
       "title": "CROSS-UK 1539: temporary propping for column replacement failed to verify the existing structure’s load path",
       "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/temporary-works-fail-consider-possibility-concrete-failing-1539"
-    },
-    {
-      "id": "2026-12-06-cross-uk-1446-railway-scaffold-twc-bypass",
-      "date": "2026-12-06",
-      "kicker": "CROSS-UK",
-      "title": "CROSS-UK 1446: free-standing scaffold tower erected beside live railway without TWC or engineering assurance",
-      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/ramifications-dangerous-scaffold-railway-1446"
     }
   ]
 }

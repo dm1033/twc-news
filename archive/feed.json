@@ -1,8 +1,63 @@
 {
-  "updated": "2026-12-15T07:45:00+00:00",
+  "updated": "2026-12-16T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-16-hounslow-estate-suspected-fall-investigation",
+      "date": "2026-12-16",
+      "kicker": "Incident alert",
+      "title": "Hounslow estate: man in his 40s dies after suspected fall during construction work — joint Met and HSE investigation under way",
+      "excerpt": "Metropolitan Police and local reports confirm that a man in his 40s died at the scene of a workplace incident at Biscoe Close on the Heston Farm Estate, Hounslow, on the evening of 14 December 2026. Emergency services were called around 19:10–19:22. It is believed he was carrying out construction work and may have fallen. Local reports suggest the deceased may have been a scaffolder. The death is being treated as unexpected. The Metropolitan Police and the Health and Safety Executive have launched a joint investigation. Details remain limited; no company, method or cause has been confirmed.",
+      "tags": [
+        "Work at height",
+        "Scaffold interface",
+        "Temporary works",
+        "TWC",
+        "HSE investigation",
+        "Falls from height"
+      ],
+      "linkedinReady": "A man in his 40s has died after a suspected fall during construction work on a Hounslow housing estate.\n\nMetropolitan Police and local reports confirm the incident occurred on the evening of 14 December 2026 at Biscoe Close on the Heston Farm Estate. Emergency services attended and the man was pronounced dead at the scene. It is understood he was carrying out construction work and may have fallen. Some local reports indicate he may have been a scaffolder. The Metropolitan Police and HSE have opened a joint investigation. No company, sequence or cause has been confirmed.\n\nFor Temporary Works Coordinators and site teams this is a reminder that every fall from height on a construction site is a temporary works and work-at-height control issue until proven otherwise. Scaffold access, edge protection, safe zones during erection or alteration, and permits must be in place and verified before work proceeds. Do not wait for the investigation to finish before reviewing your own controls.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #WorkAtHeight #Scaffold #TWC #HSE",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "Metropolitan Police statements and contemporaneous local reporting (My London, London Now, 15 December 2026) record that a man in his 40s died at the scene of a workplace incident at Biscoe Close, Heston Farm Estate, Hounslow, on the evening of 14 December 2026. Emergency services were called at approximately 19:10–19:22. London Ambulance Service, London Fire Brigade and London’s Air Ambulance attended. The man was pronounced dead at the scene. Police and local reports state it is believed he was carrying out construction work at the time and may have fallen. Some local reporting indicates the deceased may have been a scaffolder working at the rear of the estate. The death is being treated as unexpected. The Metropolitan Police and the Health and Safety Executive have launched a joint investigation. No company name, precise method of work, height or confirmed cause has been published. Anyone with information is asked to contact police quoting CAD6172/14DEC."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Falls from height remain the leading cause of workplace fatality in construction. Until the joint investigation reports its findings, the precise circumstances are unknown. What is already clear is that a person carrying out construction-related work on a residential estate has died following a suspected fall. This places the incident firmly within the scope of temporary works and work-at-height management under the project temporary works procedure, BS 5975-1:2024, the Work at Height Regulations 2005 and CDM 2015. Scaffold access, alteration, edge protection, safe zones and permits are all temporary works items that require identification, design or selection of a standard solution, checking, and control before use. A fatality of this nature is a prompt for every principal contractor and Temporary Works Coordinator to verify that their own sites have the same controls in place and that they are being followed."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Treat every work-at-height activity (scaffold erection, alteration, use, dismantling, or access from scaffold to permanent structure) as a temporary works item on the Temporary Works Register.",
+            "Confirm a design brief exists for the scaffold or access system, stating loads, geometry, edge protection, ties or freestanding stability, and interfaces with the permanent works.",
+            "Ensure the scaffold or access solution has been designed or selected from an applicable standard solution (TG20:21 or equivalent) and checked to the category required by the project procedure. Provisional category only — to be confirmed by the TWC.",
+            "Control access and work with a permit-to-work that references the accepted design, the competent person, and the hold points for inspection before loading or use.",
+            "Establish and maintain safe zones during erection and alteration. Do not allow workers to work outside a protected zone without a documented alternative (harness system with suitable anchor points and rescue plan).",
+            "Inspect before use and after any alteration or adverse weather. The TWS or nominated competent person must verify edge protection, boards, ties and stability against the design before the permit is issued.",
+            "Stop and escalate immediately if the method, sequence or site conditions differ from the accepted brief. Report any fall or near-miss under the project procedure and to the regulator where required."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "My London, 15 December 2026: Man dies in workplace incident at housing estate in Hounslow",
+              "url": "https://www.mylondon.news/news/west-london-news/man-dies-workplace-incident-housing-35059948"
+            },
+            {
+              "label": "London Now, 15 December 2026: Hounslow: Person dies after suspected fall during work at estate",
+              "url": "https://www.london-now.co.uk/news/26820067.hounslow-person-dies-suspected-fall-work-estate/"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. All temporary works must be subject to competent review and acceptance by the TWC and the project temporary works procedure. The investigation by the Metropolitan Police and HSE is ongoing. Exact circumstances, cause, company involved, height and any subsequent findings remain subject to verification against official statements and the outcome of the investigation. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-15-ayrshire-wm-smith-fragile-roof-light",
       "date": "2026-12-15",
