@@ -1,8 +1,67 @@
 {
-  "updated": "2026-12-16T07:45:00+00:00",
+  "updated": "2026-12-17T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-17-isleworth-demolition-hoarding-collapse",
+      "date": "2026-12-17",
+      "kicker": "HSE prosecutions",
+      "title": "Isleworth demolition: three companies fined after public injured by collapsing wall and hoarding",
+      "excerpt": "HSE reports that three companies were fined a combined six-figure sum after a member of the public was knocked unconscious when a partially demolished wall and adjoining site hoarding collapsed onto a busy high street pavement in Isleworth on 12 June 2024. CCTV showed the collapse occurring while a large excavator was operating nearby. The investigation found significant failings in planning and execution of the demolition. Isleworth TW7 Ltd, Hollyhill Solutions Ltd and NTK Formwork Ltd pleaded guilty to CDM 2015 breaches and were fined at Westminster Magistrates’ Court on 15 December 2026. The case underlines the temporary works controls required for demolition sequence, temporary stability and public-facing hoardings.",
+      "tags": [
+        "Demolition",
+        "Hoarding",
+        "Temporary stability",
+        "CDM 2015",
+        "TWC",
+        "Public interface"
+      ],
+      "linkedinReady": "Three companies have been fined after a member of the public was knocked unconscious by a collapsing demolition wall and site hoarding in Isleworth.\n\nHSE’s 16 December 2026 press release confirms the incident occurred on London Road on 12 June 2024. CCTV from an adjacent site showed a partially demolished wall collapsing while a large excavator was operating nearby, bringing down an adjoining wall and the site hoarding and sending debris onto the busy pavement. Isleworth TW7 Ltd was fined £36,180, Hollyhill Solutions Ltd £67,000 and NTK Formwork Ltd £75,000 after pleading guilty to CDM 2015 duties at Westminster Magistrates’ Court on 15 December 2026.\n\nFor Temporary Works Coordinators this is a classic public-interface temporary works item. Demolition sequence, residual stability of partially demolished structures, and the design and control of boundary hoardings must be briefed, designed or selected, checked and permitted before work proceeds. An uncontrolled collapse that reaches the public footpath is a failure of temporary works management under BS 5975-1:2024 and CDM 2015.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Demolition #Hoarding #TWC #CDM2015",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "The Health and Safety Executive published a press release on 16 December 2026 stating that three companies have been fined a combined six-figure sum after a member of the public was injured when hoarding around a demolition site fell on top of him in West London. The man was knocked unconscious following the incident on London Road in Isleworth on 12 June 2024. CCTV footage from an adjacent site captured the incident, showing the moment a partially demolished wall collapsed while a large excavator was operating nearby. The collapse brought down an adjoining wall and site hoarding, sending debris beyond the site boundary and onto a busy high street pavement. HSE’s investigation found multiple significant failings in the planning and execution of the demolition of a commercial building to make way for a new mixed-use development. The investigation concluded that the three companies involved had failed to discharge their duties, resulting in uncontrolled collapse of the structure and the subsequent injury to a member of the public. Isleworth TW7 Ltd of College Road, Harrow, pleaded guilty to breaching Regulation 4(1) of the Construction (Design and Management) Regulations 2015 and was fined £36,180 plus £3,995 costs. Hollyhill Solutions Ltd of College Road, Harrow, pleaded guilty to breaching Regulation 13(1) of CDM 2015 and was fined £67,000 plus £4,055 costs. NTK Formwork Ltd of Bay Road, Bracknell, pleaded guilty to breaching Regulation 16(2) by virtue of Regulation 20(1) of CDM 2015 and was fined £75,000 plus £13,867 costs. All sentences were imposed at Westminster Magistrates’ Court on 15 December 2026."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Demolition of residual structures, control of temporary stability during sequential removal, and the design and maintenance of public-facing hoardings are temporary works items under BS 5975-1:2024. An uncontrolled collapse that reaches a public footpath demonstrates a failure in the load path, sequence control and interface management between the temporary works, the residual permanent structure and the public domain. CDM 2015 places duties on the client, principal designer, principal contractor and contractors to plan, manage and monitor the work so that it is carried out without risks to health and safety. The HSE press release specifically notes that commercial clients must provide relevant information about a building’s structure, contractors must use that information to plan the work, and demolition must be carried out by trained operatives under the supervision of a competent person who ensures the correct sequence is followed to prevent unplanned collapse. Site teams that treat hoardings as simple fencing, or that allow plant to operate against partially demolished walls without a verified temporary stability assessment, leave both workers and the public exposed."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Identify demolition sequence, residual stability of partially demolished walls and all public-facing hoardings as temporary works items on the Temporary Works Register from the outset.",
+            "Require a design brief that covers the structural information provided by the client, the proposed demolition sequence, temporary propping or restraint needed to maintain stability of residual elements, plant exclusion zones, and the design basis for the boundary hoarding (wind, surcharge, impact and public interface).",
+            "Ensure the temporary stability solution and the hoarding design (or selection of a standard solution) are checked to the category required by the project temporary works procedure. Provisional category only — to be confirmed by the TWC. Escalate where there is public interface, high consequence or incomplete structural information.",
+            "Control the activity with a permit-to-proceed or permit-to-load that references the accepted design, the competent person, the hold points for sequence confirmation and the inspection regime for the hoarding and any temporary restraint.",
+            "Verify on site that the actual sequence, plant positions and residual structure match the accepted brief before work continues. Stop and re-assess if plant is to operate closer to residual walls than the design allows, or if the sequence is altered.",
+            "Inspect the hoarding and any temporary stability measures before use, after adverse weather or impact, and after any alteration. Record the inspection and keep the public exclusion or protective measures effective until the residual structure is stable or removed.",
+            "Do not allow work to proceed on the basis of an unreviewed method statement alone. The temporary works procedure must be followed through design brief, design or standard solution, check, permit and inspection."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE Media Centre, 16 December 2026: Three companies fined after member of public injured by collapsing demolition site hoarding",
+              "url": "https://press.hse.gov.uk/2026/12/16/three-companies-fined-after-member-of-public-injured-by-collapsing-demolition-site-hoarding/"
+            },
+            {
+              "label": "HSE: Demolition",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/demolition.htm"
+            },
+            {
+              "label": "HSE: Structural stability during alteration, demolition and dismantling",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/buildings.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. All temporary works must be subject to competent review and acceptance by the TWC and the project temporary works procedure. Facts are drawn from the HSE press release of 16 December 2026. Exact clause references in CDM 2015 or BS 5975-1:2024 should be confirmed against the project’s licensed copies. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-16-hounslow-estate-suspected-fall-investigation",
       "date": "2026-12-16",
@@ -1231,78 +1290,6 @@
         {
           "h": "Limitations",
           "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named published reports. No cause of any wider incident has been determined. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-banbury-partial-collapse-residual-risk",
-      "date": "2026-11-26",
-      "kicker": "HSE update",
-      "title": "Banbury partial collapse: residual structural risk remains a temporary works control",
-      "excerpt": "HSE is working urgently with contractors to make the Cherwell Street, Banbury site safe after the 21 October 2026 partial collapse of an apartment block under construction and associated scaffolding. Cherwell District Council inspections identified a significant risk of further structural failure. Two workers were injured; nine were on site. Contractors should treat post-incident residual stability, scaffold remediation and public interface as controlled temporary works under BS 5975-1:2024 and CDM 2015.",
-      "tags": [
-        "HSE",
-        "Temporary works",
-        "Structural stability",
-        "Scaffolding",
-        "Banbury",
-        "BS 5975",
-        "CDM",
-        "Public interface"
-      ],
-      "linkedinReady": "Residual risk after a partial collapse is still temporary works.\n\nOn 21 October 2026 an apartment block under construction on Cherwell Street in Banbury partially collapsed alongside scaffolding. Nine workers were on site; two were taken to hospital. HSE is investigating the cause and, as of mid-November, is working urgently with the contractors on site to make it safe. Cherwell District Council inspections identified a significant risk of further structural failure. Scaffolding had deteriorated further. The road has been closed or partially closed for public safety and fencing has been installed against falling debris.\n\nThe permanent structure is incomplete and compromised. Temporary supports, scaffold remediation, exclusion zones and any propping or dismantling sequence required to make the site safe are temporary works. They belong on the Temporary Works Register under BS 5975-1:2024. CDM 2015 Regulation 19 requires practicable steps so that any new or existing structure does not collapse where construction work may leave it in a temporary state of weakness.\n\nWhile the investigation continues, the control points for every contractor are unchanged: design brief for any temporary condition, verified load path, competent inspection, permit-to-use, and a live register that covers residual risk after an event as well as planned work.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Banbury #StructuralStability #Scaffolding #BS5975 #CDM",
-      "body": [
-        {
-          "h": "What has been reported",
-          "p": "On 21 October 2026 an apartment block under construction on the A4260 Cherwell Street in Banbury, Oxfordshire, partially collapsed alongside scaffolding. Thames Valley Police reported that nine workers were on site at the time; two were taken to hospital. The Health and Safety Executive launched an investigation into the partial building collapse and has stated that it is providing advice to the contractor, who is responsible for the works to make the site safe and prevent further injury. By mid-November, Cherwell District Council inspectors had identified that the building presented a significant risk of further structural failure. Scaffolding had deteriorated further. The council closed or partially closed Cherwell Street at various times, installed fencing to mitigate the risk of falling debris, and advised a nearby garage to close. On or around 20 November 2026 HSE confirmed it was working urgently with the contractors on site as they sought to make it safe. The investigation into the cause remains ongoing; no cause has been published."
-        },
-        {
-          "h": "Why it matters for contractors",
-          "p": "A partial collapse of a building under construction with associated scaffolding leaves a residual structural risk that must be controlled. The permanent structure is incomplete and compromised. Any temporary supports, propping, scaffold remediation, controlled dismantling, exclusion zones or public interface measures required to make the site safe and prevent further injury are temporary works. They fall under the project temporary works procedure and BS 5975-1:2024. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. Recent HSE guidance and CROSS reports continue to emphasise that temporary structures must be designed, installed and maintained to withstand foreseeable loads and used only for the purpose for which they were designed. Post-incident residual risk is not exempt from those controls."
-        },
-        {
-          "h": "Practical TWC / TWS control points",
-          "ul": [
-            "Treat residual stability measures after any partial collapse, scaffold remediation, propping of compromised structure, and associated exclusion or public protection as temporary works items on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure.",
-            "Require a design brief for any temporary condition created by the incident or by the works to make the site safe. Confirm the load path is verified before loading or further alteration.",
-            "Ensure competent inspection of remaining scaffold, temporary supports and the interface with the permanent structure before any permit-to-use or further work. Re-inspect after adverse weather or any further movement.",
-            "Control the sequence for making safe, dismantling or remediation so that temporary conditions are assessed and communicated between permanent works and temporary works designers.",
-            "Maintain exclusion zones and public interface controls until residual risk is reduced. Falling debris and further structural failure remain foreseeable until the site is made safe.",
-            "Do not allow unauthorised alterations or striking of temporary works. While HSE investigation continues, the project temporary works procedure still governs day-to-day control on site."
-          ]
-        },
-        {
-          "h": "Sources",
-          "sources": [
-            {
-              "label": "BBC News: HSE 'working urgently' on Banbury building site collapse clean-up (20 November 2026)",
-              "url": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
-            },
-            {
-              "label": "Construction News: Council inspection finds ‘significant risk’ in building, following partial collapse (20 November 2026)",
-              "url": "https://www.constructionnews.co.uk/buildings/building-safety/council-inspection-finds-significant-risk-in-building-following-partial-collapse-20-11-2026/"
-            },
-            {
-              "label": "BBC News: Two in hospital after partial building collapse in Banbury (22 October 2026)",
-              "url": "https://www.bbc.co.uk/news/articles/cke8r6qpvdmpo"
-            },
-            {
-              "label": "HSE: Temporary works",
-              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
-            },
-            {
-              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
-              "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
-            },
-            {
-              "label": "CDM 2015 Regulation 19 – Stability of structures",
-              "url": "https://www.legislation.gov.uk/uksi/2015/51/regulation/19"
-            }
-          ]
-        },
-        {
-          "h": "Limitations",
-          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. The HSE investigation into the cause of the Banbury partial collapse is ongoing; no cause, findings or enforcement outcomes have been published. Exact requirements of BS 5975-1:2024, CDM 2015, the Work at Height Regulations 2005 and any client or principal contractor procedures remain those of the appointed designers, the project temporary works procedure and the relevant competent persons. AI-generated or third-party summaries require competent review before use on site."
         }
       ]
     }
