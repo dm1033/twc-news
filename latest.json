@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-17T07:45:00+00:00",
-  "count": 104,
+  "updated": "2026-12-18T07:45:00+00:00",
+  "count": 105,
   "latest": [
+    {
+      "id": "2026-12-18-bsr-transfer-slab-temporary-propping",
+      "date": "2026-12-18",
+      "kicker": "Guidance",
+      "title": "BSR guidance: temporary propping and load limits for concrete transfer slabs with punching shear risk",
+      "source": "https://www.gov.uk/guidance/managing-structural-safety-risks-associated-with-concrete-transfer-slabs"
+    },
     {
       "id": "2026-12-17-isleworth-demolition-hoarding-collapse",
       "date": "2026-12-17",
@@ -64,13 +71,6 @@
       "kicker": "CROSS-UK",
       "title": "CROSS-UK 1211: incorrect demolition sequence caused gable wall collapse — competence and sequencing still control temporary stability",
       "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/incorrect-demolition-works-led-gable-wall-collapse-1211"
-    },
-    {
-      "id": "2026-12-08-banbury-cherwell-street-stabilisation",
-      "date": "2026-12-08",
-      "kicker": "Ongoing incident",
-      "title": "Banbury Cherwell Street: residual collapse risk after scaffolding and building failure — emergency stabilisation is temporary works",
-      "source": "https://www.cherwell.gov.uk/info/40/building-control/1426/cherwell-street-road-works"
     }
   ]
 }

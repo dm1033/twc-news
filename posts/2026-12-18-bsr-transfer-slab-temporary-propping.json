@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-18-bsr-transfer-slab-temporary-propping",
+  "date": "2026-12-18",
+  "kicker": "Guidance",
+  "title": "BSR guidance: temporary propping and load limits for concrete transfer slabs with punching shear risk",
+  "excerpt": "The Building Safety Regulator published guidance on 16 December 2026 for owners and managers of buildings in England on identifying and managing structural safety risks associated with reinforced concrete transfer slabs. Concerns centre on punching shear, where a concentrated load may cause a column to punch through the slab. No UK partial collapses from this mechanism have been recorded, but localised distress has required urgent works on a small number of buildings. Where a risk of collapse is identified, interim measures can include temporary stabilisation such as propping, floor load restrictions and movement monitoring. Contractors engaged for assessment, investigation or temporary works must treat any propping as a temporary works item under the project procedure.",
+  "tags": [
+    "Transfer slabs",
+    "Propping",
+    "Temporary stability",
+    "Punching shear",
+    "TWC",
+    "Building Safety Regulator"
+  ],
+  "linkedinReady": "The Building Safety Regulator has published guidance on managing risks from concrete transfer slabs, including the use of temporary propping where a collapse risk is identified.\n\nPublished on 16 December 2026, the guidance explains that some existing transfer slabs may not have been designed or constructed adequately against punching shear. There have been no recorded UK incidents of partial building collapse from this mechanism, but a small number of buildings have shown localised structural distress requiring urgent works. Assessment is recommended urgently where signs of movement exist, and promptly for residential or office buildings of five or more storeys and retail premises of four or more storeys.\n\nIf a risk of collapse is found, interim measures can include temporary stabilisation (for example propping), load restrictions and monitoring. Any such propping is a temporary works item. It requires a design brief, competent design and check, permit-to-load and inspection under the project temporary works procedure and BS 5975-1:2024. Do not treat temporary propping of an existing structure as a site improvisation.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Propping #TransferSlabs #TWC #BuildingSafety",
+  "body": [
+    {
+      "h": "What was reported",
+      "p": "The Building Safety Regulator published guidance on 16 December 2026 titled “Managing structural safety risks associated with concrete transfer slabs”. It applies to owners of residential, commercial and mixed-use buildings in England and to managing agents. Transfer slabs are described as a design feature commonly used since the late 1990s, often in mixed-use developments where the column grid changes between floors. A transfer slab supports columns or load-bearing walls above and transfers their load to supporting elements in different positions below. The guidance notes a concern about punching shear: failure when a high concentration of load causes a column to punch through a concrete slab, potentially leading to collapse in part of a building. Some existing transfer slabs may not have been designed or built adequately to prevent this. There have been no recorded incidents of this causing part of a building to collapse in the UK. However, there have been recorded instances of localised structural distress at a small number of UK buildings with transfer slabs; these required urgent works to help keep residents safe. The guidance sets out steps to check for the presence of a transfer slab, when to commission a competent structural engineer for a safety assessment, information required, and how to manage identified risks. Where a risk of collapse is found, interim measures may include temporary stabilisation measures (for example propping), reducing hazards such as vehicle impact or fire, monitoring building movement, and measures to limit floor loading."
+    },
+    {
+      "h": "Why it matters for contractors",
+      "p": "Contractors, principal contractors and Temporary Works Coordinators may be asked to support building owners or accountable persons with investigations, load restrictions or temporary stabilisation of existing transfer slabs. Any temporary propping or restraint system introduced to manage a punching shear or residual stability risk is a temporary works item under BS 5975-1:2024. It must be identified on the Temporary Works Register, briefed, designed or selected, checked to the appropriate category, permitted and inspected before load is applied. The load path through the existing structure, the capacity of the slab and supporting elements, and the interaction between temporary props and permanent works must be verified. Incomplete information on concrete strength, reinforcement layout or previous alterations increases risk. An unreviewed or improvised propping scheme on an occupied building can introduce new risks to residents, workers and the public. CDM 2015 duties and, for higher-risk buildings, Building Safety Act responsibilities remain applicable."
+    },
+    {
+      "h": "Practical TWC / TWS control points",
+      "ul": [
+        "Identify any temporary stabilisation, propping or load-restriction measures associated with an existing transfer slab as temporary works items on the Temporary Works Register at the earliest opportunity.",
+        "Require a design brief that records the structural information available (drawings, concrete strength, reinforcement details, known alterations), the assessed risk level, the proposed temporary works purpose and duration, load path, residual capacity assumptions, and interfaces with occupied areas.",
+        "Ensure the temporary propping or restraint solution is designed by a competent person and checked to the category required by the project temporary works procedure. Provisional category only — to be confirmed by the TWC. Escalate where consequence of failure is high, the load path is complex, or structural information is incomplete.",
+        "Control installation and loading with a permit-to-proceed and permit-to-load that reference the accepted design, the competent person, hold points for confirmation of prop positions and base/head conditions, and the inspection regime.",
+        "Verify on site that prop locations, sizes, bases and connections match the accepted design before any load is transferred. Confirm that floor loading restrictions are implemented and that monitoring arrangements, if specified, are in place.",
+        "Inspect before loading, after installation, and periodically or after any event that could affect the temporary works. Record the inspection. Do not remove or alter temporary propping without a reviewed sequence.",
+        "Coordinate with the structural engineer responsible for the transfer slab assessment. Do not proceed on the basis of an unreviewed method statement alone."
+      ]
+    },
+    {
+      "h": "Sources",
+      "sources": [
+        {
+          "label": "GOV.UK, Building Safety Regulator, 16 December 2026: Managing structural safety risks associated with concrete transfer slabs",
+          "url": "https://www.gov.uk/guidance/managing-structural-safety-risks-associated-with-concrete-transfer-slabs"
+        },
+        {
+          "label": "Construction News, 17 December 2026: Contractors could face fresh scrutiny as BSR urges concrete slab checks",
+          "url": "https://www.constructionnews.co.uk/?p=556962"
+        }
+      ]
+    },
+    {
+      "h": "Limitations",
+      "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. All temporary works must be subject to competent review and acceptance by the TWC and the project temporary works procedure. Facts are drawn from the BSR guidance published 16 December 2026 and contemporaneous reporting. Exact clause references in BS 5975-1:2024 or other standards should be confirmed against the project’s licensed copies. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+    }
+  ]
+}
