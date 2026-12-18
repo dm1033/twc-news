@@ -1,8 +1,63 @@
 {
-  "updated": "2026-12-17T07:45:00+00:00",
+  "updated": "2026-12-18T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-18-bsr-transfer-slab-temporary-propping",
+      "date": "2026-12-18",
+      "kicker": "Guidance",
+      "title": "BSR guidance: temporary propping and load limits for concrete transfer slabs with punching shear risk",
+      "excerpt": "The Building Safety Regulator published guidance on 16 December 2026 for owners and managers of buildings in England on identifying and managing structural safety risks associated with reinforced concrete transfer slabs. Concerns centre on punching shear, where a concentrated load may cause a column to punch through the slab. No UK partial collapses from this mechanism have been recorded, but localised distress has required urgent works on a small number of buildings. Where a risk of collapse is identified, interim measures can include temporary stabilisation such as propping, floor load restrictions and movement monitoring. Contractors engaged for assessment, investigation or temporary works must treat any propping as a temporary works item under the project procedure.",
+      "tags": [
+        "Transfer slabs",
+        "Propping",
+        "Temporary stability",
+        "Punching shear",
+        "TWC",
+        "Building Safety Regulator"
+      ],
+      "linkedinReady": "The Building Safety Regulator has published guidance on managing risks from concrete transfer slabs, including the use of temporary propping where a collapse risk is identified.\n\nPublished on 16 December 2026, the guidance explains that some existing transfer slabs may not have been designed or constructed adequately against punching shear. There have been no recorded UK incidents of partial building collapse from this mechanism, but a small number of buildings have shown localised structural distress requiring urgent works. Assessment is recommended urgently where signs of movement exist, and promptly for residential or office buildings of five or more storeys and retail premises of four or more storeys.\n\nIf a risk of collapse is found, interim measures can include temporary stabilisation (for example propping), load restrictions and monitoring. Any such propping is a temporary works item. It requires a design brief, competent design and check, permit-to-load and inspection under the project temporary works procedure and BS 5975-1:2024. Do not treat temporary propping of an existing structure as a site improvisation.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Propping #TransferSlabs #TWC #BuildingSafety",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "The Building Safety Regulator published guidance on 16 December 2026 titled “Managing structural safety risks associated with concrete transfer slabs”. It applies to owners of residential, commercial and mixed-use buildings in England and to managing agents. Transfer slabs are described as a design feature commonly used since the late 1990s, often in mixed-use developments where the column grid changes between floors. A transfer slab supports columns or load-bearing walls above and transfers their load to supporting elements in different positions below. The guidance notes a concern about punching shear: failure when a high concentration of load causes a column to punch through a concrete slab, potentially leading to collapse in part of a building. Some existing transfer slabs may not have been designed or built adequately to prevent this. There have been no recorded incidents of this causing part of a building to collapse in the UK. However, there have been recorded instances of localised structural distress at a small number of UK buildings with transfer slabs; these required urgent works to help keep residents safe. The guidance sets out steps to check for the presence of a transfer slab, when to commission a competent structural engineer for a safety assessment, information required, and how to manage identified risks. Where a risk of collapse is found, interim measures may include temporary stabilisation measures (for example propping), reducing hazards such as vehicle impact or fire, monitoring building movement, and measures to limit floor loading."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Contractors, principal contractors and Temporary Works Coordinators may be asked to support building owners or accountable persons with investigations, load restrictions or temporary stabilisation of existing transfer slabs. Any temporary propping or restraint system introduced to manage a punching shear or residual stability risk is a temporary works item under BS 5975-1:2024. It must be identified on the Temporary Works Register, briefed, designed or selected, checked to the appropriate category, permitted and inspected before load is applied. The load path through the existing structure, the capacity of the slab and supporting elements, and the interaction between temporary props and permanent works must be verified. Incomplete information on concrete strength, reinforcement layout or previous alterations increases risk. An unreviewed or improvised propping scheme on an occupied building can introduce new risks to residents, workers and the public. CDM 2015 duties and, for higher-risk buildings, Building Safety Act responsibilities remain applicable."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Identify any temporary stabilisation, propping or load-restriction measures associated with an existing transfer slab as temporary works items on the Temporary Works Register at the earliest opportunity.",
+            "Require a design brief that records the structural information available (drawings, concrete strength, reinforcement details, known alterations), the assessed risk level, the proposed temporary works purpose and duration, load path, residual capacity assumptions, and interfaces with occupied areas.",
+            "Ensure the temporary propping or restraint solution is designed by a competent person and checked to the category required by the project temporary works procedure. Provisional category only — to be confirmed by the TWC. Escalate where consequence of failure is high, the load path is complex, or structural information is incomplete.",
+            "Control installation and loading with a permit-to-proceed and permit-to-load that reference the accepted design, the competent person, hold points for confirmation of prop positions and base/head conditions, and the inspection regime.",
+            "Verify on site that prop locations, sizes, bases and connections match the accepted design before any load is transferred. Confirm that floor loading restrictions are implemented and that monitoring arrangements, if specified, are in place.",
+            "Inspect before loading, after installation, and periodically or after any event that could affect the temporary works. Record the inspection. Do not remove or alter temporary propping without a reviewed sequence.",
+            "Coordinate with the structural engineer responsible for the transfer slab assessment. Do not proceed on the basis of an unreviewed method statement alone."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "GOV.UK, Building Safety Regulator, 16 December 2026: Managing structural safety risks associated with concrete transfer slabs",
+              "url": "https://www.gov.uk/guidance/managing-structural-safety-risks-associated-with-concrete-transfer-slabs"
+            },
+            {
+              "label": "Construction News, 17 December 2026: Contractors could face fresh scrutiny as BSR urges concrete slab checks",
+              "url": "https://www.constructionnews.co.uk/?p=556962"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. All temporary works must be subject to competent review and acceptance by the TWC and the project temporary works procedure. Facts are drawn from the BSR guidance published 16 December 2026 and contemporaneous reporting. Exact clause references in BS 5975-1:2024 or other standards should be confirmed against the project’s licensed copies. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-17-isleworth-demolition-hoarding-collapse",
       "date": "2026-12-17",
@@ -1226,70 +1281,6 @@
         {
           "h": "Limitations",
           "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named published reports. No cause of the partial collapse has been determined. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-hackney-scaffolding-flue-interface",
-      "date": "2026-11-27",
-      "kicker": "Daily briefing",
-      "title": "Scaffolding and sealed sheeting over boiler flues: temporary works interface in an occupied building",
-      "excerpt": "Reports on 26 November 2026 describe scaffolding and sealed plastic sheeting erected across boiler flues at Finn House, a five-storey occupied block in Hoxton, Hackney. Cadent engineers isolated gas meters after identifying a risk of carbon monoxide build-up. The building was described as unsafe for residents until the scaffolding is modified or removed and flues confirmed safe. Contractors working on or adjacent to occupied buildings must treat scaffold design, sheeting and service interfaces as controlled temporary works under BS 5975-1:2024 and CDM 2015.",
-      "tags": [
-        "Temporary works",
-        "Scaffolding",
-        "Occupied buildings",
-        "Interfaces",
-        "Carbon monoxide",
-        "BS 5975",
-        "CDM"
-      ],
-      "linkedinReady": "Scaffolding over boiler flues in an occupied building is a temporary works interface, not just an access issue.\n\nReports published on 26 November 2026 describe scaffolding and sealed plastic sheeting placed across boiler flues at Finn House, a five-storey occupied residential block on Bevenden Street in Hoxton, Hackney. On 3 November a private engineer examining a vibrating boiler called Cadent. Engineers found the scaffold and sheeting were restricting air intake and ventilation, raising the risk of carbon monoxide build-up. Cadent isolated the gas meters. A spokesperson confirmed the scaffolding blocking the flues had made the building “unsafe for residents” and that meters would remain isolated until the scaffolding is modified or removed and the flue systems confirmed as safe and compliant.\n\nAny scaffold, sheeting, or temporary enclosure that can affect existing building services, ventilation or means of escape in an occupied structure is temporary works. It belongs on the Temporary Works Register. The design brief must identify existing flues, vents, windows and escape routes. CDM 2015 Regulation 19 requires practicable steps so that construction work does not leave a structure unstable or in a temporary state of weakness. The same principle applies to the safe operation of permanent services that keep occupants safe.\n\nPractical controls: survey and mark all flues and vents before design; keep them clear or provide an agreed temporary alternative; inspect after erection and after any sheeting is added; record the interface on the register; and stop work if occupants report boiler or ventilation problems.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Scaffolding #OccupiedBuildings #CDM #BS5975 #CarbonMonoxide",
-      "body": [
-        {
-          "h": "What has been reported",
-          "p": "Local Democracy Reporter coverage published on 26 November 2026 describes an emergency callout on or around 3 November 2026 at Finn House, a five-storey occupied residential block on Bevenden Street in Hoxton, Hackney. Scaffolding and sealed plastic sheeting had been erected across boiler flues. Cadent gas emergency engineers attended after a private engineer reported a boiler vibrating severely. They found that the scaffold and sheeting were restricting oxygen intake and ventilation into the flats, raising the risk of carbon monoxide building up. Cadent isolated the gas meters. A Cadent spokesperson confirmed the callout and stated that the scaffolding blocking the flues had made the building “unsafe for residents”. The spokesperson added that the gas meters would remain isolated until the scaffolding is modified or removed and the flue systems can be confirmed as safe and compliant. The works are associated with a rooftop extension. No HSE prosecution has been reported in connection with this incident at the time of writing."
-        },
-        {
-          "h": "Why it matters for contractors",
-          "p": "Scaffolding is temporary works. When it is erected against an occupied building, its design, ties, sheeting, debris netting and any temporary enclosures can affect existing permanent services, ventilation paths, flues, windows, means of escape and occupant safety. Blocking boiler flues creates a foreseeable risk of carbon monoxide accumulation. This is an interface between temporary works and the existing building that must be identified, designed and controlled. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. The same duty to plan, manage and monitor construction work so as not to create risk to persons extends to the safe continued operation of building services that protect occupants. BS 5975-1:2024 expects temporary works to be managed through a formal procedure, with a design brief that captures interfaces, a register, and competent supervision."
-        },
-        {
-          "h": "Practical TWC / TWS control points",
-          "ul": [
-            "Include existing building services (boiler flues, vents, extract ducts, windows used for ventilation or escape) in the temporary works design brief before scaffold design is issued.",
-            "Survey and mark the location of all flues and ventilation terminals on the elevation; do not cover them with boards, sheeting or debris netting without an agreed temporary arrangement.",
-            "Record the scaffold, sheeting and any service interface on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
-            "Inspect after erection and after any subsequent addition of sheeting or netting. Confirm clearances are maintained.",
-            "Brief the site team that reports of boiler malfunction, unusual vibration, or occupant complaints about ventilation or heating must be escalated immediately to the TWC and the principal contractor.",
-            "Where the building remains occupied, coordinate with the building manager and, where gas appliances are affected, ensure any isolation or temporary provision is carried out by a competent person.",
-            "Do not proceed with further temporary works that could worsen the interface until the condition is reviewed and accepted under the project temporary works procedure."
-          ]
-        },
-        {
-          "h": "Sources",
-          "sources": [
-            {
-              "label": "Hackney Citizen, 26 November 2026: Hoxton block’s boilers shut down after builders’ scaffolding blocked gas flues",
-              "url": "https://hackneycitizen.co.uk/2026/11/26/finn-house-hoxton-scaffolding-boiler-flues-gas-emergency/"
-            },
-            {
-              "label": "MyLondon / Local Democracy Reporter, 26 November 2026: Scaffolding blunder on Hackney housing block leads to toxic gas emergency",
-              "url": "https://www.mylondon.news/news/east-london-news/scaffolding-blunder-hackney-housing-block-34960833"
-            },
-            {
-              "label": "HSE: Temporary works",
-              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
-            },
-            {
-              "label": "HSE: Carbon monoxide",
-              "url": "https://www.hse.gov.uk/carbonmonoxide/"
-            }
-          ]
-        },
-        {
-          "h": "Limitations",
-          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named published reports. No cause of any wider incident has been determined. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard."
         }
       ]
     }
