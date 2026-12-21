@@ -1,8 +1,63 @@
 {
-  "updated": "2026-12-18T07:45:00+00:00",
+  "updated": "2026-12-21T19:00:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-21-cross-uk-1589-cavity-wall-emergency-temporary-works",
+      "date": "2026-12-21",
+      "kicker": "CROSS reports",
+      "title": "CROSS-UK 1589: cavity wall close to collapse — emergency remedial works are temporary works",
+      "excerpt": "CROSS-UK Report 1589 (published 11 November 2026) records inspection of a six-storey coastal reinforced-concrete framed building where the outer leaf of a brick cavity wall had displaced outwards by about 60 mm, leaving it without adequate support on the floor slab. The wall was close to collapse. The Reporter specified emergency remedial works to make the area safe. Possible contributing factors include differential movement between the concrete frame and masonry, limited bearing (approximately 50 mm), absence or failure of wall ties, lack of movement joints and wind loading in an exposed location. Contractors engaged for investigation or emergency stabilisation must treat those measures as temporary works under the project procedure.",
+      "tags": [
+        "Cavity wall",
+        "Temporary stability",
+        "Emergency remedial works",
+        "Wall ties",
+        "TWC",
+        "CROSS"
+      ],
+      "linkedinReady": "A CROSS-UK report describes a six-storey coastal building where the outer leaf of a brick cavity wall displaced outwards by about 60 mm and was close to collapse.\n\nPublished on 11 November 2026, Report 1589 records that the outer leaf was supported on only approximately 50 mm of bearing at the floor slabs. The Reporter specified emergency remedial works to make the area safe. There was no evidence of movement in the inner leaf, raising questions about the presence or effectiveness of the wall ties. Differential movement between the concrete frame and the expanding brickwork, limited bearing, possible ineffective ties and wind loading in an exposed location are all identified as possible factors.\n\nAny emergency propping, tying, restraint or access scaffold required to stabilise or investigate a cavity wall that is close to collapse is a temporary works item. It must be identified on the Temporary Works Register, briefed against a design or confirmed standard solution, checked to the required category and controlled by permit before load is applied. Do not treat emergency remedial works as an improvised site response.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #CavityWall #TemporaryStability #TWC #CROSS",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1589, published on 11 November 2026, records a Chartered Structural Engineer’s inspection of a six-storey coastal building comprising a reinforced concrete frame clad with brickwork. The outer leaf of brickwork was found to be supported on approximately 50 mm of bearing at the floor slabs, with slip bricks used to conceal the slab edges. In one location the brickwork had displaced outwards by around 60 mm, leaving it without adequate support from the slab below. The wall was close to collapse and the Reporter specified emergency remedial works to make the area safe. Inside the building there was no evidence of movement of the inner leaf, which may indicate the absence or failure of the wall ties. The Reporter notes that concrete frames tend to shrink after construction while brickwork expands; this differential movement can place the brickwork into compression and lead to bowing or buckling. Recent hot weather may have exacerbated the problem. The building’s history includes previous rebuilding of cavity walls on the south elevation after part of the original walls were reportedly blown outwards during the Great Storm of 1987. The Reporter identifies interrelated concerns about movement joints, wind resistance and wall ties, and recommends reassessment of all cavity walls on the building."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Contractors, principal contractors and Temporary Works Coordinators may be asked to provide access, investigation openings or emergency stabilisation where an existing cavity wall is assessed as close to collapse. Any temporary propping, tying, restraint system, access scaffold or sequential support required to maintain residual stability while the permanent works are investigated or repaired is a temporary works item under BS 5975-1:2024. It must be entered on the Temporary Works Register, designed or selected by a competent person, checked to the appropriate category, permitted and inspected before load is applied. The load path through the existing masonry, the residual capacity of the outer leaf, the condition of any remaining ties and the interaction with the concrete frame must be considered. An improvised or unreviewed emergency response can introduce new risks to workers, residents and the public. CDM 2015 duties apply to the construction work."
+        },
+        {
+          "h": "Practical TWC / TWS control points",
+          "ul": [
+            "Identify any emergency stabilisation, temporary restraint, propping, tying or access scaffold associated with a cavity wall assessed as unstable as a temporary works item on the Temporary Works Register at the earliest opportunity.",
+            "Require a design brief that records the available structural information (drawings, observed displacement, bearing details, known history), the assessed residual risk, the proposed temporary works purpose and duration, load path, residual capacity assumptions, and interfaces with occupied areas or the public.",
+            "Ensure the temporary solution is designed by a competent person and checked to the category required by the project temporary works procedure. Provisional category only — to be confirmed by the TWC. Escalate where consequence of failure is high, the load path is uncertain, or structural information is incomplete.",
+            "Control installation and loading with a permit-to-proceed and permit-to-load that reference the accepted design, the competent person, hold points for confirmation of prop or tie positions and base/head conditions, and the inspection regime.",
+            "Verify on site that temporary works positions, sizes and connections match the accepted design before any load is transferred or before further investigation openings are formed. Confirm that any temporary exclusion or monitoring arrangements are in place.",
+            "Inspect before loading, after installation, and periodically or after any event that could affect the temporary works. Record the inspection. Do not remove or alter temporary restraint without a reviewed sequence.",
+            "Coordinate with the structural engineer responsible for the wall assessment. Do not proceed on the basis of an unreviewed method statement alone."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Report 1589, 11 November 2026: Cavity wall instability caused by restraint and movement issues",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/cavity-wall-instability-caused-restraint-and-movement-issues-1589"
+            },
+            {
+              "label": "CROSS-UK Newsletter 83, December 2026",
+              "url": "https://www.cross-safety.org/sites/default/files/2026-11/CROSS-UK-Newsletter-December-2026.pdf"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. All temporary works must be subject to competent review and acceptance by the TWC and the project temporary works procedure. Facts are drawn from the published CROSS-UK Report 1589. Exact clause references in BS 5975-1:2024 or other standards should be confirmed against the project’s licensed copies. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+        }
+      ]
+    },
     {
       "id": "2026-12-18-bsr-transfer-slab-temporary-propping",
       "date": "2026-12-18",
