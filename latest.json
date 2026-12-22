@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-18T07:45:00+00:00",
-  "count": 105,
+  "updated": "2026-12-22T07:45:00+00:00",
+  "count": 106,
   "latest": [
+    {
+      "id": "2026-12-22-cross-uk-1392-scaffold-design-stability-check",
+      "date": "2026-12-22",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1392: cantilever scaffold design shared on social media raised overturning concerns — global stability and formal design checks still control",
+      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/lack-structural-understanding-scaffold-designer-1392"
+    },
     {
       "id": "2026-12-18-bsr-transfer-slab-temporary-propping",
       "date": "2026-12-18",
@@ -64,13 +71,6 @@
       "kicker": "HSE prosecutions",
       "title": "HSE: Staines Builders fined after carpenter falls through fragile shed roof — planning still required before work starts",
       "source": "https://press.hse.gov.uk/2026/12/09/construction-company-fined-after-worker-falls-through-fragile-roof-2/"
-    },
-    {
-      "id": "2026-12-09-cross-uk-1211-gable-wall-demolition-sequence",
-      "date": "2026-12-09",
-      "kicker": "CROSS-UK",
-      "title": "CROSS-UK 1211: incorrect demolition sequence caused gable wall collapse — competence and sequencing still control temporary stability",
-      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/incorrect-demolition-works-led-gable-wall-collapse-1211"
     }
   ]
 }

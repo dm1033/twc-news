@@ -1,8 +1,64 @@
 {
-  "updated": "2026-12-18T07:45:00+00:00",
+  "updated": "2026-12-22T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-22-cross-uk-1392-scaffold-design-stability-check",
+      "date": "2026-12-22",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1392: cantilever scaffold design shared on social media raised overturning concerns — global stability and formal design checks still control",
+      "excerpt": "CROSS-UK Report 1392, published on 13 November 2026, records a reporter's concern about a freelance scaffold designer's social media post showing a long cantilever slightly longer than its back span. Commenters raised overturning and the possible need for kentledge. CROSS stresses that scaffolding is temporary works, that designs need Category 1, 2 or 3 checks according to complexity, and that social media comments are no substitute for formal design review.",
+      "tags": [
+        "CROSS-UK",
+        "Scaffolding",
+        "Temporary works",
+        "Stability",
+        "Design check",
+        "BS 5975",
+        "TWC"
+      ],
+      "linkedinReady": "CROSS-UK Report 1392 is a useful reminder that scaffolding is temporary works — and that design assurance cannot come from a social media thread.\n\nA reporter raised concerns about a freelance designer's post showing a long cantilever extending from the main scaffold, slightly longer than the back span. Commenters questioned overturning and whether kentledge was needed, and the reporter highlighted the risks of weak grasp of basic principles, over-reliance on computer-aided design, and lone working without a formal checking process.\n\nCROSS-UK's key learning: scaffold designs require proper consideration of strength, stability, loading and conditions of use, with Category 1, 2 or 3 design checks according to complexity. Informal comments from other professionals cannot replace a formal design review or independent check.\n\nFor TWCs and TWSs: is every non-standard scaffold on your register backed by a checked design, with global stability — including overturning — explicitly addressed before a permit to load is issued?\n\nSource: CROSS-UK Safety Report 1392, published 13 November 2026.\n\nEducational briefing only. Not for construction.",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "CROSS-UK Report 1392, published on 13 November 2026, records a reporter's concern about a social media post by a freelance scaffolding designer. The post included a cross-section depicting a long cantilever extending from the main scaffold. The cantilever was slightly longer than the back span, which prompted concerns in the comments about overturning and the need for kentledge. It appeared to the reporter that the designer was using the platform to seek feedback on the design. The reporter highlighted the risks associated with a designer's lack of understanding of basic principles and a possible over-reliance on computer-aided design, and noted that those risks may be exacerbated when inexperienced freelance designers work alone without a formal checking process in place. CROSS records the concern as a question over whether global stability had been addressed correctly, with a possible risk of collapse if it had not. The report does not record a collapse, an injury or a specific site, and the reporter's submission reflects their concerns and opinions rather than a finding about any particular scaffold."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "CROSS-UK's key learning outcomes are direct: scaffolding is temporary works and therefore requires appropriate consideration of strength, stability, loading and the conditions in which it will be used; scaffold designs should be subject to design checks, Category 1, 2 or 3 depending on the complexity of the scaffold, as part of the proper management of temporary works; and informal comments from other professionals cannot replace a formal design review or independent check appropriate to the complexity of the temporary works. A cantilever that out-reaches its back span is exactly the kind of arrangement where overturning, tie forces, kentledge and the load path back into the supporting structure have to be demonstrated by calculation, not assumed from a drawing that looks plausible. HSE guidance makes the same point from the regulatory side: unless a scaffold is assembled to a generally recognised standard configuration, such as NASC TG20 for tube and fitting scaffolds or manufacturers' guidance for system scaffolds, it must be designed by bespoke calculation by a competent person, so that it has adequate strength, rigidity and stability while it is erected, used and dismantled. For principal contractors and Temporary Works Coordinators, the lesson is about assurance routes: a design arriving from a lone freelance designer, however neatly drawn, still needs a design brief, a check category, a checker, and a permit-to-load gate before erection — and a social media thread is none of those."
+        },
+        {
+          "h": "Practical TWC and TWS control points",
+          "ul": [
+            "Treat every non-standard scaffold, including cantilevers, loading bays and bridged or hung arrangements, as a temporary works item on the Temporary Works Register, with a named designer, a design brief and an allocated check category before erection starts.",
+            "Require the design submission to address global stability explicitly: overturning, sliding, tie pattern and tie capacity, kentledge where relied upon, foundation or support conditions, and the load path into any existing structure.",
+            "Confirm the scaffold is either within a generally recognised standard configuration (for example NASC TG20 for tube and fitting, or the system manufacturer's guidance) or supported by bespoke strength and stability calculations from a competent designer.",
+            "Apply Category 1, 2 or 3 design checks according to complexity under the project temporary works procedure, and record the checker and check certificate; do not accept informal peer comment, including social media feedback, as design assurance.",
+            "Check designer competence and supervision arrangements, particularly for lone freelance designers: qualifications, relevant scaffold design experience, professional indemnity position where required by the appointment, and who checks their work.",
+            "Hold the permit to load until the erected scaffold matches the checked design, including cantilever length, back span, kentledge, ties and bracing, and brief the TWS on the critical elements that must not be altered without designer approval.",
+            "Control change: any alteration to cantilever geometry, loading or ties after issue goes back through the designer and checker, not through site improvisation."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "CROSS-UK Safety Report 1392, published 13 November 2026: Lack of structural understanding by freelance scaffold designer",
+              "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/lack-structural-understanding-scaffold-designer-1392"
+            },
+            {
+              "label": "HSE guidance: Scaffolds — design, erection, alteration and dismantling",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/scaffoldinginfo.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. It is drawn from the published CROSS-UK report, which records a reporter's concerns about a design shared on social media; it does not establish that any particular scaffold was unsafe, erected or loaded. All temporary works must be designed, checked, erected, inspected and dismantled by competent people for the specific site conditions, loads and sequence."
+        }
+      ]
+    },
     {
       "id": "2026-12-18-bsr-transfer-slab-temporary-propping",
       "date": "2026-12-18",
@@ -1217,70 +1273,6 @@
         {
           "h": "Limitations",
           "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named NASC publication and related HSE guidance. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-banbury-council-emergency-powers-residual-risk",
-      "date": "2026-11-29",
-      "kicker": "HSE / Council update",
-      "title": "Banbury: council uses emergency powers as residual structural risk persists",
-      "excerpt": "Cherwell District Council has used Section 78 of the Building Act 1984 to secure the partially collapsed building and scaffolding at 2 Cherwell Street, Banbury, after the developer failed to provide an acceptable solution. HSE continues to investigate the 21 October 2026 partial collapse (nine workers on site; two injured). Residual stability, scaffold remediation and public interface remain controlled temporary works under BS 5975-1:2024 and CDM 2015.",
-      "tags": [
-        "HSE",
-        "Temporary works",
-        "Structural stability",
-        "Scaffolding",
-        "Banbury",
-        "BS 5975",
-        "CDM",
-        "Public interface"
-      ],
-      "linkedinReady": "Residual risk after a partial collapse does not wait for the investigation to finish.\n\nOn 21 October 2026 an apartment block under construction on Cherwell Street in Banbury partially collapsed alongside scaffolding. Nine workers were on site; two were taken to hospital. HSE is investigating. By late November, Cherwell District Council inspections had identified a significant risk of further structural failure and further deterioration of the scaffolding. After repeated efforts by HSE to secure an acceptable solution from the developer, the council has now used emergency powers under Section 78 of the Building Act 1984 to carry out urgent safety work, served formal notice on the landowner, and engaged a competent contractor.\n\nThe permanent structure is incomplete and compromised. Any propping, scaffold remediation, controlled dismantling, exclusion zones or public interface measures needed to remove the danger are temporary works. They belong on the Temporary Works Register under BS 5975-1:2024. CDM 2015 Regulation 19 requires practicable steps so that any new or existing structure does not collapse where construction work may leave it in a temporary state of weakness or instability.\n\nFor every contractor the control points remain the same: design brief for the temporary condition, verified load path, competent inspection, permit-to-use, and a live register that covers residual risk after an event as well as planned work. Do not allow unauthorised alterations while residual risk remains.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Banbury #StructuralStability #Scaffolding #BS5975 #CDM",
-      "body": [
-        {
-          "h": "What has been reported",
-          "p": "On 21 October 2026 an apartment block under construction at 2 Cherwell Street, Banbury, partially collapsed alongside scaffolding. Thames Valley Police reported nine workers on site; two were taken to hospital. HSE launched an investigation and has been providing advice to the contractor responsible for making the site safe. Subsequent Cherwell District Council inspections identified a significant risk of further structural failure and further deterioration of the collapsed scaffolding. The road has been closed or partially closed for public safety. On or around 27–28 November 2026 the council exercised powers under Section 78 of the Building Act 1984 to carry out urgent safety work, served formal notice on the landowner, and identified a suitably qualified and competent contractor to undertake the works after the developer had not provided an acceptable solution. HSE investigation into the cause remains ongoing; no cause has been published."
-        },
-        {
-          "h": "Why it matters for contractors",
-          "p": "A partial collapse of a building under construction with associated scaffolding leaves a residual structural risk that must be controlled whether or not the principal contractor has yet delivered an acceptable make-safe solution. The permanent structure is incomplete and compromised. Any temporary supports, propping, scaffold remediation, controlled dismantling, exclusion zones or public interface measures required to remove the danger and prevent further injury are temporary works. They fall under the project temporary works procedure and BS 5975-1:2024. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. Residual risk after an incident is not exempt from those controls, and public interface measures form part of the temporary works system until the site is made safe."
-        },
-        {
-          "h": "Practical TWC / TWS control points",
-          "ul": [
-            "Treat residual stability measures after any partial collapse, scaffold remediation, propping of compromised structure, and associated exclusion or public protection as temporary works items on the Temporary Works Register. Provisional category only — to be confirmed under the project procedure.",
-            "Require a design brief for any temporary condition created by the incident or by the works to make the site safe. Confirm the load path is verified before loading or further alteration.",
-            "Ensure competent inspection of remaining scaffold, temporary supports and the interface with the permanent structure before any permit-to-use or further work. Re-inspect after adverse weather or any further movement.",
-            "Control the sequence for making safe, dismantling or remediation so that temporary conditions are assessed and communicated between permanent works and temporary works designers.",
-            "Maintain exclusion zones and public interface controls until residual risk is reduced. Falling debris and further structural failure remain foreseeable until the site is made safe.",
-            "Do not allow unauthorised alterations or striking of temporary works. While HSE investigation continues, the project temporary works procedure still governs day-to-day control on site."
-          ]
-        },
-        {
-          "h": "Sources",
-          "sources": [
-            {
-              "label": "Banbury Guardian: ‘Enough is enough’: Council uses emergency powers to secure collapsed Banbury building (28 November 2026)",
-              "url": "https://www.banburyguardian.co.uk/news/council-secures-collapsed-banbury-building-9380040"
-            },
-            {
-              "label": "Cherwell District Council: Cherwell Street road works – latest update (Section 78 Building Act 1984)",
-              "url": "https://www.cherwell.gov.uk/info/40/building-control/1426/cherwell-street-road-works"
-            },
-            {
-              "label": "BBC News: HSE ‘working urgently’ on Banbury building site collapse clean-up (20 November 2026)",
-              "url": "https://www.bbc.co.uk/news/articles/cwx2ek5my4meo"
-            },
-            {
-              "label": "HSE: Temporary works",
-              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
-            }
-          ]
-        },
-        {
-          "h": "Limitations",
-          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named published reports. No cause of the partial collapse has been determined. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard."
         }
       ]
     }
