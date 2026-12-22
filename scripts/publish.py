@@ -1292,9 +1292,28 @@ def london_today(now: datetime | None = None) -> str:
     return now.astimezone(LONDON).date().isoformat()
 
 
+def check_day(now: datetime | None = None) -> str:
+    """The London day the daily check should judge.
+
+    The check is scheduled for 21:30 UTC, after the evening publisher, but
+    GitHub can delay a scheduled run past midnight (it ran at 02:49 UTC on
+    22 December 2026 and failed that day before its publisher was due).
+    A run in the small hours therefore judges the previous London day,
+    whose publisher has had its chance, instead of the new day.
+    """
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    london = now.astimezone(LONDON)
+    day = london.date()
+    if london.hour < 12:
+        day = date.fromordinal(day.toordinal() - 1)
+    return day.isoformat()
+
+
 def today_check(root: Path, day: str | None = None) -> tuple[int, str]:
     """Exit code and annotation: is a briefing dated `day` in latest.json?"""
-    day = day or london_today()
+    day = day or check_day()
     latest = json.loads((root / "latest.json").read_text(encoding="utf-8"))
     entries = latest.get("latest") or []
     found = [entry["id"] for entry in entries if entry.get("date") == day]

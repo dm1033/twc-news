@@ -480,6 +480,16 @@ class TodayCheckTests(unittest.TestCase):
         # 23:30 UTC on 1 December is still 1 December in London (GMT).
         self.assertEqual(publish.london_today(datetime(2026, 12, 1, 23, 30, tzinfo=timezone.utc)), "2026-12-01")
 
+    def test_a_run_delayed_past_midnight_judges_the_previous_day(self):
+        from datetime import datetime, timezone
+        # Scheduled 21:30 UTC on 21 Dec, delayed to 02:49 UTC on 22 Dec:
+        # judge 21 Dec, whose publisher was due, not 22 Dec.
+        self.assertEqual(publish.check_day(datetime(2026, 12, 22, 2, 49, tzinfo=timezone.utc)), "2026-12-21")
+        # The normal evening run judges the same London day.
+        self.assertEqual(publish.check_day(datetime(2026, 12, 21, 21, 30, tzinfo=timezone.utc)), "2026-12-21")
+        # Summer: 21:30 UTC is 22:30 BST, still the same London day.
+        self.assertEqual(publish.check_day(datetime(2026, 7, 1, 21, 30, tzinfo=timezone.utc)), "2026-07-01")
+
     def test_the_command_line_exit_code_is_the_verdict(self):
         ok = subprocess.run(
             [sys.executable, str(ROOT / "scripts" / "publish.py"), "--root", str(self.tmp), "today-check",

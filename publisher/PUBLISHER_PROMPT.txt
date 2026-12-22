@@ -107,3 +107,32 @@ be the first entry. If it is not, report that and stop. Do not push again.
 
 A file that is not a complete briefing is removed automatically, the feed is
 put back, and nothing new appears on the site.
+
+
+PRE-FLIGHT CHECK — DO THIS BEFORE EVERY PUSH (added 22 December 2026)
+
+On 19 and 20 December 2026 the publisher pushed placeholder text into
+feed.json and both briefings were lost. On 21 December it wrote the briefing
+into feed.json instead of incoming/, repeated a story from 23 November, and
+left a source without a label. Nothing was published for three days. Before
+pushing, check every line below. If any line fails, stop and report; do not
+push.
+
+[ ] The commit adds exactly ONE new file and changes nothing else.
+[ ] That file is incoming/<id>.json (or posts/<id>.json). It is not
+    feed.json, archive/feed.json or latest.json, in any repository.
+[ ] The file content is the complete briefing JSON object, written out in
+    full — no placeholder, no note, no file path, no promise to follow.
+[ ] The object has exactly the eight keys: id, date, kicker, title,
+    excerpt, tags, linkedinReady, body. No other keys anywhere.
+[ ] id starts with today's Europe/London date; date matches it; the file
+    name is <id>.json.
+[ ] Every entry in a sources list has both a label and an https url.
+[ ] latest.json was read first: no briefing dated today, and neither the
+    first source URL nor the id slug repeats a briefing from the last
+    30 days.
+[ ] Body text is at least 800 characters of real briefing.
+
+After pushing, wait about a minute and read latest.json again. The new id
+must be the first entry. If it is not, report that and stop — do not push
+again, and never retry with placeholder or shorter content.
