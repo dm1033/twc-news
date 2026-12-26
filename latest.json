@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-22T07:45:00+00:00",
-  "count": 106,
+  "updated": "2026-12-26T07:45:00+00:00",
+  "count": 107,
   "latest": [
+    {
+      "id": "2026-12-26-united-utilities-defective-grate-fall",
+      "date": "2026-12-26",
+      "kicker": "HSE prosecutions",
+      "title": "United Utilities fined £600,000 after contractor fell through defective grate known for 10 months",
+      "source": "https://press.hse.gov.uk/2026/12/23/united-utilities-fined-600000-after-man-fell-into-storage-tank-and-raised-alarm-with-smart-watch/"
+    },
     {
       "id": "2026-12-22-cross-uk-1392-scaffold-design-stability-check",
       "date": "2026-12-22",
@@ -64,13 +71,6 @@
       "kicker": "HSE prosecutions",
       "title": "HSE: Ember Energy fined £134,000 after apprentice falls through fragile fibre-cement rooflight during solar installation",
       "source": "https://press.hse.gov.uk/2026/12/10/solar-company-fined-after-apprentice-robbed-of-his-future-following-devastating-fall/"
-    },
-    {
-      "id": "2026-12-10-hse-staines-builders-fragile-roof",
-      "date": "2026-12-10",
-      "kicker": "HSE prosecutions",
-      "title": "HSE: Staines Builders fined after carpenter falls through fragile shed roof — planning still required before work starts",
-      "source": "https://press.hse.gov.uk/2026/12/09/construction-company-fined-after-worker-falls-through-fragile-roof-2/"
     }
   ]
 }

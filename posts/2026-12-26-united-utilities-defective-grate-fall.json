@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-26-united-utilities-defective-grate-fall",
+  "date": "2026-12-26",
+  "kicker": "HSE prosecutions",
+  "title": "United Utilities fined £600,000 after contractor fell through defective grate known for 10 months",
+  "excerpt": "United Utilities Water Limited was fined £600,000 at Warrington Magistrates’ Court on 22 December 2026 after a contractor fell approximately 13 feet through a defective metal grate into an empty storage tank at its Widnes wastewater treatment works on 20 September 2024. The HSE found the company had known about missing securing clips since December 2023, identified the defect in subsequent checks, but failed to complete the repair or cordon off the area. The case underlines the need for robust inspection, isolation and repair of access walkways and grates that function as temporary or permanent working platforms.",
+  "tags": [
+    "HSE",
+    "Working platforms",
+    "Inspections",
+    "Access",
+    "CDM 2015",
+    "Utilities"
+  ],
+  "linkedinReady": "United Utilities has been fined £600,000 after a contractor fell through a defective grate that the company had known about for 10 months.\n\nOn 20 September 2024, Wayne Tideswell, 62, was working as part of a team cleaning wastewater storage tanks at the Widnes site. During a break he walked along a metal grated walkway. The grate sections should have been secured by clips at each corner. He stepped onto a defective section, fell approximately 13 feet onto the concrete floor of an empty tank, and managed to raise the alarm using his smart watch.\n\nHSE found a work order had been raised in December 2023 to replace missing clips. The defect was noted again in January and March 2024 checks. There was no evidence the repair was completed, no further quarterly checks before the incident, and the damaged area was not cordoned off.\n\nFor TWCs, TWSs and site teams: metal walkways, grates and temporary access platforms are temporary works items when they carry people or plant. They require inspection, isolation of defects, and a permit-to-use or load process under the project temporary works procedure. Knowing about a defect and not acting is a management failure.\n\nSource: HSE press release, 23 December 2026.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #WorkingPlatforms #Inspections #TWC",
+  "body": [
+    {
+      "h": "What happened",
+      "p": "United Utilities Water Limited pleaded guilty to a single breach of Section 3(1) of the Health and Safety at Work etc. Act 1974 and was fined £600,000 plus £8,472 costs at Warrington Magistrates’ Court on 22 December 2026. On 20 September 2024, Wayne Tideswell, a 62-year-old contractor, fell approximately 13 feet through a defective metal grate into an empty storage tank at the company’s wastewater treatment works in Widnes. He was part of a three-person team contracted to clean tanks. During a break he walked along a metal walkway made of rectangular grated sections that should have been secured by a clip in each corner. He sustained multiple injuries but used some of the fallen grating to climb high enough to raise the alarm with his smart watch. The HSE investigation found a procedure existed to check the gratings every three months and to cordon off damaged areas while raising a work order for repair. A work order had been raised in December 2023 to replace clips on gratings in the area. The missing clips were also identified in checks in January and March 2024. There was no evidence the repair had been completed, no evidence of further quarterly checks before the incident, and the damaged area was not cordoned off at the time of the fall."
+    },
+    {
+      "h": "Why it matters for contractors",
+      "p": "Metal grates, walkways and access platforms are common on utility, process and construction sites. Where they support people or plant they form part of the temporary works system or interface with it, even if they are site-owned permanent access. CDM 2015 and the Work at Height Regulations 2005 require suitable and sufficient measures to prevent falls through openings or defective surfaces. BS 5975-1:2024 requires temporary works to be identified, designed or selected, checked, permitted and inspected. A known defect that is not isolated and repaired is a failure of inspection, change control and permit-to-use discipline. The same pattern appears in temporary platform and scaffold cases: an inspection form is completed, but it does not verify that the structure has a design basis and is fit for use. For principal contractors and Temporary Works Coordinators the lesson is that access routes used by workers must be treated as temporary works items on the register when their condition can change, and defects must trigger immediate isolation, not a deferred work order."
+    },
+    {
+      "h": "Practical TWC and TWS control points",
+      "ul": [
+        "Identify metal walkways, grates, temporary access platforms and similar surfaces that carry people or plant as temporary works items on the Temporary Works Register where their condition is not guaranteed by the permanent works design.",
+        "Require a design brief or selection record for any temporary access platform or working platform, including load capacity, support conditions, securing details (clips, fixings, edges) and inspection frequency.",
+        "Inspect before first use and at regular intervals (and after any event that could affect integrity). Record the inspection. A completed form that does not identify missing clips or insecure grates is not a competent inspection.",
+        "Isolate defective sections immediately: cordon off, lock out or physically prevent access. Do not rely on a work order alone while the area remains open to workers.",
+        "Hold a permit-to-use or permit-to-load until the platform matches the accepted arrangement and all securing devices are confirmed in place by a competent person.",
+        "Control change and maintenance: any alteration, removal of clips or temporary propping of a grate returns through the Temporary Works Coordinator and designer if required. Do not allow site teams to improvise repairs without review.",
+        "Brief the Temporary Works Supervisor and users on the critical elements that must not be altered and on the action required if a defect is found (stop, isolate, report)."
+      ]
+    },
+    {
+      "h": "Sources",
+      "sources": [
+        {
+          "label": "HSE press release, 23 December 2026: United Utilities fined £600,000 after man fell into storage tank and raised alarm with smart watch",
+          "url": "https://press.hse.gov.uk/2026/12/23/united-utilities-fined-600000-after-man-fell-into-storage-tank-and-raised-alarm-with-smart-watch/"
+        },
+        {
+          "label": "HSE guidance: Working at height",
+          "url": "https://www.hse.gov.uk/work-at-height/index.htm"
+        }
+      ]
+    },
+    {
+      "h": "Limitations",
+      "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. It is drawn from the published HSE press release. All temporary works and access platforms must be designed or selected, checked, erected or installed, inspected and maintained by competent people for the specific site conditions, loads and sequence. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+    }
+  ]
+}
