@@ -1,8 +1,128 @@
 {
-  "updated": "2026-12-22T07:45:00+00:00",
+  "updated": "2026-12-26T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-26-united-utilities-defective-grate-fall",
+      "date": "2026-12-26",
+      "kicker": "HSE prosecutions",
+      "title": "United Utilities fined £600,000 after contractor fell through defective grate known for 10 months",
+      "excerpt": "United Utilities Water Limited was fined £600,000 at Warrington Magistrates’ Court on 22 December 2026 after a contractor fell approximately 13 feet through a defective metal grate into an empty storage tank at its Widnes wastewater treatment works on 20 September 2024. The HSE found the company had known about missing securing clips since December 2023, identified the defect in subsequent checks, but failed to complete the repair or cordon off the area. The case underlines the need for robust inspection, isolation and repair of access walkways and grates that function as temporary or permanent working platforms.",
+      "tags": [
+        "HSE",
+        "Working platforms",
+        "Inspections",
+        "Access",
+        "CDM 2015",
+        "Utilities"
+      ],
+      "linkedinReady": "United Utilities has been fined £600,000 after a contractor fell through a defective grate that the company had known about for 10 months.\n\nOn 20 September 2024, Wayne Tideswell, 62, was working as part of a team cleaning wastewater storage tanks at the Widnes site. During a break he walked along a metal grated walkway. The grate sections should have been secured by clips at each corner. He stepped onto a defective section, fell approximately 13 feet onto the concrete floor of an empty tank, and managed to raise the alarm using his smart watch.\n\nHSE found a work order had been raised in December 2023 to replace missing clips. The defect was noted again in January and March 2024 checks. There was no evidence the repair was completed, no further quarterly checks before the incident, and the damaged area was not cordoned off.\n\nFor TWCs, TWSs and site teams: metal walkways, grates and temporary access platforms are temporary works items when they carry people or plant. They require inspection, isolation of defects, and a permit-to-use or load process under the project temporary works procedure. Knowing about a defect and not acting is a management failure.\n\nSource: HSE press release, 23 December 2026.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #WorkingPlatforms #Inspections #TWC",
+      "body": [
+        {
+          "h": "What happened",
+          "p": "United Utilities Water Limited pleaded guilty to a single breach of Section 3(1) of the Health and Safety at Work etc. Act 1974 and was fined £600,000 plus £8,472 costs at Warrington Magistrates’ Court on 22 December 2026. On 20 September 2024, Wayne Tideswell, a 62-year-old contractor, fell approximately 13 feet through a defective metal grate into an empty storage tank at the company’s wastewater treatment works in Widnes. He was part of a three-person team contracted to clean tanks. During a break he walked along a metal walkway made of rectangular grated sections that should have been secured by a clip in each corner. He sustained multiple injuries but used some of the fallen grating to climb high enough to raise the alarm with his smart watch. The HSE investigation found a procedure existed to check the gratings every three months and to cordon off damaged areas while raising a work order for repair. A work order had been raised in December 2023 to replace clips on gratings in the area. The missing clips were also identified in checks in January and March 2024. There was no evidence the repair had been completed, no evidence of further quarterly checks before the incident, and the damaged area was not cordoned off at the time of the fall."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Metal grates, walkways and access platforms are common on utility, process and construction sites. Where they support people or plant they form part of the temporary works system or interface with it, even if they are site-owned permanent access. CDM 2015 and the Work at Height Regulations 2005 require suitable and sufficient measures to prevent falls through openings or defective surfaces. BS 5975-1:2024 requires temporary works to be identified, designed or selected, checked, permitted and inspected. A known defect that is not isolated and repaired is a failure of inspection, change control and permit-to-use discipline. The same pattern appears in temporary platform and scaffold cases: an inspection form is completed, but it does not verify that the structure has a design basis and is fit for use. For principal contractors and Temporary Works Coordinators the lesson is that access routes used by workers must be treated as temporary works items on the register when their condition can change, and defects must trigger immediate isolation, not a deferred work order."
+        },
+        {
+          "h": "Practical TWC and TWS control points",
+          "ul": [
+            "Identify metal walkways, grates, temporary access platforms and similar surfaces that carry people or plant as temporary works items on the Temporary Works Register where their condition is not guaranteed by the permanent works design.",
+            "Require a design brief or selection record for any temporary access platform or working platform, including load capacity, support conditions, securing details (clips, fixings, edges) and inspection frequency.",
+            "Inspect before first use and at regular intervals (and after any event that could affect integrity). Record the inspection. A completed form that does not identify missing clips or insecure grates is not a competent inspection.",
+            "Isolate defective sections immediately: cordon off, lock out or physically prevent access. Do not rely on a work order alone while the area remains open to workers.",
+            "Hold a permit-to-use or permit-to-load until the platform matches the accepted arrangement and all securing devices are confirmed in place by a competent person.",
+            "Control change and maintenance: any alteration, removal of clips or temporary propping of a grate returns through the Temporary Works Coordinator and designer if required. Do not allow site teams to improvise repairs without review.",
+            "Brief the Temporary Works Supervisor and users on the critical elements that must not be altered and on the action required if a defect is found (stop, isolate, report)."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE press release, 23 December 2026: United Utilities fined £600,000 after man fell into storage tank and raised alarm with smart watch",
+              "url": "https://press.hse.gov.uk/2026/12/23/united-utilities-fined-600000-after-man-fell-into-storage-tank-and-raised-alarm-with-smart-watch/"
+            },
+            {
+              "label": "HSE guidance: Working at height",
+              "url": "https://www.hse.gov.uk/work-at-height/index.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. It is drawn from the published HSE press release. All temporary works and access platforms must be designed or selected, checked, erected or installed, inspected and maintained by competent people for the specific site conditions, loads and sequence. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-isleworth-demolition-wall-hoarding-collapse",
+      "date": "2026-12-23",
+      "kicker": "HSE Prosecution",
+      "title": "Isleworth demolition: three companies fined after public injured by collapsing wall and hoarding — sequence, temporary stability and boundary protection still control",
+      "excerpt": "HSE reports that three companies were fined a combined six-figure sum after a member of the public was knocked unconscious when a partially demolished wall and adjoining site hoarding collapsed onto a busy high street pavement in Isleworth on 12 June 2024. The investigation found significant failings in the planning and execution of the demolition. Contractors must plan demolition sequences so that temporary stability is maintained and the public side of the boundary is protected.",
+      "tags": [
+        "HSE",
+        "Demolition",
+        "Temporary works",
+        "Hoarding",
+        "Structural stability",
+        "CDM 2015",
+        "TWC",
+        "Public protection"
+      ],
+      "linkedinReady": "Three companies have been fined a combined six-figure sum after a partially demolished wall and adjoining site hoarding collapsed onto a busy pavement in Isleworth, knocking a member of the public unconscious.\n\nThe incident occurred on London Road on 12 June 2024 while a large excavator was operating nearby. CCTV captured the collapse, which sent debris beyond the site boundary. At Westminster Magistrates’ Court on 15 December 2026 the client (Isleworth TW7 Ltd) pleaded guilty to a breach of CDM 2015 Regulation 4(1) and was fined £36,180; the principal contractor (Hollyhill Solutions Ltd) pleaded guilty to Regulation 13(1) and was fined £67,000; and the contractor (NTK Formwork Ltd) pleaded guilty to a contractor duty linked to Regulation 20(1) and was fined £75,000.\n\nHSE’s investigation found multiple significant failings in the planning and execution of the demolition. The key learning for contractors is familiar but still too often missed: demolition is temporary works. An incomplete wall, an adjoining wall, and the hoarding that forms the public boundary all have temporary load paths and stability conditions that must be designed, sequenced, supervised and inspected. A method statement that is not followed, or a sequence that removes support before the remaining structure can stand, produces exactly the uncontrolled collapse that CDM 2015 Regulation 20 is written to prevent.\n\nFor TWCs and TWSs: is the demolition sequence on the Temporary Works Register? Has the temporary stability of remaining elements and the capacity of the hoarding been assessed for the loads that can arise during the work (including plant vibration or impact)? Is the permit-to-proceed and any permit-to-load held until the erected temporary works match the checked design, and is the public side of the boundary protected until the risk is removed?\n\nSource: HSE press release, 16 December 2026.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html",
+      "body": [
+        {
+          "h": "What was reported",
+          "p": "On 12 June 2024 a partially demolished wall collapsed on London Road, Isleworth, while a large excavator was operating nearby. The collapse brought down an adjoining wall and the site hoarding, sending debris beyond the site boundary onto a busy high street pavement and knocking a member of the public unconscious. CCTV from an adjacent site recorded the event. An HSE investigation found multiple significant failings in the planning and execution of the demolition of a commercial building being cleared for a mixed-use development. At Westminster Magistrates’ Court on 15 December 2026 three companies pleaded guilty to breaches of the Construction (Design and Management) Regulations 2015. Isleworth TW7 Ltd of College Road, Harrow (client) was fined £36,180 plus £3,995 costs for a breach of Regulation 4(1). Hollyhill Solutions Ltd of College Road, Harrow (principal contractor) was fined £67,000 plus £4,055 costs for a breach of Regulation 13(1). NTK Formwork Ltd of Bay Road, Bracknell (contractor) was fined £75,000 plus £13,867 costs for a breach of Regulation 16(2) by virtue of Regulation 20(1). The combined fines totalled £178,180 excluding costs."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "CDM 2015 Regulation 20 requires that demolition or dismantling is planned and carried out so as to prevent danger, and that the arrangements are recorded in writing before work starts. HSE guidance on structural stability during alteration, demolition and dismantling emphasises that the work must be sequenced so that temporary stability is maintained, that temporary supports are provided where needed, and that the public are protected. The hoarding that forms the site boundary is itself a temporary works item when it is required to resist loads from the demolition process or to protect the public. An incomplete wall that is left standing while plant operates nearby has a temporary load path that must be verified. The prosecution shows that failures at the interfaces between the client’s arrangements, the principal contractor’s planning and monitoring, and the contractor’s execution of the sequence can result in an uncontrolled collapse that reaches the public side of the boundary. BS 5975-1:2024 provides the procedural framework for identifying these temporary conditions on the Temporary Works Register, briefing them, designing or configuring them, checking them, and controlling loading and change."
+        },
+        {
+          "h": "Practical TWC and TWS control points",
+          "ul": [
+            "Identify demolition sequences, temporary supports to remaining walls or structures, and site hoarding (including any that must resist plant impact, vibration or debris loads) as temporary works items on the Temporary Works Register before work starts.",
+            "Require a design brief that records the existing structure’s condition and load paths, the proposed demolition sequence, the temporary loads and restraints, the public interface, and the residual stability of any elements left standing.",
+            "Ensure the temporary works (supports, props, hoarding, exclusion zones) are designed or selected by a competent person and checked to the category required by the project procedure. Provisional category only — to be confirmed by the TWC.",
+            "Confirm that the written demolition arrangements required by CDM 2015 Regulation 20 are in place, that trained operatives will work under competent supervision, and that the method statement and sequence will be followed.",
+            "Hold the permit to proceed (and any permit to load temporary supports or hoarding) until the erected temporary works match the accepted design and the public side of the boundary is protected.",
+            "Inspect before loading or demolition starts, after any event that could affect stability (including plant movement close to remaining walls), and periodically. Do not remove temporary supports or alter the sequence without a reviewed change.",
+            "Coordinate with the client and principal contractor so that structural information is available and the temporary works interfaces with permanent or residual structure are understood."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "HSE press release: Three companies fined after member of public injured by collapsing demolition site hoarding (16 December 2026)",
+              "url": "https://press.hse.gov.uk/2026/12/16/three-companies-fined-after-member-of-public-injured-by-collapsing-demolition-site-hoarding/"
+            },
+            {
+              "label": "HSE guidance: Structural stability during alteration, demolition and dismantling",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/buildings.htm"
+            },
+            {
+              "label": "HSE guidance: Demolition",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/demolition.htm"
+            },
+            {
+              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+              "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. It is drawn from the published HSE press release and related guidance. It does not establish the full technical details of the temporary works that were or were not in place on the site. All temporary works must be designed, checked, erected, inspected and dismantled by competent people for the specific site conditions, loads and sequence."
+        }
+      ]
+    },
     {
       "id": "2026-12-22-cross-uk-1392-scaffold-design-stability-check",
       "date": "2026-12-22",
@@ -1143,136 +1263,6 @@
         {
           "h": "Limitations",
           "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named HSE / CPS / Thames Valley Police press release. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site. Criminal proceedings are active; nothing in this briefing should be read as commentary on the merits of the charges."
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-ross-shire-telehandler-ground-conditions",
-      "date": "2026-12-01",
-      "kicker": "HSE prosecutions",
-      "title": "Telehandler tips on loch bed: £300k fine for inadequate lifting plan and ground conditions",
-      "excerpt": "HSE fined Ross-shire Engineering Limited £300,000 after a telehandler tipped forward when a stabiliser slipped from a ~250 mm ledge in the bed of Loch Glass during removal of a temporary water pump pontoon. The lifting plan was basic, prepared by an untrained site manager, treated the operation as a non-crane lift, and failed to address the uneven loch bed or control the position of the slinger. Ground conditions for plant stabilisers are a temporary works interface.",
-      "tags": [
-        "HSE",
-        "Telehandler",
-        "Lifting",
-        "Ground conditions",
-        "Temporary works",
-        "LOLER",
-        "Working platforms"
-      ],
-      "linkedinReady": "A telehandler stabiliser slipped from a ledge in a loch bed and the machine tipped forward, pinning a worker to a pontoon.\n\nOn 25 October 2023 Ross Gluyas, site supervisor for Pontoonworks Ltd, was attaching a sling to an anchor weight on a temporary pump pontoon at Loch Glass. Ross-shire Engineering Limited, the principal contractor, had elected to use a telehandler because a crane could not get close enough. The stabiliser slipped off a ledge later measured at about 250 mm. The machine tipped; its carriage and forks fell onto Mr Gluyas, who suffered fractures to his lower back and sacrum. He continues to report pain and difficulty walking and sleeping.\n\nHSE found the lifting plan was basic and generic. It identified ground conditions as a possible risk but did not specify the action required. It was prepared by a site manager who had not been trained to prepare lifting plans and was not shared with the pontoon contractor. After the incident a crane was used for the second pontoon.\n\nFor temporary works this is the classic plant-support interface. Soft, sloping or uneven ground under stabilisers or outriggers is not a minor operational detail; it is a temporary works item. The design brief (or lifting plan) must state the required bearing capacity, any mats or platforms needed, and the inspection before the lift. Record it on the Temporary Works Register. Provisional category only — to be confirmed under the project temporary works procedure. Do not proceed until the support surface has been verified for the loads and geometry of the planned operation.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Telehandler #GroundConditions #LOLER #BS5975 #WorkingPlatforms",
-      "body": [
-        {
-          "h": "What happened",
-          "p": "On 25 October 2023 a telehandler operated by Ross-shire Engineering Limited tipped forward while removing anchor weights from a temporary water-pump pontoon on Loch Glass near Evanton, Ross-shire. The front stabilisers had been positioned on the loch bed. A stabiliser slipped from a ledge later measured at approximately 250 mm. The machine tipped; its carriage and forks fell onto Ross Gluyas (then 37), a site supervisor employed by Pontoonworks Ltd who was kneeling on the pontoon attaching a sling. He suffered fractures to his lower back and sacrum and continues to report pain and difficulty walking and sleeping. Scottish Water had installed the temporary pump during drought conditions. Ross-shire Engineering was the principal contractor for removal and had contracted Pontoonworks to dismantle the pontoon. A crane could not be positioned close enough, so a telehandler was used. After the incident, at HSE request, a crane was used for a second pontoon."
-        },
-        {
-          "h": "Why it matters for contractors",
-          "p": "Ground conditions under plant stabilisers, outriggers or tracks are a temporary works interface. Soft, sloping, uneven or submerged ground can cause a machine to tip even when the lifting plan appears adequate on paper. HSE found that the lifting operation had not been properly planned. It was treated as a non-crane lift; the plan was basic and generic; it identified ground conditions as a possible risk but did not specify the action required; it failed to consider the uneven loch bed; it was prepared by a site manager who had not been trained to prepare lifting plans; and it was not shared with the pontoon contractor. The system of work also placed the slinger close to the forks. LOLER Regulation 8(1) requires that lifting operations are properly planned by a competent person, appropriately supervised and carried out in a safe manner. Where the support surface for the plant itself must be prepared, assessed or strengthened, that surface is temporary works under BS 5975-1:2024 and must be controlled through the project temporary works procedure. CDM 2015 duties to plan, manage and monitor so as not to create risk apply to the interface."
-        },
-        {
-          "h": "Practical TWC / TWS control points",
-          "ul": [
-            "Treat the support surface for any telehandler, crane, MEWP or other plant that relies on stabilisers, outriggers or tracks as a temporary works item when ground conditions are soft, sloping, uneven, variable or otherwise uncertain. Record it on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
-            "Require a design brief (or equivalent within the lifting plan) that states plant mass, reaction loads, required bearing capacity, any mats, plates or platforms needed, and the inspection criteria before the operation starts.",
-            "Confirm that the person preparing the lifting plan is competent to do so and that the plan is communicated to every person involved, including subcontractors working on or near the plant.",
-            "Inspect the support surface immediately before the lift and after any change in position, water level, weather or loading. Do not rely on a generic risk identification that does not specify the control.",
-            "Where a standard granular working platform or proprietary mat system is required, follow the manufacturer’s data and the project temporary works procedure (see TWf2024:03 for granular platforms).",
-            "Stop the operation if the actual ground geometry or strength differs from the plan. Reassess before proceeding. A change in position that places stabilisers on an unassessed ledge or soft spot is a change that must be controlled.",
-            "Keep the slinger / banksman clear of the danger zone under the carriage or forks. Slinging over the forks is not acceptable practice."
-          ]
-        },
-        {
-          "h": "Sources",
-          "sources": [
-            {
-              "label": "HSE Media Centre: Engineering firm fined £300,000 after worker seriously injured by toppling telehandler at Highland loch (30 November 2026)",
-              "url": "https://press.hse.gov.uk/2026/11/30/engineering-firm-fined-300000-after-worker-seriously-injured-by-toppling-telehandler-at-highland-loch/"
-            },
-            {
-              "label": "CPA / industry: Safe Use of Telehandlers in Construction (referenced by HSE)",
-              "url": "https://cpa.uk.net/document/safe-use-of-telehandlers-second-revision/"
-            },
-            {
-              "label": "HSE: Temporary works",
-              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
-            },
-            {
-              "label": "TWf2024:03 Working Platforms – Design and construction of granular working platforms for construction plant",
-              "url": "https://www.twforum.org.uk/"
-            }
-          ]
-        },
-        {
-          "h": "Limitations",
-          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named HSE press release. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-nasc-sg21-sheeting-flues-confined-spaces",
-      "date": "2026-11-30",
-      "kicker": "Guidance / NASC",
-      "title": "NASC SG21:26: sheeting and encapsulation can create confined-space and flue risks",
-      "excerpt": "NASC published SG21:26 on 26 November 2026, updating guidance on planning and work in or around confined spaces for scaffolding contractors. Key points include that sheeting, encapsulation or temporary roofs can restrict ventilation or allow flue gases to discharge into an enclosed scaffold, creating carbon monoxide risks even without entry. Contractors must identify gas, oil, biomass or solid-fuel flues before installing sheeting and agree controls with the client. This is temporary works interface control under BS 5975-1:2024.",
-      "tags": [
-        "NASC",
-        "SG21",
-        "Scaffolding",
-        "Confined spaces",
-        "Sheeting",
-        "Flues",
-        "Temporary works",
-        "BS 5975"
-      ],
-      "linkedinReady": "Sheeting a scaffold can turn a routine access structure into a confined-space or flue-obstruction risk.\n\nOn 26 November 2026 NASC published SG21:26, its updated guidance on Safe Planning and Work in Confined Spaces. The note is clear: scaffolding contractors do not always enter confined spaces. They can work next to them, erect scaffolds over them, affect ventilation without entering, or create one themselves through encapsulation with sheeting.\n\nBefore installing scaffold sheeting, encapsulation or temporary roofs, the guidance requires contractors to identify any gas, oil, biomass or solid-fuel appliance flues serving the building. Restricting natural ventilation or discharging flue gases into an enclosed scaffold can cause a dangerous build-up of carbon monoxide or other combustion products. Suitable controls must be agreed with the client before encapsulation is completed.\n\nThis is temporary works. The design brief for any sheeted or encapsulated scaffold against an occupied or occupied-adjacent building must capture existing flues, vents and ventilation paths. Record the item and the interface on the Temporary Works Register. Provisional category only — to be confirmed under the project temporary works procedure. Inspect after erection and after any sheeting is added. Where a building remains occupied, coordinate with the building manager and stop if occupant reports of boiler problems or ventilation issues arise.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #NASC #SG21 #Scaffolding #ConfinedSpaces #BS5975 #CDM",
-      "body": [
-        {
-          "h": "What has been published",
-          "p": "NASC published SG21:26 Safe Planning and Work in Confined Spaces on 26 November 2026. The guidance provides practical information for scaffolding contractors on the planning, erection, alteration and dismantling of scaffolds in or around confined spaces. It applies to commercial, industrial and offshore scaffolding operations. Five key messages emphasise that confined spaces are inherently dangerous, that the hierarchy of controls should be applied at planning and design (avoid entry if possible), that rescue planning and equipment must be in place before work starts, and that specialist advice should be sought where competence is lacking. Importantly, the guidance states that scaffolding contractors do not always enter confined spaces: they can work next to them, erect scaffolds over them, affect ventilation without entering, or create one themselves through encapsulation with sheeting."
-        },
-        {
-          "h": "Why it matters for contractors",
-          "p": "Sheeting, encapsulation and temporary roofs are common temporary works. When they restrict natural ventilation or allow flue gases from gas, oil, biomass or solid-fuel appliances to discharge into an enclosed scaffold, they create a foreseeable risk of carbon monoxide or other combustion-product build-up. This risk exists even if scaffolders never enter the affected space. Recent site reports (including the Hoxton/Hackney boiler-flue sheeting case) illustrate the same interface. Any scaffold or temporary enclosure that can affect existing building services, ventilation or occupant safety is temporary works under BS 5975-1:2024. It must be identified in the design brief, entered on the Temporary Works Register, and controlled through the project temporary works procedure. CDM 2015 duties to plan, manage and monitor construction work so as not to create risk to persons extend to these interfaces. Confined Spaces Regulations 1997 and associated HSE guidance apply where a confined space is created or entered."
-        },
-        {
-          "h": "Practical TWC / TWS control points",
-          "ul": [
-            "Include existing building services (boiler flues, vents, extract ducts, windows used for ventilation) in the temporary works design brief before any sheeting or encapsulation design is finalised.",
-            "Survey and mark the location of all flues and ventilation terminals; do not cover them with sheeting, boards or debris netting without an agreed temporary arrangement confirmed with the client.",
-            "Record the scaffold, sheeting/encapsulation and any service or confined-space interface on the Temporary Works Register. Provisional category only — to be confirmed by the TWC and project temporary works procedure.",
-            "Apply the hierarchy: avoid creating a confined space if reasonably practicable. If sheeting is required, confirm controls (clearance, temporary venting, monitoring or isolation) are in place before encapsulation is completed.",
-            "Inspect after erection and after any subsequent addition of sheeting or netting. Confirm clearances and ventilation paths are maintained.",
-            "Brief the site team that reports of boiler malfunction, unusual vibration, or occupant complaints about ventilation or heating must be escalated immediately to the TWC and principal contractor.",
-            "Where entry into a confined space cannot be avoided, ensure only trained personnel enter under a strict, authorised and tested safe system of work, with rescue arrangements ready before work starts. Seek specialist advice if the contractor lacks relevant competence.",
-            "Cost and programme implications of permits, monitoring, standby and rescue should be identified before quotation, as SG21:26 notes."
-          ]
-        },
-        {
-          "h": "Sources",
-          "sources": [
-            {
-              "label": "NASC: Guidance update – Safe Planning and Work in Confined Spaces (SG21:26), 26 November 2026",
-              "url": "https://nasc.org.uk/resource/guidance-update-safe-planning-and-work-in-confined-spaces.html"
-            },
-            {
-              "label": "NASC: SG21:26 Safe Planning and Work in Confined Spaces (product page)",
-              "url": "https://nasc.org.uk/product/sg21-26-entry-into-confined-spaces-digital-download-pdf-format.html"
-            },
-            {
-              "label": "HSE: Temporary works",
-              "url": "https://www.hse.gov.uk/construction/safetytopics/temporaryworks.htm"
-            },
-            {
-              "label": "HSE: Confined spaces",
-              "url": "https://www.hse.gov.uk/confinedspace/"
-            }
-          ]
-        },
-        {
-          "h": "Limitations",
-          "p": "Educational briefing only. Not for construction use. Subject to project-specific verification and acceptance under the project temporary works procedure. Facts are drawn from the named NASC publication and related HSE guidance. Exact clause references should be confirmed against the project’s licensed copy of the relevant standard. AI-enhanced summary requires competent review before use on site."
         }
       ]
     }
