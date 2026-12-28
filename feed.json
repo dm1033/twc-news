@@ -1,72 +1,8 @@
 {
-  "updated": "2026-12-28T18:58:00+00:00",
+  "updated": "2026-12-26T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
-    {
-      "id": "2026-12-28-isleworth-demolition-hoarding-collapse",
-      "date": "2026-12-28",
-      "kicker": "HSE prosecutions",
-      "title": "Isleworth demolition: three companies fined after public injured by collapsing wall and hoarding — sequence and residual stability still control temporary works",
-      "excerpt": "Three companies were fined a combined six-figure sum at Westminster Magistrates’ Court on 15 December 2026 after a member of the public was knocked unconscious when a partially demolished wall and adjoining site hoarding collapsed onto a busy high street pavement in Isleworth on 12 June 2024. HSE found significant failings in the planning and execution of the demolition. The case underlines the temporary works controls required for demolition sequence, residual stability of partially demolished walls and public-facing hoardings.",
-      "tags": [
-        "HSE",
-        "Demolition",
-        "Temporary works",
-        "Structural stability",
-        "Hoarding",
-        "CDM 2015",
-        "TWC"
-      ],
-      "linkedinReady": "Three companies have been fined a combined six-figure sum after a partially demolished wall and site hoarding collapsed onto a public pavement in Isleworth, knocking a passer-by unconscious.\n\nOn 12 June 2024 at a commercial demolition site on London Road, Isleworth, a partially demolished wall collapsed while a large excavator was operating nearby. The collapse brought down an adjoining wall and the site hoarding, sending debris beyond the site boundary onto a busy high street pavement. HSE found multiple significant failings in the planning and execution of the demolition.\n\nIsleworth TW7 Ltd was fined £36,180 for a breach of CDM 2015 Regulation 4(1). Hollyhill Solutions Ltd was fined £67,000 for Regulation 13(1). NTK Formwork Ltd was fined £75,000 for Regulation 16(2) by virtue of Regulation 20(1). Sentencing took place at Westminster Magistrates’ Court on 15 December 2026.\n\nFor contractors and Temporary Works Coordinators: demolition sequence, the residual stability of partially demolished walls, and public-facing hoardings are temporary works items. They belong on the Temporary Works Register from the outset, with a design brief that records the intended sequence, the temporary support or restraint required, the exclusion zone for the public, and the checks before any change or strike.\n\nHSE guidance is clear: demolition must be planned and carried out by trained operatives under competent supervision, with the correct sequence adhered to so that uncontrolled collapse is prevented. A method statement that is not followed, or a wall left in a temporary state of weakness without verified support, is a temporary works failure.\n\nIdentify these items early. Confirm the full load path and residual stability. Do not allow plant or sequence changes to proceed until the Temporary Works Coordinator has reviewed the implications and any required design or check is complete.\n\nSource: HSE press release, 16 December 2026.\n\nEducational briefing only. Not for construction. Subject to the project temporary works procedure.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #HSE #Demolition #StructuralStability #TWC #CDM2015",
-      "body": [
-        {
-          "h": "What happened",
-          "p": "Three companies pleaded guilty to breaches of the Construction (Design and Management) Regulations 2015 and were sentenced at Westminster Magistrates’ Court on 15 December 2026. On 12 June 2024 at a demolition site on London Road, Isleworth, a partially demolished wall collapsed while a large excavator was operating nearby. The collapse brought down an adjoining wall and the site hoarding, sending debris beyond the site boundary onto a busy high street pavement. A member of the public was knocked unconscious. CCTV from an adjacent site captured the incident. The HSE investigation found multiple significant failings in the planning and execution of the demolition of a commercial building to make way for a new mixed-use development. The investigation concluded that the three companies involved had failed to discharge their duties, resulting in uncontrolled collapse of the structure and injury to a member of the public. Isleworth TW7 Ltd was fined £36,180 plus £3,995 costs for breaching Regulation 4(1). Hollyhill Solutions Ltd was fined £67,000 plus £4,055 costs for breaching Regulation 13(1). NTK Formwork Ltd was fined £75,000 plus £13,867 costs for breaching Regulation 16(2) by virtue of Regulation 20(1)."
-        },
-        {
-          "h": "Why it matters for contractors",
-          "p": "Demolition and alteration create temporary states of structural weakness. CDM 2015 Regulation 19 requires that all practicable steps are taken to ensure that any new or existing structure does not collapse if, due to the carrying out of construction work, it may become unstable or is in a temporary state of weakness or instability. Regulation 19(2) requires any temporary support or temporary structure to be designed, installed and maintained to withstand any foreseeable loads and used only for the purposes for which it was designed. Public-facing hoardings and the residual stability of partially demolished walls fall squarely within temporary works management under BS 5975-1:2024. HSE guidance on demolition emphasises that the work must be planned and carried out by trained operatives under the supervision of a competent person, that the demolition method statement must be followed, and that the correct sequence must be adhered to in order to prevent an unplanned or uncontrolled collapse. Exclusion zones must keep debris inside the site boundary. A partially demolished wall left without verified temporary restraint, or a sequence that allows plant operations to undermine residual stability, is a temporary works failure whether or not a formal design was issued. For Temporary Works Coordinators the lesson is identification and change control: these items must be on the register before work starts, and any change in sequence or plant use must return through the TWC."
-        },
-        {
-          "h": "Practical TWC and TWS control points",
-          "ul": [
-            "Identify demolition sequence, residual stability of partially demolished walls, temporary propping or restraint, and all public-facing hoardings as temporary works items on the Temporary Works Register from the outset.",
-            "Prepare a design brief that records the intended sequence, the temporary support or restraint required at each stage, the exclusion zone for the public and adjacent properties, and the interfaces with existing structures and services.",
-            "Require a competent design or confirmed standard solution for any temporary support, needling, propping or hoarding that contributes to structural stability or public protection, with the appropriate check category under the project temporary works procedure.",
-            "Hold a permit to proceed or permit to load only after the temporary works have been erected or installed to the accepted arrangement and inspected by a competent person.",
-            "Control change: any alteration to the demolition sequence, plant position, or removal of temporary restraint must be authorised by the Temporary Works Coordinator and reassessed for residual stability before work continues.",
-            "Ensure the Temporary Works Supervisor and demolition supervisors are briefed on the critical sequence steps and the actions required if residual stability is in doubt (stop, isolate, report).",
-            "Verify that exclusion zones and hoarding arrangements prevent debris from leaving the site boundary, and inspect them after any event that could affect integrity."
-          ]
-        },
-        {
-          "h": "Sources",
-          "sources": [
-            {
-              "label": "HSE press release, 16 December 2026: Three companies fined after member of public injured by collapsing demolition site hoarding",
-              "url": "https://press.hse.gov.uk/2026/12/16/three-companies-fined-after-member-of-public-injured-by-collapsing-demolition-site-hoarding/"
-            },
-            {
-              "label": "HSE guidance: Demolition",
-              "url": "https://www.hse.gov.uk/construction/safetytopics/demolition.htm"
-            },
-            {
-              "label": "HSE guidance: Structural stability during alteration, demolition and dismantling",
-              "url": "https://www.hse.gov.uk/construction/safetytopics/buildings.htm"
-            },
-            {
-              "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
-              "url": "https://www.bsigroup.com/en-GB/standards/"
-            }
-          ]
-        },
-        {
-          "h": "Limitations",
-          "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. It is drawn from the published HSE press release. All temporary works, including those associated with demolition sequence and residual stability, must be designed or selected, checked, erected or installed, inspected and maintained by competent people for the specific site conditions, loads and sequence. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
-        }
-      ]
-    },
     {
       "id": "2026-12-26-united-utilities-defective-grate-fall",
       "date": "2026-12-26",
