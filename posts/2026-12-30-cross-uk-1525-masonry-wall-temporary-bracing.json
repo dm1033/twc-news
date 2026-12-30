@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-30-cross-uk-1525-masonry-wall-temporary-bracing",
+  "date": "2026-12-30",
+  "kicker": "CROSS-UK",
+  "title": "CROSS-UK 1525: ad hoc timber bracing of masonry walls during construction leaves temporary stability uncontrolled",
+  "excerpt": "CROSS-UK Report 1525 (published 13 May 2026) records a reporter’s concern about the continued use of improvised timber bracing to support partially completed masonry walls. These arrangements typically lack a temporary works design, calculations or formal oversight. Partially built walls are vulnerable to overturning from wind, impact or construction activity; ad hoc bracing can give a false sense of security and has been linked to serious injuries. The Expert Panel confirms that temporary stability of masonry is a recognised safety issue and that improvised systems should be replaced by identified, designed or proven temporary works managed under BS 5975-1:2024.",
+  "tags": [
+    "CROSS-UK",
+    "Temporary works",
+    "Masonry",
+    "Structural stability",
+    "BS 5975",
+    "TWC",
+    "CDM 2015"
+  ],
+  "linkedinReady": "CROSS-UK Report 1525 is a timely reminder that temporary stability of masonry walls is temporary works — and that improvised timber bracing is not a substitute for a controlled system.\n\nA reporter described the continued use of ad hoc timber bracing on sites to support partially completed masonry walls. These arrangements often have no temporary works design, no calculations and no formal oversight. The reporter, who suffered a life-changing injury in a masonry wall collapse, noted that such makeshift systems are frequently poorly fixed and create a false sense of security.\n\nThe CROSS Expert Panel confirms that partially completed masonry walls can be vulnerable to overturning from relatively modest loads such as wind, impact or construction activity. Collapses of masonry walls during construction have historically resulted in serious injuries and fatalities. Ad hoc bracing may represent an attempt to manage the risk, but without design, calculation or review it cannot provide reliable restraint and can introduce additional hazards.\n\nFor principal contractors, Temporary Works Coordinators and masonry teams: identify temporary restraint of masonry walls as a temporary works item on the register. Require a design brief, a designed or proven system, competent installation, inspection and a permit before the wall is left without permanent restraint. Do not accept ‘this is how it’s always been done’ as a control.\n\nSource: CROSS-UK Safety Report 1525, published 13 May 2026.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #StructuralStability #Masonry #TWC #BS5975 #CROSS",
+  "body": [
+    {
+      "h": "What was reported",
+      "p": "CROSS-UK Report 1525, published on 13 May 2026, records a reporter’s concern about the continued use on construction sites of ad hoc timber bracing systems supporting masonry walls. These arrangements typically lack a proper temporary works design, calculations or formal oversight, leaving partially completed structures unstable and workers exposed to risk. The reporter described personal experience of a life-changing injury caused by a preventable masonry wall collapse during construction, and noted that makeshift bracing is often poorly fixed and provides a false sense of security. The underlying causes identified include systemic failures in communication, planning and accountability: principal contractors not effectively engaging Temporary Works Coordinators, and temporary works not being identified or requested within bricklayers’ work packages. As a result, temporary restraint is installed informally without design, approval or control. This creates gaps against the management principles in BS 5975-1:2024, CDM 2015 and the Health and Safety at Work etc. Act 1974. The report treats temporary works as safety-critical rather than informal site practice."
+    },
+    {
+      "h": "Why it matters for contractors",
+      "p": "The CROSS Expert Panel notes that temporary stability of masonry walls during construction is a well-recognised safety concern. Partially completed walls can be vulnerable to overturning from relatively modest loads such as wind, impact or construction activities. Collapses of masonry walls during construction have historically resulted in serious injuries and fatalities. Ad hoc or improvised bracing is sometimes used without formal design, calculation or review. While such measures may be an attempt to address a recognised risk, they may not provide a reliable or consistent level of restraint, and poorly conceived temporary works can introduce additional hazards because the system behaviour has not been assessed. Masonry packages, particularly on low-rise projects, can be less controlled than other structural activities, leading to gaps in responsibility for both temporary and permanent stability. BS 5975-1:2024 and CDM 2015 require temporary works that affect structural stability to be identified, designed or selected by competent people, checked according to category, and controlled through permits and inspection. An improvised timber prop or raker that has not been briefed, designed or accepted is not a control."
+    },
+    {
+      "h": "Practical TWC and TWS control points",
+      "ul": [
+        "Identify temporary restraint of partially completed masonry walls (including cavity walls, windposts interfaces and freestanding sections) as temporary works items on the Temporary Works Register from the design brief stage.",
+        "Require a design brief that defines wall height, thickness, exposure, construction sequence, temporary loads (wind, impact, plant) and the required restraint until permanent stability is achieved.",
+        "Use a designed temporary works solution or a proven standard solution; do not accept improvised timber bracing without calculation, drawing and check.",
+        "Confirm designer and checker competence for masonry temporary stability; allocate the appropriate check category under the project temporary works procedure.",
+        "Hold a permit to load or permit to proceed only after the accepted arrangement is installed, braced, founded and inspected by a competent person.",
+        "Brief the Temporary Works Supervisor and masonry team on critical elements that must not be altered (prop positions, fixings, sequence) and on the action required if a wall is left without the required restraint.",
+        "Control change and sequence: any alteration to wall height, opening size or bracing returns through the Temporary Works Coordinator and designer. Do not allow trade contractors to remove or modify restraint without formal authorisation.",
+        "Inspect regularly and after events that could affect stability (wind, impact, adjacent excavation). A visual check that ‘something is propping the wall’ is not a competent inspection if it does not verify the design basis."
+      ]
+    },
+    {
+      "h": "Sources",
+      "sources": [
+        {
+          "label": "CROSS-UK Safety Report 1525, published 13 May 2026: Concerns with temporary bracing of masonry walls during construction",
+          "url": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/concerns-temporary-bracing-masonry-walls-1525"
+        },
+        {
+          "label": "BS 5975-1:2024 Temporary works – Management procedures for the control of temporary works. Code of practice",
+          "url": "https://knowledge.bsigroup.com/products/temporary-works-management-procedures-for-the-control-of-temporary-works-code-of-practice"
+        }
+      ]
+    },
+    {
+      "h": "Limitations",
+      "p": "This briefing is educational only. It is not for construction use and is not a substitute for project-specific design, checking or management under the project temporary works procedure. It is drawn from the published CROSS-UK Safety Report 1525. All temporary works must be designed or selected, checked, erected or installed, inspected and maintained by competent people for the specific site conditions, loads and sequence. Do not proceed until reviewed and accepted by the competent person under the project temporary works procedure."
+    }
+  ]
+}

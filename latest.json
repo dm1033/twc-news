@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-26T07:45:00+00:00",
-  "count": 107,
+  "updated": "2026-12-30T07:45:00+00:00",
+  "count": 108,
   "latest": [
+    {
+      "id": "2026-12-30-cross-uk-1525-masonry-wall-temporary-bracing",
+      "date": "2026-12-30",
+      "kicker": "CROSS-UK",
+      "title": "CROSS-UK 1525: ad hoc timber bracing of masonry walls during construction leaves temporary stability uncontrolled",
+      "source": "https://www.cross-safety.org/uk/safety-information/cross-safety-report/concerns-temporary-bracing-masonry-walls-1525"
+    },
     {
       "id": "2026-12-26-united-utilities-defective-grate-fall",
       "date": "2026-12-26",
@@ -64,13 +71,6 @@
       "kicker": "HSE prosecutions",
       "title": "HSE: Ask Scaffolding fined £16,000 after trainee scaffolder dies in 5 m fall during partial erection — safe zones and harnesses required",
       "source": "https://press.hse.gov.uk/2026/11/06/scaffolding-company-fined-after-trainee-scaffolder-killed-in-five-metre-fall/"
-    },
-    {
-      "id": "2026-12-11-hse-ember-energy-apprentice-rooflight",
-      "date": "2026-12-11",
-      "kicker": "HSE prosecutions",
-      "title": "HSE: Ember Energy fined £134,000 after apprentice falls through fragile fibre-cement rooflight during solar installation",
-      "source": "https://press.hse.gov.uk/2026/12/10/solar-company-fined-after-apprentice-robbed-of-his-future-following-devastating-fall/"
     }
   ]
 }
