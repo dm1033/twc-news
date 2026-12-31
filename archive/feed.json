@@ -1,8 +1,71 @@
 {
-  "updated": "2026-12-30T07:45:00+00:00",
+  "updated": "2026-12-31T07:45:00+00:00",
   "source": "Temporary Works Consulting & Design Ltd daily briefing automation",
   "disclaimer": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure.",
   "posts": [
+    {
+      "id": "2026-12-31-post-christmas-temporary-works-restart-checks",
+      "date": "2026-12-31",
+      "kicker": "Daily briefing",
+      "title": "Post-Christmas temporary works restart: inspections, suitability and permits before loading resumes",
+      "excerpt": "Sites returning after the Christmas and New Year shutdown need current evidence that temporary works remain suitable. Scaffold inspections, excavation conditions, falsework and propping arrangements can change through weather, settlement, interference or simple elapsed time. A general site reopening is not authorisation to load or alter temporary works. The Temporary Works Coordinator and competent persons must confirm continued suitability against the design assumptions and the project temporary works procedure before work resumes.",
+      "tags": [
+        "Temporary works",
+        "Scaffold",
+        "Excavations",
+        "Inspections",
+        "BS 5975",
+        "CDM 2015",
+        "TWC"
+      ],
+      "linkedinReady": "After a Christmas shutdown, temporary works do not automatically remain in the condition that was inspected and permitted before the break.\n\nScaffolding, excavation support, falsework, formwork and propping can be affected by weather, groundwater, settlement, unauthorised interference or simply the passage of time. Work at Height Regulations 2005 require scaffold inspections at intervals not exceeding seven days where the statutory regime applies. CDM 2015 requires excavations to be inspected by a competent person before work resumes where conditions may have changed. Temporary works remain subject to the design assumptions, the temporary works register and the project temporary works procedure under BS 5975-1:2024 principles.\n\nA site manager’s general reopening decision does not replace a competent inspection, a temporary works suitability review or a permit-to-load. The Temporary Works Coordinator should confirm which items need re-inspection or re-assessment before loading, alteration or entry is authorised.\n\nPractical controls for returning teams:\n• Confirm scaffold inspection status and any weather-related damage before access resumes.\n• Review excavation support for water, movement or surcharge changes.\n• Check that existing temporary works approvals still match the current sequence and loading.\n• Do not treat pre-Christmas records as current without a competent review.\n\nEducational briefing only. Not for construction.\n\nhttps://www.temporaryworksconsulting.com/news.html\n\n#TemporaryWorks #Scaffold #Excavations #TWC #BS5975 #CDM2015",
+      "body": [
+        {
+          "h": "What changed during the shutdown",
+          "p": "An extended Christmas and New Year shutdown exposes temporary works to weather, groundwater movement, freeze-thaw, settlement, wind, unauthorised access and simple deterioration. Scaffolding, excavation support, falsework, formwork, propping and temporary stability measures that were inspected and permitted before the break may no longer match the conditions assumed in the design or the last inspection record. Inspection certificates and permits do not automatically remain valid after a significant change in circumstances or the passage of time beyond the required inspection interval."
+        },
+        {
+          "h": "Why it matters for contractors",
+          "p": "Under the Construction (Design and Management) Regulations 2015, the principal contractor must plan, manage and monitor the construction phase. The Work at Height Regulations 2005 require inspection of scaffolding and other work-at-height equipment at intervals not exceeding seven days where the statutory regime applies, and after any event liable to affect safety. CDM 2015 Regulation 22 requires competent inspection of excavations before work starts or restarts where conditions may have changed. Temporary works must continue to withstand foreseeable loads and be used only for their intended purpose. A general site reopening authorisation does not replace these duties or the project temporary works procedure."
+        },
+        {
+          "h": "Practical TWC and TWS control points",
+          "ul": [
+            "Review the temporary works register and identify items that require re-inspection or re-assessment before loading, alteration or entry is permitted.",
+            "Confirm scaffold inspection status. Where the seven-day interval has been exceeded or weather has affected the structure, require a competent inspection and record before access resumes.",
+            "Inspect excavations for water accumulation, ground movement, surcharge changes or damage to support systems. Do not resume work in or near an excavation until a competent person has confirmed conditions remain within the design assumptions.",
+            "Check falsework, formwork and propping for movement, settlement, missing components or changes in loading sequence. Existing permits-to-load should be reviewed against current conditions.",
+            "Confirm that any temporary stability measures (including for masonry or incomplete structures) remain effective and have not been disturbed.",
+            "Record the review, any remedial actions and the competent person responsible. Do not treat pre-shutdown records as current without this step."
+          ]
+        },
+        {
+          "h": "Sources",
+          "sources": [
+            {
+              "label": "London Construction Magazine – Construction site restart safety checklist (27 December 2026)",
+              "url": "https://www.constructionmagazine.uk/2026/12/construction-site-restart-safety-checklist.html"
+            },
+            {
+              "label": "HSE – Temporary works guidance",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/temporary-works.htm"
+            },
+            {
+              "label": "HSE – Scaffolding guidance",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/scaffoldinginfo.htm"
+            },
+            {
+              "label": "HSE – Excavation safety",
+              "url": "https://www.hse.gov.uk/construction/safetytopics/excavations.htm"
+            }
+          ]
+        },
+        {
+          "h": "Limitations",
+          "p": "Educational briefing only. Not for construction. Subject to project-specific verification and acceptance under the project temporary works procedure. AI-enhanced advisory content requires competent review before use on site."
+        }
+      ]
+    },
     {
       "id": "2026-12-30-cross-uk-1525-masonry-wall-temporary-bracing",
       "date": "2026-12-30",

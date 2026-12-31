@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-30T07:45:00+00:00",
-  "count": 108,
+  "updated": "2026-12-31T07:45:00+00:00",
+  "count": 109,
   "latest": [
+    {
+      "id": "2026-12-31-post-christmas-temporary-works-restart-checks",
+      "date": "2026-12-31",
+      "kicker": "Daily briefing",
+      "title": "Post-Christmas temporary works restart: inspections, suitability and permits before loading resumes",
+      "source": "https://www.constructionmagazine.uk/2026/12/construction-site-restart-safety-checklist.html"
+    },
     {
       "id": "2026-12-30-cross-uk-1525-masonry-wall-temporary-bracing",
       "date": "2026-12-30",
@@ -64,13 +71,6 @@
       "kicker": "HSE prosecutions",
       "title": "HSE: Staines Builders fined £32,400 after carpenter falls 4 m through fragile corrugated roof — plan and control before work starts",
       "source": "https://press.hse.gov.uk/2026/12/09/construction-company-fined-after-worker-falls-through-fragile-roof-2/"
-    },
-    {
-      "id": "2026-12-12-hse-ask-scaffolding-trainee-fall",
-      "date": "2026-12-12",
-      "kicker": "HSE prosecutions",
-      "title": "HSE: Ask Scaffolding fined £16,000 after trainee scaffolder dies in 5 m fall during partial erection — safe zones and harnesses required",
-      "source": "https://press.hse.gov.uk/2026/11/06/scaffolding-company-fined-after-trainee-scaffolder-killed-in-five-metre-fall/"
     }
   ]
 }
